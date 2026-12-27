@@ -32,7 +32,9 @@
 </style>
 <!-- 前置：固定種子的亂數、虛擬時鐘。必須在任何遊戲程式之前跑（doc/sandbox.md「時間控制」） -->
 <script>
-if (!new URLSearchParams(location.search).get('scene')) location.replace('?scene=tc-tangcheng&play=1' + location.search.replace(/^\?/, '&').replace(/^&$/, '') + location.hash);
+if (!new URLSearchParams(location.search).get('scene')) history.replaceState(null, '', '?scene=tc-tangcheng&play=1' + location.search.replace(/^\?/, '&').replace(/^&$/, '') + location.hash);
+// 預設＝超市夜班整局（_tc-store-boot.ts）；?ghost=7＝舊的鬼商場；?calm＝沒有鬼的商場
+if (!/[?&](ghost|mood|calm|layout|scare|store)\b/.test(location.search)) history.replaceState(null, '', location.search + '&store=1&scare=shift' + location.hash);
 </script>
 <script>
 (function () {
@@ -82,10 +84,146 @@ if (!new URLSearchParams(location.search).get('scene')) location.replace('?scene
   });
 })();
 </script>
+<link rel="preload" as="font" type="font/woff2" crossorigin fetchpriority="low" href="tangcheng/fonts/NotoSansTC-Black.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin fetchpriority="low" href="tangcheng/fonts/NotoSerifTC-Black.woff2">
 </head>
 <body>
+<!-- 《買夠》載入畫面：錄放影機的藍畫面。發布版由 publish-tangcheng.js 插在 <body> 後面；進度由 scenes/_tc-load.ts 報（window.__tcBoot） -->
+<style>
+  #tc-load { position: fixed; inset: 0; z-index: 2147483000; overflow: hidden; background: #1a1f9c; color: #f3f3ea; font: 700 clamp(15px, 2.6vmin, 24px)/1.5 ui-monospace, Menlo, Consolas, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", monospace; letter-spacing: .08em; text-shadow: .12em .08em 0 #0008; opacity: 1; transition: opacity .7s ease-in; cursor: default; }
+  #tc-load.off { opacity: 0; pointer-events: none; }
+  #tc-load > * { position: absolute; }
+  #tc-load .tl, #tc-load .tr { top: max(5vmin, env(safe-area-inset-top)); }
+  #tc-load .tl { left: 6vmin; }
+  #tc-load .tr { right: 6vmin; font-variant-numeric: tabular-nums; }
+  #tc-load .mid { left: 0; right: 0; top: 50%; transform: translateY(-54%); text-align: center; }
+  #tc-load h1 { margin: 0 0 .5em; font: 900 clamp(64px, 19vmin, 168px)/1 "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif; letter-spacing: .14em; text-indent: .14em; text-shadow: .035em 0 0 #ff3b3b99, -.035em 0 0 #35e0ff99; }
+  #tc-load .bar { display: inline-flex; gap: 3px; padding: 4px; border: 2px solid currentColor; }
+  #tc-load .bar i { width: clamp(8px, 1.7vmin, 14px); height: clamp(14px, 2.8vmin, 24px); background: transparent; }
+  #tc-load .bar i.on { background: #f3f3ea; }
+  #tc-load .say { margin-top: .7em; min-height: 3em; }
+  #tc-load button { all: unset; cursor: pointer; padding: .3em 1em; border: 2px solid currentColor; }
+  #tc-load .scan { inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, #0002 0 2px, #0000 2px 4px); }
+  #tc-load .trk { left: 0; right: 0; top: 0; height: 9vmin; pointer-events: none; opacity: .5; background: repeating-linear-gradient(90deg, #fff0 0 13px, #fff6 13px 31px, #fff0 31px 58px, #fff3 58px 64px), linear-gradient(0deg, #fff0, #fff5, #fff0); animation: tc-trk 5.5s linear infinite; }
+  @keyframes tc-trk { from { transform: translateY(108vh) } to { transform: translateY(-14vmin) } }
+  @media (prefers-reduced-motion: reduce) { #tc-load .trk { animation: none; display: none } }
+</style>
+<div id="tc-load" role="status" aria-label="載入中">
+  <div class="trk"></div><div class="tl">播放 ▶</div><div class="tr">0:00:00</div>
+  <div class="mid"><h1>買夠</h1><div class="bar"></div><div class="say">倒帶 0%</div></div>
+  <div class="scan"></div>
+</div>
+<script>
+(function () {
+  var el = document.getElementById('tc-load'), bar = el.querySelector('.bar'), say = el.querySelector('.say'), clk = el.querySelector('.tr');
+  var now = Performance.prototype.now.bind(performance), k = 0, label = '倒帶', moved = now(), ended = false, slow = false, N = 20, cells = [];
+  for (var i = 0; i < N; i++) cells.push(bar.appendChild(document.createElement('i')));
+  function draw() {
+    cells.forEach(function (c, i) { c.className = i < Math.round(k * N) ? 'on' : ''; });
+    if (!slow) say.textContent = label + ' ' + Math.floor(k * 100) + '%';
+  }
+  function again(msg) {
+    say.textContent = msg + '　';
+    var b = document.createElement('button');
+    b.textContent = '重新播放';
+    b.onclick = function () { location.reload(); };
+    say.appendChild(b);
+  }
+  function step(v, l) {
+    if (ended) return;
+    if (v > k) { k = Math.min(1, v); moved = now(); slow = false; }
+    if (l) label = l;
+    draw();
+  }
+  var iv = setInterval(function () {
+    var t = Math.floor(now() / 1000);
+    clk.textContent = '0:' + ('0' + Math.floor(t / 60)).slice(-2) + ':' + ('0' + (t % 60)).slice(-2);
+    // 程式本體下載中（瀏覽器不給 <script> 的進度）：先慢慢走到 25%，之後都是真的進度
+    if (!window.__sandbox && k < 0.25) { k = 0.25 * (1 - Math.exp(-now() / 2500)); draw(); }
+    // 很久沒動：給重來的按鈕，但不停下來（後面好了照樣淡出）
+    if (!slow && now() - moved > 20000) { slow = true; again('訊號不良，還在讀取'); }
+  }, 200);
+  window.__tcBoot = {
+    step: step,
+    done: function () {
+      if (ended) return;
+      k = 1; slow = false; draw(); ended = true;
+      clearInterval(iv);
+      el.classList.add('off');
+      setTimeout(function () { el.remove(); }, 900);
+    },
+    fail: function (msg) {
+      if (ended) return;
+      ended = true; clearInterval(iv);
+      again(msg || '讀取失敗');
+    },
+  };
+  // 程式本體抓不到（斷線）
+  addEventListener('error', function (e) { if (e.target && e.target.tagName === 'SCRIPT') window.__tcBoot.fail(); }, true);
+  draw();
+})();
+</script>
+
 <div id="stage"></div>
 <div id="hud"></div>
-<script src="bundle.js?v=eacbf9e15d"></script>
+<script>
+/**
+ * 《走失》發布版的網址對照（U4，2026-10-31；publish-tangcheng.js 把這支連同 CFG 內嵌進 index.html，只在發布版生效）。
+ * 程式裡的素材網址一個字都不改（另有代理在改場景程式）；發布時素材轉檔後，在瀏覽器最底層把網址換掉：
+ *   - tangcheng/ 底下的 .jpg／.png 一律換成同名 .webp（發布時全部轉了）
+ *   - .wav（殘響）換成同名 .flac（無損）
+ *   - tex/pbr/<組>/2k/<圖>：只有 CFG.k2 裡的組收了 2k albedo，其他（法線、粗糙度、AO、高度、遮罩…，以及沒收 2k 的組）換到 1k
+ *   - 掛在 HTMLImageElement.src／setAttribute('src')、fetch、XMLHttpRequest.open：three 的 TextureLoader／ImageLoader、
+ *     ImageBitmapLoader、FileLoader、自己 new Image() 的都會經過其中之一。
+ * 檔名比對（_tc-pom 的 normal\.jpg、_tc-lite 的 \.png）看的是程式裡的原網址，不受影響。
+ */
+(function () {
+  var C = {"k2":["alu-frame-old","alu-panel-white","b2-quarry-tile","cardboard-box","ceiling-alu-strip","ceiling-mineral","ceiling-paint","cement-screed","ceramic-tile-10","checker-tile-30","concrete-formed","concrete-wet","epoxy-parking","fountain-dry","granite-fine","hazard-stripe","herbal-wood","lantern-cloth","leaf-potted","leaf-schefflera","nichoukake","painted-steel","painted-wood-old","pavilion-wood","plaster-peeling","porcelain-tile-60","queue-belt","rubber-handrail","shutter-galv","shutter-mj-k1","shutter-mj-k2","shutter-slat","stainless-hairline","steel-rust-paint","subway-brick","tactile-guide","terrazzo-mint","terrazzo-speckle-grey","terrazzo-tile-worn","terrazzo-yellowed","wall-paint"]};
+  var K2 = {};
+  for (var i = 0; i < C.k2.length; i++) K2[C.k2[i]] = 1;
+  var map = function (u) {
+    if (typeof u !== 'string' || /^(data|blob):/.test(u)) return u;
+    var a = u.lastIndexOf('tangcheng/');
+    if (a < 0) return u;
+    var b = u.slice(a).search(/[?#]/);
+    b = b < 0 ? u.length : a + b;
+    var p = u.slice(a + 10, b);
+    if (/\.wav$/i.test(p)) return u.slice(0, b - 4) + '.flac' + u.slice(b);
+    if (!/\.(jpe?g|png)$/i.test(p)) return u;
+    var m = /^tex\/pbr\/([^/]+)\/2k\/([^/.]+)\./.exec(p);
+    if (m && !(m[2] === 'albedo' && K2[m[1]])) p = p.replace('/2k/', '/1k/');
+    return u.slice(0, a + 10) + p.replace(/\.(jpe?g|png)$/i, '.webp') + u.slice(b);
+  };
+  window.__tcRemap = map;
+  var d = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src');
+  if (d && d.set)
+    Object.defineProperty(HTMLImageElement.prototype, 'src', {
+      configurable: true,
+      enumerable: d.enumerable,
+      get: d.get,
+      set: function (v) {
+        d.set.call(this, map(String(v)));
+      },
+    });
+  var sa = Element.prototype.setAttribute;
+  Element.prototype.setAttribute = function (k, v) {
+    return sa.call(this, k, this instanceof HTMLImageElement && String(k).toLowerCase() === 'src' ? map(String(v)) : v);
+  };
+  var f = window.fetch;
+  if (f)
+    window.fetch = function (r, o) {
+      if (typeof r === 'string' || r instanceof URL) r = map(String(r));
+      else if (r && r.url && map(r.url) !== r.url) r = new Request(map(r.url), r);
+      return f.call(this, r, o);
+    };
+  var op = XMLHttpRequest.prototype.open;
+  XMLHttpRequest.prototype.open = function (m, u) {
+    var a = Array.prototype.slice.call(arguments);
+    a[1] = map(String(u));
+    return op.apply(this, a);
+  };
+})();
+</script>
+<script src="bundle.js?v=b08d3a85b9"></script>
 </body>
 </html>

@@ -1,0 +1,1 @@
+{"set":"shutter-mj-k1","origin":"Midjourney 鐵捲門貼圖（/Volumes/UE/概念/underground/prep/shutter-k1.webp，prep_u3.py 預處理：512²、上下四方連續）","convert":"PIL webp→jpg quality 86；1k、2k 同一張 512²（只有 albedo，其他圖用不到：門簾的波浪是幾何）","used_by":"tools/sandbox/scenes/_tc-u2.ts U2_MATS u2-shutter-*（span 3.375 m＝45 片×SHUTTER_PITCH 0.075）","date":"2026-10-31"}
