@@ -1,5 +1,10 @@
-買夠 — 素材來源與授權
+下班 — 素材來源與授權
 本作免費、非商業發行。以下逐一列出輸出資料夾裡每個檔案的來源與授權。
+
+■ 夜班超市的人物、手、音效（tangcheng/scare/，逐檔來源見各 recipe.json）
+  開襟衫（shelf/customer.glb 內）："Lusekofta" by Mindfront (Sweden)，CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ ；已改形並重新上色
+  人體、皮膚、其他衣物：MakeHuman／MPFB 與其社群素材（CC0）；走路與站姿動作：Adobe Mixamo（隨角色合併發行）
+  音效：Freesound 的 CC0 錄音與本作程式合成；人聲：Qwen3-TTS（Apache-2.0）以文字描述生成，不是任何真人
 部分平面美術以 Midjourney 生成後於本地加工。
 發布版的圖檔已轉成 WebP（路徑同原檔、副檔名改 .webp）、殘響 wav 轉成 FLAC（副檔名改 .flac）、其他音訊降位元率、3D 模型（.glb）重新壓縮幾何與內嵌貼圖、字型（.woff2）只留用得到的字（SIL OFL 1.1 允許子集與重新封裝，授權全文同資料夾）；來源與授權同原檔。
 
@@ -10,14 +15,8 @@
     manifest.webmanifest
     tangcheng/manifest.json
 
-■ 夜班超市的人物、手、音效（tangcheng/scare/）
-  開襟衫（tangcheng/scare/shelf/customer.glb 內）："Lusekofta" by Mindfront (Sweden)，CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ ；已改形並重新上色
-  人體、皮膚、其他衣物：MakeHuman／MPFB 與其社群素材（CC0）；走路與站姿動作：Adobe Mixamo（隨角色合併發行）
-  音效：Freesound 的 CC0 錄音與本作程式合成；人聲：Qwen3-TTS（Apache-2.0）以文字描述生成，不是任何真人
-  逐檔來源：tangcheng/scare/ 底下各 recipe.json
-
-■ 連結預覽縮圖（og.jpg）與加入主畫面圖示（本作遊戲截圖：中庭俯瞰、VHS 效果；畫面無人形）
-  授權：本作。標題字「買夠」與副標以 Noto Serif TC Black 繪製（SIL OFL 1.1，Adobe/Google；全文見 tangcheng/fonts/NotoSerifTC-OFL.txt）
+■ 連結預覽縮圖（og.jpg）與加入主畫面圖示（本作遊戲截圖：超市夜班、VHS 效果；畫面無人形）
+  授權：本作。標題字「下班」與副標以 Noto Serif TC Black 繪製（SIL OFL 1.1，Adobe/Google；全文見 tangcheng/fonts/NotoSerifTC-OFL.txt）
   檔案（4）：
     apple-touch-icon.png
     icon-192.png
@@ -1229,6 +1228,12 @@
     tangcheng/scare/decoy/audio/toilet-m.ogg
     tangcheng/scare/decoy/recipe.json
     tangcheng/scare/decoy/woman-stand.glb
+    tangcheng/scare/out/audio/drop.ogg
+    tangcheng/scare/out/audio/gasp.ogg
+    tangcheng/scare/out/audio/grab.ogg
+    tangcheng/scare/out/audio/hit.ogg
+    tangcheng/scare/out/caller.glb
+    tangcheng/scare/out/recipe.json
     tangcheng/scare/recipe.json
     tangcheng/scare/resident.glb
     tangcheng/scare/restock/audio/basket.ogg
@@ -1271,6 +1276,211 @@
     tangcheng/scare/till/audio/neighbour.ogg
     tangcheng/scare/till/recipe.json
     tangcheng/scare/till/woman.glb
+    tangcheng/store/bake/b-m.webp
+    tangcheng/store/bake/b.webp
+    tangcheng/store/bake/f-m.webp
+    tangcheng/store/bake/f.webp
+    tangcheng/store/bake/g.webp
+    tangcheng/store/bake/index.json
+    tangcheng/store/bake/props.bin
+    tangcheng/store/bake/props.json
+    tangcheng/store/bake/recipe.json
+    tangcheng/store/bake/vb.webp
+    tangcheng/store/bake/vf.webp
+    tangcheng/store/mesh/arcade-col.glb
+    tangcheng/store/mesh/bale.glb
+    tangcheng/store/mesh/baler.glb
+    tangcheng/store/mesh/baskets.glb
+    tangcheng/store/mesh/bollard.glb
+    tangcheng/store/mesh/cage.glb
+    tangcheng/store/mesh/cigcase.glb
+    tangcheng/store/mesh/coinlocker.glb
+    tangcheng/store/mesh/coldroom-frame.glb
+    tangcheng/store/mesh/column-1f.glb
+    tangcheng/store/mesh/column-b1.glb
+    tangcheng/store/mesh/column-poster.glb
+    tangcheng/store/mesh/cooler-door-88.glb
+    tangcheng/store/mesh/cooler-end.glb
+    tangcheng/store/mesh/corner-guard.glb
+    tangcheng/store/mesh/ctn-a.glb
+    tangcheng/store/mesh/ctn-b.glb
+    tangcheng/store/mesh/ctn-c.glb
+    tangcheng/store/mesh/ctn-d.glb
+    tangcheng/store/mesh/dept-sign-0.glb
+    tangcheng/store/mesh/dept-sign-1.glb
+    tangcheng/store/mesh/dept-sign-2.glb
+    tangcheng/store/mesh/desk-high.glb
+    tangcheng/store/mesh/desk-low.glb
+    tangcheng/store/mesh/desk-sign.glb
+    tangcheng/store/mesh/door-head-120.glb
+    tangcheng/store/mesh/door-head-260.glb
+    tangcheng/store/mesh/duct.glb
+    tangcheng/store/mesh/elecbox.glb
+    tangcheng/store/mesh/exit-sign-hang.glb
+    tangcheng/store/mesh/exit-sign.glb
+    tangcheng/store/mesh/flats.glb
+    tangcheng/store/mesh/freezer-door-70.glb
+    tangcheng/store/mesh/freezer-door-77.glb
+    tangcheng/store/mesh/freezer-end.glb
+    tangcheng/store/mesh/fridge-end.glb
+    tangcheng/store/mesh/fridge-open-a.glb
+    tangcheng/store/mesh/fridge-open-b.glb
+    tangcheng/store/mesh/fridge-produce-end.glb
+    tangcheng/store/mesh/fridge-produce.glb
+    tangcheng/store/mesh/g-bag.glb
+    tangcheng/store/mesh/g-bottlel.glb
+    tangcheng/store/mesh/g-bottles.glb
+    tangcheng/store/mesh/g-bowl.glb
+    tangcheng/store/mesh/g-boxm.glb
+    tangcheng/store/mesh/g-boxs.glb
+    tangcheng/store/mesh/g-boxw.glb
+    tangcheng/store/mesh/g-can.glb
+    tangcheng/store/mesh/g-carton.glb
+    tangcheng/store/mesh/g-ctn.glb
+    tangcheng/store/mesh/g-cup.glb
+    tangcheng/store/mesh/g-fruit-l.glb
+    tangcheng/store/mesh/g-fruit.glb
+    tangcheng/store/mesh/g-heap.glb
+    tangcheng/store/mesh/g-pack.glb
+    tangcheng/store/mesh/g-rice.glb
+    tangcheng/store/mesh/g-tin.glb
+    tangcheng/store/mesh/g-tissue.glb
+    tangcheng/store/mesh/g-toy.glb
+    tangcheng/store/mesh/gondola-bay-145-a.glb
+    tangcheng/store/mesh/gondola-bay-145-b.glb
+    tangcheng/store/mesh/gondola-bay-180-a.glb
+    tangcheng/store/mesh/gondola-bay-180-b.glb
+    tangcheng/store/mesh/gondola-end-145-30.glb
+    tangcheng/store/mesh/gondola-end-145-50.glb
+    tangcheng/store/mesh/gondola-end-180-30.glb
+    tangcheng/store/mesh/gondola-end-180-50.glb
+    tangcheng/store/mesh/hand-truck.glb
+    tangcheng/store/mesh/lamp-110.glb
+    tangcheng/store/mesh/lamp-115.glb
+    tangcheng/store/mesh/lamp-120.glb
+    tangcheng/store/mesh/lamp-b1.glb
+    tangcheng/store/mesh/lane-sign-1.glb
+    tangcheng/store/mesh/lane-sign-2.glb
+    tangcheng/store/mesh/lane-sign-3.glb
+    tangcheng/store/mesh/lift-car.glb
+    tangcheng/store/mesh/lift-frame.glb
+    tangcheng/store/mesh/lift-leaf.glb
+    tangcheng/store/mesh/lift-sill.glb
+    tangcheng/store/mesh/mullion.glb
+    tangcheng/store/mesh/notice.glb
+    tangcheng/store/mesh/pack-table.glb
+    tangcheng/store/mesh/pallet-up.glb
+    tangcheng/store/mesh/pallet.glb
+    tangcheng/store/mesh/pipe-drain.glb
+    tangcheng/store/mesh/pipe-fire.glb
+    tangcheng/store/mesh/prep-table-160.glb
+    tangcheng/store/mesh/prep-table-360.glb
+    tangcheng/store/mesh/produce-120.glb
+    tangcheng/store/mesh/produce-125.glb
+    tangcheng/store/mesh/produce-end.glb
+    tangcheng/store/mesh/rack-102.glb
+    tangcheng/store/mesh/rack-115.glb
+    tangcheng/store/mesh/rack-31.glb
+    tangcheng/store/mesh/rack-36.glb
+    tangcheng/store/mesh/rack-54.glb
+    tangcheng/store/mesh/rack-55-11.glb
+    tangcheng/store/mesh/rack-55-12.glb
+    tangcheng/store/mesh/rack-69-11.glb
+    tangcheng/store/mesh/rack-69-12.glb
+    tangcheng/store/mesh/shutter.glb
+    tangcheng/store/mesh/smoke.glb
+    tangcheng/store/mesh/sprinkler.glb
+    tangcheng/store/mesh/staff-table.glb
+    tangcheng/store/mesh/stafflocker-105.glb
+    tangcheng/store/mesh/switch-panel.glb
+    tangcheng/store/mesh/till-rail-6.glb
+    tangcheng/store/mesh/till-rail-8.glb
+    tangcheng/store/mesh/till.glb
+    tangcheng/store/mesh/trolley.glb
+    tangcheng/store/mesh/vent-return.glb
+    tangcheng/store/mesh/vent-supply.glb
+    tangcheng/store/mesh/wall-guard-05.glb
+    tangcheng/store/mesh/wall-guard-1.glb
+    tangcheng/store/mesh/wall-guard-end.glb
+    tangcheng/store/mesh/window-180.glb
+    tangcheng/store/mesh/window-209.glb
+    tangcheng/store/mesh/window-214.glb
+    tangcheng/store/mesh/window-220.glb
+    tangcheng/store/mesh/window-60.glb
+    tangcheng/store/mesh/window-counter.glb
+    tangcheng/store/recipe.json
+    tangcheng/store/tex/alu-col.webp
+    tangcheng/store/tex/alu-nrm.webp
+    tangcheng/store/tex/alu-orm.webp
+    tangcheng/store/tex/belt-col.webp
+    tangcheng/store/tex/belt-nrm.webp
+    tangcheng/store/tex/belt-orm.webp
+    tangcheng/store/tex/blue-paint-col.webp
+    tangcheng/store/tex/blue-paint-nrm.webp
+    tangcheng/store/tex/blue-paint-orm.webp
+    tangcheng/store/tex/ceil-tile-col.webp
+    tangcheng/store/tex/ceil-tile-nrm.webp
+    tangcheng/store/tex/ceil-tile-orm.webp
+    tangcheng/store/tex/conc-col.webp
+    tangcheng/store/tex/conc-nrm.webp
+    tangcheng/store/tex/conc-orm.webp
+    tangcheng/store/tex/epoxy-col.webp
+    tangcheng/store/tex/epoxy-nrm.webp
+    tangcheng/store/tex/epoxy-orm.webp
+    tangcheng/store/tex/floor-tile-col.webp
+    tangcheng/store/tex/floor-tile-nrm.webp
+    tangcheng/store/tex/floor-tile-orm.webp
+    tangcheng/store/tex/goods-col.webp
+    tangcheng/store/tex/goods-nrm.webp
+    tangcheng/store/tex/goods-orm.webp
+    tangcheng/store/tex/grey-paint-col.webp
+    tangcheng/store/tex/grey-paint-nrm.webp
+    tangcheng/store/tex/grey-paint-orm.webp
+    tangcheng/store/tex/kraft-col.webp
+    tangcheng/store/tex/kraft-nrm.webp
+    tangcheng/store/tex/kraft-orm.webp
+    tangcheng/store/tex/laminate-col.webp
+    tangcheng/store/tex/laminate-nrm.webp
+    tangcheng/store/tex/laminate-orm.webp
+    tangcheng/store/tex/orange-paint-col.webp
+    tangcheng/store/tex/orange-paint-nrm.webp
+    tangcheng/store/tex/orange-paint-orm.webp
+    tangcheng/store/tex/plastic-dark-col.webp
+    tangcheng/store/tex/plastic-dark-nrm.webp
+    tangcheng/store/tex/plastic-dark-orm.webp
+    tangcheng/store/tex/plastic-red-col.webp
+    tangcheng/store/tex/plastic-red-nrm.webp
+    tangcheng/store/tex/plastic-red-orm.webp
+    tangcheng/store/tex/print-col.webp
+    tangcheng/store/tex/print-nrm.webp
+    tangcheng/store/tex/print-orm.webp
+    tangcheng/store/tex/rack-perf-col.webp
+    tangcheng/store/tex/rack-perf-nrm.webp
+    tangcheng/store/tex/rack-perf-orm.webp
+    tangcheng/store/tex/rubber-col.webp
+    tangcheng/store/tex/rubber-nrm.webp
+    tangcheng/store/tex/rubber-orm.webp
+    tangcheng/store/tex/stainless-col.webp
+    tangcheng/store/tex/stainless-nrm.webp
+    tangcheng/store/tex/stainless-orm.webp
+    tangcheng/store/tex/steel-dark-col.webp
+    tangcheng/store/tex/steel-dark-nrm.webp
+    tangcheng/store/tex/steel-dark-orm.webp
+    tangcheng/store/tex/steel-perf-col.webp
+    tangcheng/store/tex/steel-perf-nrm.webp
+    tangcheng/store/tex/steel-perf-orm.webp
+    tangcheng/store/tex/steel-white-col.webp
+    tangcheng/store/tex/steel-white-nrm.webp
+    tangcheng/store/tex/steel-white-orm.webp
+    tangcheng/store/tex/wall-col.webp
+    tangcheng/store/tex/wall-nrm.webp
+    tangcheng/store/tex/wall-orm.webp
+    tangcheng/store/tex/wood-col.webp
+    tangcheng/store/tex/wood-nrm.webp
+    tangcheng/store/tex/wood-orm.webp
+    tangcheng/store/tex/yellow-paint-col.webp
+    tangcheng/store/tex/yellow-paint-nrm.webp
+    tangcheng/store/tex/yellow-paint-orm.webp
     tangcheng/tex/decals/1k/atlas.webp
     tangcheng/tex/decals/2k/atlas.webp
     tangcheng/tex/decals/recipe.json

@@ -1,0 +1,1 @@
+{"what":"《下班》賣場烘焙光照（光照圖、立體光圖、商品的光）與合併後的模型","by":"tools/sandbox/tangcheng/store-bake/run.sh","from":"_tc-store-plan.ts 的場地、store/mesh 與 store/tex（授權見各自的 recipe）","tool":"Blender Cycles＋OpenImageDenoise","license":"自製","files":["b-m.webp","b.webp","f-m.webp","f.webp","g.webp","index.json","props.bin","props.json","recipe.json","vb.webp","vf.webp"]}
