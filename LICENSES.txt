@@ -3,6 +3,7 @@
 
 ■ 夜班超市的人物、手、音效（tangcheng/scare/，逐檔來源見各 recipe.json）
   開襟衫（shelf/customer.glb 內）："Lusekofta" by Mindfront (Sweden)，CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ ；已改形並重新上色
+  毛衣（trash/granny.glb 內）：同上 "Lusekofta"；鞋："Comfortable Sneakers" by punkduck，CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/ ；皆已改形並重新上色
   人體、皮膚、其他衣物：MakeHuman／MPFB 與其社群素材（CC0）；走路與站姿動作：Adobe Mixamo（隨角色合併發行）
   音效：Freesound 的 CC0 錄音與本作程式合成；人聲：Qwen3-TTS（Apache-2.0）以文字描述生成，不是任何真人
 部分平面美術以 Midjourney 生成後於本地加工。
@@ -728,26 +729,6 @@
     tangcheng/goods/atlas.json
     tangcheng/goods/manifest.json
 
-■ 地下街 3D 小玩具（Tencent Hunyuan3D 2.x 本機生成，本作 Blender 減面；逐件確認無人形）
-  授權：Tencent Hunyuan 3D 2.0 Community License
-  模型：Powered by Tencent Hunyuan.
-  Notice: Tencent Hunyuan 3D 2.0 is licensed under the Tencent Hunyuan 3D 2.0 Community License Agreement, Copyright © 2025 Tencent. All Rights Reserved. The trademark rights of “Tencent Hunyuan” are owned by Tencent or its affiliate.
-  注意：Hunyuan3D 2.0 社群授權不適用於歐盟、英國、南韓（Territory 以外），其產出也不得在該地區使用、散布或展示。
-  檔案（7）：
-    tangcheng/goods/models/toy-ant.glb
-    tangcheng/goods/models/toy-bakery.glb
-    tangcheng/goods/models/toy-car.glb
-    tangcheng/goods/models/toy-grasshopper.glb
-    tangcheng/goods/models/toy-knot.glb
-    tangcheng/goods/models/toy-rat.glb
-    tangcheng/goods/models/toy-train.glb
-
-■ 本機生成：RealVisXL 產品照（純文字提示詞）→ Hunyuan3D-2 turbo → Blender 整理；配方 goods2/recipe.json
-  授權：本地 Hunyuan3D 生成：RealVisXL V5：CreativeML Open RAIL++-M；Hunyuan3D：Tencent Hunyuan 3D 2.0 Community License
-  模型：RealVisXL_V5.0_fp16 → Hunyuan3D-2 2.0-turbo 形狀＋paint 貼圖 → Blender 減面
-  檔案（1）：
-    tangcheng/goods2/models/cam-compact.glb
-
 ■ 本機生成：RealVisXL 產品照、抽象封面、藥丸照、布紋、雜誌照 → tools/art/goods2/build_pack.py 程式排版、加字；底片盒、卡帶、CD、藥盒版面、書背、電視畫面（雜訊、待機藍、彩條）、筆記本、油漆罐標、洞洞板全程式畫；家電外箱與文具／工具吊卡的產品照為 RealVisXL 生圖
   授權：RealVisXL V5：CreativeML Open RAIL++-M（輸出可商用）；字型 Noto Sans TC／Noto Serif TC／GenSen Rounded 2 TW：SIL OFL 1.1
   模型：RealVisXL_V5.0_fp16（30 步 dpmpp_2m karras）
@@ -763,87 +744,11 @@
     tangcheng/goods2/pack2-2048.webp
     tangcheng/goods2/recipe.json
 
-■ 本機生成：第 6 項概念圖 A → Qwen-Image-Edit 整理正面＋多角度 LoRA 側背 → Hunyuan3D-2mv 形狀 → Blender 減面；本專案自產，未用參考照
-  授權：Qwen 系列與兩個 LoRA：Apache-2.0；Hunyuan3D-2／2mv：Tencent Hunyuan 3D 2.0 Community License（台灣可商用；歐盟、英國、南韓不適用；月活 >1M 另簽）；來源概念圖 FLUX.1 [dev] 輸出（見 art-src/tangcheng/concepts/recipe.json）
-  模型：Qwen-Image-Edit-2511 Q4_K_M GGUF＋Lightning 4 步 LoRA（＋fal Multiple-Angles LoRA 生側背）；Hunyuan3D-2mv hunyuan3d-dit-v2-mv-turbo（只要形狀，不烤貼圖）；Blender 5.2 減面
-  檔案（1）：
-    tangcheng/models/atrium-sculpture.glb
-
-■ 本地 Hunyuan3D 生成：特色店（U5／U5b／U5c）與 goods2 主角道具；RealVisXL 白底產品照（純文字提示詞）→ Hunyuan3D-2.1 → Blender finish_prop.py；配方 models/feature/recipe.json
-  授權：本地 Hunyuan3D 生成：RealVisXL V5：CreativeML Open RAIL++-M；Hunyuan3D：Tencent Hunyuan 3D 2.0 Community License（不得在歐盟／英國／南韓展示，--strip-hunyuan 剔除）
-  模型：RealVisXL_V5.0_fp16 → Hunyuan3D-2.1 形狀＋paint 貼圖 → Blender 減面
-  檔案（25）：
-    tangcheng/models/feature/books-globe.glb
-    tangcheng/models/feature/books-stack.glb
-    tangcheng/models/feature/candy-candyjar.glb
-    tangcheng/models/feature/candy-snackbag.glb
-    tangcheng/models/feature/cloth-jacket.glb
-    tangcheng/models/feature/cloth-sweaters.glb
-    tangcheng/models/feature/elec-cooker.glb
-    tangcheng/models/feature/elec-fan.glb
-    tangcheng/models/feature/elec-radio.glb
-    tangcheng/models/feature/pharmacy-mortar.glb
-    tangcheng/models/feature/pharmacy-tonic.glb
-    tangcheng/models/feature/photo-camera.glb
-    tangcheng/models/feature/photo-tlr.glb
-    tangcheng/models/feature/recipe.json
-    tangcheng/models/feature/records-speaker.glb
-    tangcheng/models/feature/records-turntable.glb
-    tangcheng/models/feature/stat-pencilcup.glb
-    tangcheng/models/feature/stat-sharpener.glb
-    tangcheng/models/feature/tea-scale.glb
-    tangcheng/models/feature/tea-teabag.glb
-    tangcheng/models/feature/tea-teapot.glb
-    tangcheng/models/feature/toy-tincar.glb
-    tangcheng/models/feature/toy-train.glb
-    tangcheng/models/feature/watch-mantel.glb
-    tangcheng/models/feature/watch-wallclock.glb
-
 ■ 本機生成：RealVisXL 白底產品照（純文字提示詞）裁切；配方 models/feature/recipe.json 的 tea-tin.jpg
   授權：RealVisXL V5：CreativeML Open RAIL++-M（輸出可商用）
   模型：RealVisXL_V5.0_fp16
   檔案（1）：
     tangcheng/models/feature/tea-tin.webp
-
-■ 本機生成：RealVisXL 產品照（純文字提示詞）→ Hunyuan3D-2 turbo → Blender 整理；未用參考照當貼圖
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（產出不受授權方主張權利）；Hunyuan3D-2：Tencent Hunyuan 3D 2.0 Community License（台灣可商用；歐盟、英國、南韓不適用；月活 >1M 另簽）
-  模型：RealVisXL_V5.0_fp16（30 步 dpmpp_2m karras cfg 5，1024²）→ Hunyuan3D-2 2.0-turbo 形狀＋paint-v2-0-turbo 貼圖（4 萬面）→ Blender 5.2 轉向、減面、縮尺寸、貼圖 1024 JPEG q85
-  檔案（12）：
-    tangcheng/models/fixtures/chair.glb
-    tangcheng/models/fixtures/crt.glb
-    tangcheng/models/fixtures/mower.glb
-    tangcheng/models/fixtures/recipe.json
-    tangcheng/models/fixtures/scrubber.glb
-    tangcheng/models/fixtures/skate.glb
-    tangcheng/models/vehicles/bumper.glb
-    tangcheng/models/vehicles/forklift.glb
-    tangcheng/models/vehicles/hatch.glb
-    tangcheng/models/vehicles/recipe.json
-    tangcheng/models/vehicles/scooter.glb
-    tangcheng/models/vehicles/sedan.glb
-
-■ 本機生成：RealVisXL 產品照（純文字提示詞）→ Hunyuan3D-2 turbo → Blender 整理；未用參考照
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（產出不受授權方主張權利）；Hunyuan3D-2：Tencent Hunyuan 3D 2.0 Community License（台灣可商用；歐盟、英國、南韓不適用；月活 >1M 另簽）
-  模型：RealVisXL_V5.0_fp16（30 步 dpmpp_2m karras cfg 5，1024²）→ Hunyuan3D-2 2.0-turbo 形狀＋paint-v2-0-turbo 貼圖（4 萬面）→ Blender 5.2 減面、縮尺寸、貼圖 1024 JPEG q85
-  檔案（10）：
-    tangcheng/models/props/bench.glb
-    tangcheng/models/props/bin.glb
-    tangcheng/models/props/claw.glb
-    tangcheng/models/props/extinguisher.glb
-    tangcheng/models/props/phone.glb
-    tangcheng/models/props/photo.glb
-    tangcheng/models/props/recipe.json
-    tangcheng/models/props/seats.glb
-    tangcheng/models/props/sortbins.glb
-    tangcheng/models/props/vending.glb
-
-■ 本機生成：第 8 項概念圖 → Qwen-Image-Edit 整理側面＋多角度 LoRA 側背 → Hunyuan3D-2mv 形狀 → hunyuan3d-paint 貼圖 → 照概念圖取色＋褪色 → Blender 整理；本專案自產，未用參考照
-  授權：Qwen 系列與兩個 LoRA：Apache-2.0；Hunyuan3D-2／2mv（含 paint）：Tencent Hunyuan 3D 2.0 Community License（台灣可商用；歐盟、英國、南韓不適用；月活 >1M 另簽）；來源概念圖 FLUX.1 [dev] 輸出（見 art-src/tangcheng/concepts/recipe.json）
-  模型：Qwen-Image-Edit-2511 Q4_K_M GGUF＋Lightning 4 步 LoRA（＋fal Multiple-Angles LoRA 生側背）；Hunyuan3D-2mv hunyuan3d-dit-v2-mv-turbo（形狀）＋Hunyuan3D-2 hunyuan3d-paint-v2-0-turbo（貼圖）；Blender 5.2
-  檔案（3）：
-    tangcheng/models/recipe.json
-    tangcheng/models/ride-car.glb
-    tangcheng/models/ride-train.glb
 
 ■ 本機生成：local-gen-work/tangcheng-terrain/gen_fix9.py facade（numpy 程式化，CPU）
   授權：純程式生成（numpy，無模型、無參考照）；可商用、可公開
@@ -1217,6 +1122,16 @@
     tangcheng/scare/audio/puff.ogg
     tangcheng/scare/audio/switch.ogg
     tangcheng/scare/audio/unlock.ogg
+    tangcheng/scare/chill/close.ogg
+    tangcheng/scare/chill/labels.webp
+    tangcheng/scare/chill/land.ogg
+    tangcheng/scare/chill/man.glb
+    tangcheng/scare/chill/pick.ogg
+    tangcheng/scare/chill/recipe.json
+    tangcheng/scare/chill/roll.ogg
+    tangcheng/scare/chill/row.ogg
+    tangcheng/scare/chill/seal.ogg
+    tangcheng/scare/chill/tap.ogg
     tangcheng/scare/decoy/audio/hit.ogg
     tangcheng/scare/decoy/audio/look-m.ogg
     tangcheng/scare/decoy/audio/look.ogg
@@ -1276,29 +1191,50 @@
     tangcheng/scare/till/audio/neighbour.ogg
     tangcheng/scare/till/recipe.json
     tangcheng/scare/till/woman.glb
+    tangcheng/scare/trash/granny.glb
+    tangcheng/scare/trash/recipe.json
+    tangcheng/scare/trash/t-bag.ogg
+    tangcheng/scare/trash/t-gasp.ogg
+    tangcheng/scare/trash/t-rub.ogg
+    tangcheng/scare/trash/t-swing.ogg
+    tangcheng/scare/trash/t-wheel.ogg
+    tangcheng/scare/trash/trash.glb
+    tangcheng/store/arcade.glb
     tangcheng/store/bake/b-m.webp
     tangcheng/store/bake/b.webp
     tangcheng/store/bake/f-m.webp
     tangcheng/store/bake/f.webp
     tangcheng/store/bake/g.webp
     tangcheng/store/bake/index.json
+    tangcheng/store/bake/late.bin
+    tangcheng/store/bake/late.json
     tangcheng/store/bake/props.bin
     tangcheng/store/bake/props.json
     tangcheng/store/bake/recipe.json
     tangcheng/store/bake/vb.webp
     tangcheng/store/bake/vf.webp
+    tangcheng/store/hero.glb
+    tangcheng/store/mesh/aircon.glb
     tangcheng/store/mesh/arcade-col.glb
     tangcheng/store/mesh/bale.glb
     tangcheng/store/mesh/baler.glb
+    tangcheng/store/mesh/basket-return.glb
     tangcheng/store/mesh/baskets.glb
+    tangcheng/store/mesh/bin.glb
     tangcheng/store/mesh/bollard.glb
+    tangcheng/store/mesh/cabinet-mw.glb
     tangcheng/store/mesh/cage.glb
+    tangcheng/store/mesh/cigcase-2.glb
     tangcheng/store/mesh/cigcase.glb
+    tangcheng/store/mesh/clock-duct.glb
+    tangcheng/store/mesh/clock-wall.glb
     tangcheng/store/mesh/coinlocker.glb
     tangcheng/store/mesh/coldroom-frame.glb
     tangcheng/store/mesh/column-1f.glb
     tangcheng/store/mesh/column-b1.glb
     tangcheng/store/mesh/column-poster.glb
+    tangcheng/store/mesh/conduit-2.glb
+    tangcheng/store/mesh/conduit-2c.glb
     tangcheng/store/mesh/cooler-door-88.glb
     tangcheng/store/mesh/cooler-end.glb
     tangcheng/store/mesh/corner-guard.glb
@@ -1306,19 +1242,42 @@
     tangcheng/store/mesh/ctn-b.glb
     tangcheng/store/mesh/ctn-c.glb
     tangcheng/store/mesh/ctn-d.glb
+    tangcheng/store/mesh/dado-1120.glb
+    tangcheng/store/mesh/dado-140.glb
+    tangcheng/store/mesh/dado-270.glb
+    tangcheng/store/mesh/dado-300.glb
+    tangcheng/store/mesh/dado-3000.glb
+    tangcheng/store/mesh/dado-420.glb
+    tangcheng/store/mesh/dado-480.glb
     tangcheng/store/mesh/dept-sign-0.glb
     tangcheng/store/mesh/dept-sign-1.glb
     tangcheng/store/mesh/dept-sign-2.glb
+    tangcheng/store/mesh/desk-high-2.glb
     tangcheng/store/mesh/desk-high.glb
+    tangcheng/store/mesh/desk-low-2.glb
     tangcheng/store/mesh/desk-low.glb
     tangcheng/store/mesh/desk-sign.glb
+    tangcheng/store/mesh/desk-stuff.glb
+    tangcheng/store/mesh/dispenser.glb
+    tangcheng/store/mesh/dock-ctl.glb
+    tangcheng/store/mesh/dock-jamb-l.glb
+    tangcheng/store/mesh/dock-jamb.glb
+    tangcheng/store/mesh/dock-sign.glb
     tangcheng/store/mesh/door-head-120.glb
     tangcheng/store/mesh/door-head-260.glb
+    tangcheng/store/mesh/door-lever.glb
+    tangcheng/store/mesh/door-wc.glb
     tangcheng/store/mesh/duct.glb
     tangcheng/store/mesh/elecbox.glb
     tangcheng/store/mesh/exit-sign-hang.glb
     tangcheng/store/mesh/exit-sign.glb
+    tangcheng/store/mesh/extinguisher.glb
+    tangcheng/store/mesh/fire-door.glb
+    tangcheng/store/mesh/firstaid.glb
     tangcheng/store/mesh/flats.glb
+    tangcheng/store/mesh/frame-staff.glb
+    tangcheng/store/mesh/frame-swing-s.glb
+    tangcheng/store/mesh/frame-swing.glb
     tangcheng/store/mesh/freezer-door-70.glb
     tangcheng/store/mesh/freezer-door-77.glb
     tangcheng/store/mesh/freezer-end.glb
@@ -1340,12 +1299,14 @@
     tangcheng/store/mesh/g-cup.glb
     tangcheng/store/mesh/g-fruit-l.glb
     tangcheng/store/mesh/g-fruit.glb
+    tangcheng/store/mesh/g-gift.glb
     tangcheng/store/mesh/g-heap.glb
     tangcheng/store/mesh/g-pack.glb
     tangcheng/store/mesh/g-rice.glb
     tangcheng/store/mesh/g-tin.glb
     tangcheng/store/mesh/g-tissue.glb
     tangcheng/store/mesh/g-toy.glb
+    tangcheng/store/mesh/gift-stack.glb
     tangcheng/store/mesh/gondola-bay-145-a.glb
     tangcheng/store/mesh/gondola-bay-145-b.glb
     tangcheng/store/mesh/gondola-bay-180-a.glb
@@ -1354,11 +1315,15 @@
     tangcheng/store/mesh/gondola-end-145-50.glb
     tangcheng/store/mesh/gondola-end-180-30.glb
     tangcheng/store/mesh/gondola-end-180-50.glb
+    tangcheng/store/mesh/gum-rack.glb
     tangcheng/store/mesh/hand-truck.glb
+    tangcheng/store/mesh/hook-sign.glb
+    tangcheng/store/mesh/hydrant-box.glb
     tangcheng/store/mesh/lamp-110.glb
     tangcheng/store/mesh/lamp-115.glb
     tangcheng/store/mesh/lamp-120.glb
     tangcheng/store/mesh/lamp-b1.glb
+    tangcheng/store/mesh/lamp-wall.glb
     tangcheng/store/mesh/lane-sign-1.glb
     tangcheng/store/mesh/lane-sign-2.glb
     tangcheng/store/mesh/lane-sign-3.glb
@@ -1366,18 +1331,27 @@
     tangcheng/store/mesh/lift-frame.glb
     tangcheng/store/mesh/lift-leaf.glb
     tangcheng/store/mesh/lift-sill.glb
+    tangcheng/store/mesh/locker-top.glb
+    tangcheng/store/mesh/mop.glb
     tangcheng/store/mesh/mullion.glb
+    tangcheng/store/mesh/notice-dock.glb
+    tangcheng/store/mesh/notice-staff.glb
     tangcheng/store/mesh/notice.glb
+    tangcheng/store/mesh/outlet.glb
     tangcheng/store/mesh/pack-table.glb
     tangcheng/store/mesh/pallet-up.glb
     tangcheng/store/mesh/pallet.glb
     tangcheng/store/mesh/pipe-drain.glb
     tangcheng/store/mesh/pipe-fire.glb
+    tangcheng/store/mesh/pipe-v.glb
     tangcheng/store/mesh/prep-table-160.glb
     tangcheng/store/mesh/prep-table-360.glb
     tangcheng/store/mesh/produce-120.glb
     tangcheng/store/mesh/produce-125.glb
     tangcheng/store/mesh/produce-end.glb
+    tangcheng/store/mesh/produce-trim-120.glb
+    tangcheng/store/mesh/produce-trim-125.glb
+    tangcheng/store/mesh/produce-trim-end.glb
     tangcheng/store/mesh/rack-102.glb
     tangcheng/store/mesh/rack-115.glb
     tangcheng/store/mesh/rack-31.glb
@@ -1387,20 +1361,46 @@
     tangcheng/store/mesh/rack-55-12.glb
     tangcheng/store/mesh/rack-69-11.glb
     tangcheng/store/mesh/rack-69-12.glb
+    tangcheng/store/mesh/rail-ads-b.glb
+    tangcheng/store/mesh/rail-ads.glb
+    tangcheng/store/mesh/sheet-b1.glb
+    tangcheng/store/mesh/sheet-cal.glb
+    tangcheng/store/mesh/sheet-check.glb
+    tangcheng/store/mesh/sheet-nosmoke.glb
+    tangcheng/store/mesh/sheet-rule.glb
+    tangcheng/store/mesh/sheet-tel.glb
     tangcheng/store/mesh/shutter.glb
+    tangcheng/store/mesh/skirt-05.glb
+    tangcheng/store/mesh/skirt-1.glb
     tangcheng/store/mesh/smoke.glb
     tangcheng/store/mesh/sprinkler.glb
     tangcheng/store/mesh/staff-table.glb
     tangcheng/store/mesh/stafflocker-105.glb
+    tangcheng/store/mesh/stool.glb
+    tangcheng/store/mesh/switch-2.glb
     tangcheng/store/mesh/switch-panel.glb
+    tangcheng/store/mesh/table-stuff.glb
+    tangcheng/store/mesh/till-2.glb
+    tangcheng/store/mesh/till-bags.glb
+    tangcheng/store/mesh/till-idle.glb
     tangcheng/store/mesh/till-rail-6.glb
     tangcheng/store/mesh/till-rail-8.glb
     tangcheng/store/mesh/till.glb
     tangcheng/store/mesh/trolley.glb
     tangcheng/store/mesh/vent-return.glb
     tangcheng/store/mesh/vent-supply.glb
+    tangcheng/store/mesh/wains-160.glb
+    tangcheng/store/mesh/wains-288.glb
+    tangcheng/store/mesh/wains-290.glb
+    tangcheng/store/mesh/wains-340.glb
+    tangcheng/store/mesh/wains-420.glb
+    tangcheng/store/mesh/wains-50.glb
+    tangcheng/store/mesh/wains-928.glb
+    tangcheng/store/mesh/wains-98.glb
     tangcheng/store/mesh/wall-guard-05.glb
+    tangcheng/store/mesh/wall-guard-05c.glb
     tangcheng/store/mesh/wall-guard-1.glb
+    tangcheng/store/mesh/wall-guard-1c.glb
     tangcheng/store/mesh/wall-guard-end.glb
     tangcheng/store/mesh/window-180.glb
     tangcheng/store/mesh/window-209.glb
@@ -1409,9 +1409,12 @@
     tangcheng/store/mesh/window-60.glb
     tangcheng/store/mesh/window-counter.glb
     tangcheng/store/recipe.json
+    tangcheng/store/street.glb
     tangcheng/store/tex/alu-col.webp
     tangcheng/store/tex/alu-nrm.webp
     tangcheng/store/tex/alu-orm.webp
+    tangcheng/store/tex/arcade-m.webp
+    tangcheng/store/tex/arcade.webp
     tangcheng/store/tex/belt-col.webp
     tangcheng/store/tex/belt-nrm.webp
     tangcheng/store/tex/belt-orm.webp
@@ -1436,6 +1439,12 @@
     tangcheng/store/tex/grey-paint-col.webp
     tangcheng/store/tex/grey-paint-nrm.webp
     tangcheng/store/tex/grey-paint-orm.webp
+    tangcheng/store/tex/hero-c-m.webp
+    tangcheng/store/tex/hero-c.webp
+    tangcheng/store/tex/hero-n-m.webp
+    tangcheng/store/tex/hero-n.webp
+    tangcheng/store/tex/hero-r-m.webp
+    tangcheng/store/tex/hero-r.webp
     tangcheng/store/tex/kraft-col.webp
     tangcheng/store/tex/kraft-nrm.webp
     tangcheng/store/tex/kraft-orm.webp
@@ -1472,6 +1481,8 @@
     tangcheng/store/tex/steel-white-col.webp
     tangcheng/store/tex/steel-white-nrm.webp
     tangcheng/store/tex/steel-white-orm.webp
+    tangcheng/store/tex/street-m.webp
+    tangcheng/store/tex/street.webp
     tangcheng/store/tex/wall-col.webp
     tangcheng/store/tex/wall-nrm.webp
     tangcheng/store/tex/wall-orm.webp

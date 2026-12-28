@@ -9,6 +9,6 @@
 
 ## 素材與授權
 
-各檔來源與授權列在 [LICENSES.txt](LICENSES.txt)。女客人的開襟衫："Lusekofta" by Mindfront (Sweden)，CC BY 4.0，已改形並重新上色。部分 3D 模型由 Tencent Hunyuan3D 生成；遊戲引擎 three.js（MIT）。
+各檔來源與授權列在 [LICENSES.txt](LICENSES.txt)。女客人的開襟衫："Lusekofta" by Mindfront (Sweden)，CC BY 4.0，已改形並重新上色。鞋："Comfortable Sneakers" by punkduck，CC BY 3.0，已改形並重新上色。遊戲引擎 three.js（MIT）。
 
 這個 repo 只放編譯後的靜態檔。
