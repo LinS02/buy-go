@@ -1135,12 +1135,12 @@
     tangcheng/scare/decoy/audio/hit.ogg
     tangcheng/scare/decoy/audio/look-m.ogg
     tangcheng/scare/decoy/audio/look.ogg
+    tangcheng/scare/decoy/audio/out-m.ogg
     tangcheng/scare/decoy/audio/rustle.ogg
     tangcheng/scare/decoy/audio/tile-1.ogg
     tangcheng/scare/decoy/audio/tile-2.ogg
     tangcheng/scare/decoy/audio/tile-3.ogg
     tangcheng/scare/decoy/audio/tile-4.ogg
-    tangcheng/scare/decoy/audio/toilet-m.ogg
     tangcheng/scare/decoy/recipe.json
     tangcheng/scare/decoy/woman-stand.glb
     tangcheng/scare/out/audio/drop.ogg
@@ -1149,6 +1149,9 @@
     tangcheng/scare/out/audio/hit.ogg
     tangcheng/scare/out/caller.glb
     tangcheng/scare/out/recipe.json
+    tangcheng/scare/over/o-buzz.ogg
+    tangcheng/scare/over/o-swing.ogg
+    tangcheng/scare/over/recipe.json
     tangcheng/scare/recipe.json
     tangcheng/scare/resident.glb
     tangcheng/scare/restock/audio/basket.ogg
