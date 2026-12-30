@@ -1217,6 +1217,8 @@
     tangcheng/store/bake/vb.webp
     tangcheng/store/bake/vf.webp
     tangcheng/store/hero.glb
+    tangcheng/store/lantern.bin
+    tangcheng/store/mall.bin
     tangcheng/store/mesh/aircon.glb
     tangcheng/store/mesh/arcade-col.glb
     tangcheng/store/mesh/bale.glb
@@ -1454,6 +1456,8 @@
     tangcheng/store/tex/laminate-col.webp
     tangcheng/store/tex/laminate-nrm.webp
     tangcheng/store/tex/laminate-orm.webp
+    tangcheng/store/tex/mall-m.webp
+    tangcheng/store/tex/mall.webp
     tangcheng/store/tex/orange-paint-col.webp
     tangcheng/store/tex/orange-paint-nrm.webp
     tangcheng/store/tex/orange-paint-orm.webp
