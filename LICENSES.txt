@@ -1,2207 +1,529 @@
 下班 — 素材來源與授權
 本作免費、非商業發行。以下逐一列出輸出資料夾裡每個檔案的來源與授權。
 
-■ 夜班超市的人物、手、音效（tangcheng/scare/，逐檔來源見各 recipe.json）
-  開襟衫（shelf/customer.glb 內）："Lusekofta" by Mindfront (Sweden)，CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ ；已改形並重新上色
-  毛衣（trash/granny.glb 內）：同上 "Lusekofta"；鞋："Comfortable Sneakers" by punkduck，CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/ ；皆已改形並重新上色
+■ 必須署名的素材
+  開襟衫（scare/shelf/customer.glb 內）："Lusekofta" by Mindfront (Sweden)，CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ ；已改形並重新上色
+  毛衣（scare/trash/granny.glb 內）：同上 "Lusekofta"；鞋："Comfortable Sneakers" by punkduck，CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/ ；皆已改形並重新上色
   人體、皮膚、其他衣物：MakeHuman／MPFB 與其社群素材（CC0）；走路與站姿動作：Adobe Mixamo（隨角色合併發行）
   音效：Freesound 的 CC0 錄音與本作程式合成；人聲：Qwen3-TTS（Apache-2.0）以文字描述生成，不是任何真人
-部分平面美術以 Midjourney 生成後於本地加工。
-發布版的圖檔已轉成 WebP（路徑同原檔、副檔名改 .webp）、殘響 wav 轉成 FLAC（副檔名改 .flac）、其他音訊降位元率、3D 模型（.glb）重新壓縮幾何與內嵌貼圖、字型（.woff2）只留用得到的字（SIL OFL 1.1 允許子集與重新封裝，授權全文同資料夾）；來源與授權同原檔。
 
-■ 程式（本作）＋打包進 bundle.js 的開源函式庫（three.js — MIT；meshoptimizer — MIT；授權註解見檔尾）
+打包時部分圖檔轉成 WebP、音訊降位元率、3D 模型（.glb）重新壓縮幾何與內嵌貼圖、字型（.woff2）只留用得到的字（SIL OFL 1.1 允許子集與重新封裝，授權全文同資料夾）；來源與授權同原檔。
+
+■ 程式（本作）＋打包進 bundle.js、mart.js 的開源函式庫（three.js — MIT；meshoptimizer — MIT；授權註解見檔尾）
     LICENSES.txt
     bundle.js
+    mart.js
     index.html
     manifest.webmanifest
-    tangcheng/manifest.json
+    assets/mart/plan.json
 
-■ 連結預覽縮圖（og.jpg）與加入主畫面圖示（本作遊戲截圖：超市夜班、VHS 效果；畫面無人形）
-  授權：本作。標題字「下班」與副標以 Noto Serif TC Black 繪製（SIL OFL 1.1，Adobe/Google；全文見 tangcheng/fonts/NotoSerifTC-OFL.txt）
-  檔案（4）：
-    apple-touch-icon.png
+■ 連結預覽縮圖（og.jpg）與加入主畫面圖示：本作遊戲截圖（超市夜班、錄影帶效果；畫面無人形）
+  授權：本作。標題字以 Noto Serif TC Black 繪製（SIL OFL 1.1，Adobe/Google）
+    og.jpg
     icon-192.png
     icon-512.png
-    og.jpg
-
-■ 本專案程式合成（numpy／scipy；synth2.py 延伸 synth_amb.py），無取樣、無參考音檔、無人聲
-  授權：本專案程式合成（numpy／scipy）；無取樣、無參考音檔、無生成模型、無人聲；可商用
-  模型：無生成模型；純程式波形（CLAP 只用來挑選）
-  檔案（9）：
-    tangcheng/audio/amb/amb-atrium.loop.json
-    tangcheng/audio/amb/amb-atrium.m4a
-    tangcheng/audio/amb/amb-atrium.ogg
-    tangcheng/audio/amb/amb-b2-dark.loop.json
-    tangcheng/audio/amb/amb-b2-dark.m4a
-    tangcheng/audio/amb/amb-b2-dark.ogg
-    tangcheng/audio/amb/amb-corridor.loop.json
-    tangcheng/audio/amb/amb-corridor.m4a
-    tangcheng/audio/amb/amb-corridor.ogg
-
-■ 本專案程式合成（numpy／scipy），無取樣、無參考音檔、無人聲
-  授權：本專案程式合成（numpy／scipy）；無取樣、無參考音檔、無生成模型、無人聲；可商用
-  模型：無生成模型；純程式波形（CLAP 只用來挑選）
-  檔案（4）：
-    tangcheng/audio/amb/amb-roof-wind.loop.json
-    tangcheng/audio/amb/amb-roof-wind.m4a
-    tangcheng/audio/amb/amb-roof-wind.ogg
-    tangcheng/audio/amb/recipe.json
-
-■ CC0／公有領域實錄剪接＋本專案程式合成
-  授權：BigSoundBank（Joseph SARDIN）CC0 1.0，可商用、免署名；其餘本專案程式合成；可商用、無人聲
-  模型：無生成模型；純程式處理（numpy／scipy）
-  檔案（13）：
-    tangcheng/audio/amb/recipe-trace.json
-    tangcheng/audio/amb/trace-far-machines.loop.json
-    tangcheng/audio/amb/trace-far-machines.m4a
-    tangcheng/audio/amb/trace-far-machines.ogg
-    tangcheng/audio/amb/trace-shutter-stall.loop.json
-    tangcheng/audio/amb/trace-shutter-stall.m4a
-    tangcheng/audio/amb/trace-shutter-stall.ogg
-    tangcheng/audio/amb/trace-starter.loop.json
-    tangcheng/audio/amb/trace-starter.m4a
-    tangcheng/audio/amb/trace-starter.ogg
-    tangcheng/audio/amb/trace-vending.loop.json
-    tangcheng/audio/amb/trace-vending.m4a
-    tangcheng/audio/amb/trace-vending.ogg
-
-■ CC0／公有領域實錄剪接＋本專案程式合成
-  授權：Public domain；其餘本專案程式合成；可商用、無人聲
-  模型：無生成模型；純程式處理（numpy／scipy）
-  檔案（6）：
-    tangcheng/audio/amb/trace-bag.loop.json
-    tangcheng/audio/amb/trace-bag.m4a
-    tangcheng/audio/amb/trace-bag.ogg
-    tangcheng/audio/amb/trace-far-objects.loop.json
-    tangcheng/audio/amb/trace-far-objects.m4a
-    tangcheng/audio/amb/trace-far-objects.ogg
-
-■ CC0／公有領域實錄剪接＋本專案程式合成
-  授權：本專案程式合成；其餘本專案程式合成；可商用、無人聲
-  模型：無生成模型；純程式處理（numpy／scipy）
-  檔案（3）：
-    tangcheng/audio/amb/trace-escalator-wake.loop.json
-    tangcheng/audio/amb/trace-escalator-wake.m4a
-    tangcheng/audio/amb/trace-escalator-wake.ogg
-
-■ CC0／公有領域實錄剪接＋本專案程式合成
-  授權：CC0 1.0；其餘本專案程式合成；可商用、無人聲
-  模型：無生成模型；純程式處理（numpy／scipy）
-  檔案（3）：
-    tangcheng/audio/amb/trace-freezer-defrost.loop.json
-    tangcheng/audio/amb/trace-freezer-defrost.m4a
-    tangcheng/audio/amb/trace-freezer-defrost.ogg
-
-■ 本專案程式合成
-  授權：本專案程式合成；可商用、無人聲
-  模型：無生成模型；純程式處理（numpy／scipy）
-  檔案（6）：
-    tangcheng/audio/amb/trace-hangers.loop.json
-    tangcheng/audio/amb/trace-hangers.m4a
-    tangcheng/audio/amb/trace-hangers.ogg
-    tangcheng/audio/amb/trace-tv-static.loop.json
-    tangcheng/audio/amb/trace-tv-static.m4a
-    tangcheng/audio/amb/trace-tv-static.ogg
-
-■ BigSoundBank（Joseph SARDIN）Falling sheet steel bar #1，https://bigsoundbank.com/falling-sheet-steel-bar-1-s1771.html
-  授權：CC0 1.0；再加工後可商用、免署名
-  模型：無生成模型；純程式處理（numpy／scipy）
-  檔案（3）：
-    tangcheng/audio/amb/vast/far-clang.loop.json
-    tangcheng/audio/amb/vast/far-clang.m4a
-    tangcheng/audio/amb/vast/far-clang.ogg
-
-■ 本專案程式合成
-  授權：本專案程式合成（numpy／scipy），無生成模型、無人聲；可商用
-  模型：無生成模型；純程式處理（numpy／scipy）
-  檔案（12）：
-    tangcheng/audio/amb/vast/far-escalator.loop.json
-    tangcheng/audio/amb/vast/far-escalator.m4a
-    tangcheng/audio/amb/vast/far-escalator.ogg
-    tangcheng/audio/amb/vast/far-pipe.loop.json
-    tangcheng/audio/amb/vast/far-pipe.m4a
-    tangcheng/audio/amb/vast/far-pipe.ogg
-    tangcheng/audio/amb/vast/vast-abyss.loop.json
-    tangcheng/audio/amb/vast/vast-abyss.m4a
-    tangcheng/audio/amb/vast/vast-abyss.ogg
-    tangcheng/audio/amb/vast/vast-deep.loop.json
-    tangcheng/audio/amb/vast/vast-deep.m4a
-    tangcheng/audio/amb/vast/vast-deep.ogg
-
-■ BigSoundBank（Joseph SARDIN）Metal barrier: Closure #1，https://bigsoundbank.com/grinding-metal-barrier-closure-1-s2358.html
-  授權：CC0 1.0；再加工後可商用、免署名
-  模型：無生成模型；純程式處理（numpy／scipy）
-  檔案（3）：
-    tangcheng/audio/amb/vast/far-firedoor.loop.json
-    tangcheng/audio/amb/vast/far-firedoor.m4a
-    tangcheng/audio/amb/vast/far-firedoor.ogg
-
-■ 本專案自產 sfx/steps/terrazzo-walk-3（第 16 項）再加工
-  授權：本專案自產（來源 CC0）；可商用
-  模型：無生成模型；純程式處理（numpy／scipy）
-  檔案（7）：
-    tangcheng/audio/amb/vast/far-self-echo-atrium.loop.json
-    tangcheng/audio/amb/vast/far-self-echo-atrium.m4a
-    tangcheng/audio/amb/vast/far-self-echo-atrium.ogg
-    tangcheng/audio/amb/vast/far-self-echo-corridor.loop.json
-    tangcheng/audio/amb/vast/far-self-echo-corridor.m4a
-    tangcheng/audio/amb/vast/far-self-echo-corridor.ogg
-    tangcheng/audio/amb/vast/recipe.json
-
-■ 本專案自產 sfx/shutter-down-a 再加工
-  授權：本專案自產；可商用
-  模型：無生成模型；純程式處理（numpy／scipy）
-  檔案（3）：
-    tangcheng/audio/amb/vast/far-shutter.loop.json
-    tangcheng/audio/amb/vast/far-shutter.m4a
-    tangcheng/audio/amb/vast/far-shutter.ogg
-
-■ 本機生成（ACE-Step 1.5 text2music），本專案自產
-  授權：ACE-Step 1.5（MIT）本機生成，輸出可商用；無取樣、無參考音檔
-  模型：ACE-Step 1.5 turbo（acestep-v15-turbo）＋ 5Hz LM 1.7B，MLX，text2music，steps 8，shift 3.0
-  檔案（12）：
-    tangcheng/audio/bgm/mall-1996-a.loop.json
-    tangcheng/audio/bgm/mall-1996-a.m4a
-    tangcheng/audio/bgm/mall-1996-a.ogg
-    tangcheng/audio/bgm/mall-1996-b.loop.json
-    tangcheng/audio/bgm/mall-1996-b.m4a
-    tangcheng/audio/bgm/mall-1996-b.ogg
-    tangcheng/audio/bgm/mall-2007-a.loop.json
-    tangcheng/audio/bgm/mall-2007-a.m4a
-    tangcheng/audio/bgm/mall-2007-a.ogg
-    tangcheng/audio/bgm/mall-2007-b.loop.json
-    tangcheng/audio/bgm/mall-2007-b.m4a
-    tangcheng/audio/bgm/mall-2007-b.ogg
-
-■ ACE-Step 1.5 本機生成（text2music，seed 2600）
-  授權：ACE-Step 1.5（MIT）本機生成，輸出可商用；無取樣、無參考音檔
-  模型：ACE-Step 1.5 turbo＋5Hz LM 1.7B（MLX）
-  檔案（4）：
-    tangcheng/audio/bgm/mall-2000-a.loop.json
-    tangcheng/audio/bgm/mall-2000-a.m4a
-    tangcheng/audio/bgm/mall-2000-a.ogg
-    tangcheng/audio/bgm/recipe.json
-
-■ 本專案自產：mall-1996-a（第 1 項）的 DSP 後製，未重新生成
-  授權：來源 mall-1996-a（ACE-Step 1.5 MIT 本機生成，可商用）；後製外掛 Dragonfly Reverb（GPL-3，只用來處理音訊，輸出不受 GPL 約束）；無取樣、無參考音檔
-  模型：無生成模型；pedalboard 0.9.25 內建效果＋Dragonfly Hall Reverb VST3（GPL-3）
-  檔案（6）：
-    tangcheng/audio/bgm/mall-2026-pa-a.loop.json
-    tangcheng/audio/bgm/mall-2026-pa-a.m4a
-    tangcheng/audio/bgm/mall-2026-pa-a.ogg
-    tangcheng/audio/bgm/mall-2026-pa-b.loop.json
-    tangcheng/audio/bgm/mall-2026-pa-b.m4a
-    tangcheng/audio/bgm/mall-2026-pa-b.ogg
-
-■ 本專案程式合成（numpy／scipy），無生成模型、無人聲；遠處鐵捲門與腳步的乾聲取自本專案自產的 sfx/shutter-down-a、sfx/steps/terrazzo-walk-3 再加工；可商用
-  授權：本專案程式合成（numpy／scipy），無生成模型、無人聲；遠處鐵捲門與腳步的乾聲取自本專案自產的 sfx/shutter-down-a、sfx/steps/terrazzo-walk-3 再加工；可商用
-  模型：無生成模型；純程式合成
-  檔案（4）：
-    tangcheng/audio/ir/recipe.json
-    tangcheng/audio/ir/vast-abyss.flac
-    tangcheng/audio/ir/vast-corridor.flac
-    tangcheng/audio/ir/vast-escalator-well.flac
-
-■ 本專案程式合成（numpy／scipy），無取樣、無參考音檔（art-src/_reference/audio/ 沒有可用的）
-  授權：本專案程式合成（numpy／scipy）；無取樣、無參考音檔、無生成模型；可商用
-  模型：無生成模型；純程式波形（CLAP 只用來挑選）
-  檔案（28）：
-    tangcheng/audio/sfx/escalator-a.loop.json
-    tangcheng/audio/sfx/escalator-a.m4a
-    tangcheng/audio/sfx/escalator-a.ogg
-    tangcheng/audio/sfx/escalator-b.loop.json
-    tangcheng/audio/sfx/escalator-b.m4a
-    tangcheng/audio/sfx/escalator-b.ogg
-    tangcheng/audio/sfx/fountain-a.loop.json
-    tangcheng/audio/sfx/fountain-a.m4a
-    tangcheng/audio/sfx/fountain-a.ogg
-    tangcheng/audio/sfx/fountain-b.loop.json
-    tangcheng/audio/sfx/fountain-b.m4a
-    tangcheng/audio/sfx/fountain-b.ogg
-    tangcheng/audio/sfx/recipe-machines.json
-    tangcheng/audio/sfx/shutter-down-b.loop.json
-    tangcheng/audio/sfx/shutter-down-b.m4a
-    tangcheng/audio/sfx/shutter-down-b.ogg
-    tangcheng/audio/sfx/shutter-up-a.loop.json
-    tangcheng/audio/sfx/shutter-up-a.m4a
-    tangcheng/audio/sfx/shutter-up-a.ogg
-    tangcheng/audio/sfx/shutter-up-b.loop.json
-    tangcheng/audio/sfx/shutter-up-b.m4a
-    tangcheng/audio/sfx/shutter-up-b.ogg
-    tangcheng/audio/sfx/vent-a.loop.json
-    tangcheng/audio/sfx/vent-a.m4a
-    tangcheng/audio/sfx/vent-a.ogg
-    tangcheng/audio/sfx/vent-b.loop.json
-    tangcheng/audio/sfx/vent-b.m4a
-    tangcheng/audio/sfx/vent-b.ogg
-
-■ 本專案程式合成（numpy／scipy），無取樣、無參考音檔
-  授權：本專案程式合成（numpy／scipy 波形＋pedalboard 0.9.25 內建效果；喇叭版另用 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無取樣、無參考音檔、無生成模型；可商用
-  模型：無生成模型；純程式波形
-  檔案（37）：
-    tangcheng/audio/sfx/lamp-hum-a.loop.json
-    tangcheng/audio/sfx/lamp-hum-a.m4a
-    tangcheng/audio/sfx/lamp-hum-a.ogg
-    tangcheng/audio/sfx/lamp-hum-b.loop.json
-    tangcheng/audio/sfx/lamp-hum-b.m4a
-    tangcheng/audio/sfx/lamp-hum-b.ogg
-    tangcheng/audio/sfx/lamp-hum-c.loop.json
-    tangcheng/audio/sfx/lamp-hum-c.m4a
-    tangcheng/audio/sfx/lamp-hum-c.ogg
-    tangcheng/audio/sfx/lamp-pop-1.loop.json
-    tangcheng/audio/sfx/lamp-pop-1.m4a
-    tangcheng/audio/sfx/lamp-pop-1.ogg
-    tangcheng/audio/sfx/lamp-pop-2.loop.json
-    tangcheng/audio/sfx/lamp-pop-2.m4a
-    tangcheng/audio/sfx/lamp-pop-2.ogg
-    tangcheng/audio/sfx/lamp-pop-3.loop.json
-    tangcheng/audio/sfx/lamp-pop-3.m4a
-    tangcheng/audio/sfx/lamp-pop-3.ogg
-    tangcheng/audio/sfx/lamp-pop-4.loop.json
-    tangcheng/audio/sfx/lamp-pop-4.m4a
-    tangcheng/audio/sfx/lamp-pop-4.ogg
-    tangcheng/audio/sfx/lamp-pop-5.loop.json
-    tangcheng/audio/sfx/lamp-pop-5.m4a
-    tangcheng/audio/sfx/lamp-pop-5.ogg
-    tangcheng/audio/sfx/pa-chime-a-speaker.loop.json
-    tangcheng/audio/sfx/pa-chime-a-speaker.m4a
-    tangcheng/audio/sfx/pa-chime-a-speaker.ogg
-    tangcheng/audio/sfx/pa-chime-a.loop.json
-    tangcheng/audio/sfx/pa-chime-a.m4a
-    tangcheng/audio/sfx/pa-chime-a.ogg
-    tangcheng/audio/sfx/pa-chime-b-speaker.loop.json
-    tangcheng/audio/sfx/pa-chime-b-speaker.m4a
-    tangcheng/audio/sfx/pa-chime-b-speaker.ogg
-    tangcheng/audio/sfx/pa-chime-b.loop.json
-    tangcheng/audio/sfx/pa-chime-b.m4a
-    tangcheng/audio/sfx/pa-chime-b.ogg
-    tangcheng/audio/sfx/recipe.json
-
-■ 本專案程式合成（numpy／scipy；shut2.py 延伸 synth.py），無取樣、無參考音檔
-  授權：本專案程式合成（numpy／scipy）；無取樣、無參考音檔、無生成模型；可商用
-  模型：無生成模型；純程式波形（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/shutter-down-a.loop.json
-    tangcheng/audio/sfx/shutter-down-a.m4a
-    tangcheng/audio/sfx/shutter-down-a.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-000）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/carpet-run-1.loop.json
-    tangcheng/audio/sfx/steps/carpet-run-1.m4a
-    tangcheng/audio/sfx/steps/carpet-run-1.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-019）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（6）：
-    tangcheng/audio/sfx/steps/carpet-run-2.loop.json
-    tangcheng/audio/sfx/steps/carpet-run-2.m4a
-    tangcheng/audio/sfx/steps/carpet-run-2.ogg
-    tangcheng/audio/sfx/steps/wet-run-4.loop.json
-    tangcheng/audio/sfx/steps/wet-run-4.m4a
-    tangcheng/audio/sfx/steps/wet-run-4.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-026）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/carpet-run-3.loop.json
-    tangcheng/audio/sfx/steps/carpet-run-3.m4a
-    tangcheng/audio/sfx/steps/carpet-run-3.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-015）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（7）：
-    tangcheng/audio/sfx/steps/carpet-run-4.loop.json
-    tangcheng/audio/sfx/steps/carpet-run-4.m4a
-    tangcheng/audio/sfx/steps/carpet-run-4.ogg
-    tangcheng/audio/sfx/steps/recipe.json
-    tangcheng/audio/sfx/steps/wet-run-1.loop.json
-    tangcheng/audio/sfx/steps/wet-run-1.m4a
-    tangcheng/audio/sfx/steps/wet-run-1.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-048）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/carpet-walk-1.loop.json
-    tangcheng/audio/sfx/steps/carpet-walk-1.m4a
-    tangcheng/audio/sfx/steps/carpet-walk-1.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-038）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（6）：
-    tangcheng/audio/sfx/steps/carpet-walk-2.loop.json
-    tangcheng/audio/sfx/steps/carpet-walk-2.m4a
-    tangcheng/audio/sfx/steps/carpet-walk-2.ogg
-    tangcheng/audio/sfx/steps/wet-walk-8.loop.json
-    tangcheng/audio/sfx/steps/wet-walk-8.m4a
-    tangcheng/audio/sfx/steps/wet-walk-8.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-035）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/carpet-walk-3.loop.json
-    tangcheng/audio/sfx/steps/carpet-walk-3.m4a
-    tangcheng/audio/sfx/steps/carpet-walk-3.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-066）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（6）：
-    tangcheng/audio/sfx/steps/carpet-walk-4.loop.json
-    tangcheng/audio/sfx/steps/carpet-walk-4.m4a
-    tangcheng/audio/sfx/steps/carpet-walk-4.ogg
-    tangcheng/audio/sfx/steps/wet-walk-6.loop.json
-    tangcheng/audio/sfx/steps/wet-walk-6.m4a
-    tangcheng/audio/sfx/steps/wet-walk-6.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-036）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/carpet-walk-5.loop.json
-    tangcheng/audio/sfx/steps/carpet-walk-5.m4a
-    tangcheng/audio/sfx/steps/carpet-walk-5.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-025）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（6）：
-    tangcheng/audio/sfx/steps/carpet-walk-6.loop.json
-    tangcheng/audio/sfx/steps/carpet-walk-6.m4a
-    tangcheng/audio/sfx/steps/carpet-walk-6.ogg
-    tangcheng/audio/sfx/steps/wet-walk-5.loop.json
-    tangcheng/audio/sfx/steps/wet-walk-5.m4a
-    tangcheng/audio/sfx/steps/wet-walk-5.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-022）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（6）：
-    tangcheng/audio/sfx/steps/carpet-walk-7.loop.json
-    tangcheng/audio/sfx/steps/carpet-walk-7.m4a
-    tangcheng/audio/sfx/steps/carpet-walk-7.ogg
-    tangcheng/audio/sfx/steps/wet-walk-2.loop.json
-    tangcheng/audio/sfx/steps/wet-walk-2.m4a
-    tangcheng/audio/sfx/steps/wet-walk-2.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-018）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（6）：
-    tangcheng/audio/sfx/steps/carpet-walk-8.loop.json
-    tangcheng/audio/sfx/steps/carpet-walk-8.m4a
-    tangcheng/audio/sfx/steps/carpet-walk-8.ogg
-    tangcheng/audio/sfx/steps/wet-walk-3.loop.json
-    tangcheng/audio/sfx/steps/wet-walk-3.m4a
-    tangcheng/audio/sfx/steps/wet-walk-3.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-009）；金屬脈衝響應 Metal Impact Sounds（bong1.wav） by BMacZero, CC0, https://opengameart.org/content/metal-impact-sounds；階梯箱體空腔共鳴、鬆動踏板回彈、防滑齒條為程式模態合成
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/metal-run-1.loop.json
-    tangcheng/audio/sfx/steps/metal-run-1.m4a
-    tangcheng/audio/sfx/steps/metal-run-1.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-023）；金屬脈衝響應 Metal Impact Sounds（bong1.wav） by BMacZero, CC0, https://opengameart.org/content/metal-impact-sounds；階梯箱體空腔共鳴、鬆動踏板回彈、防滑齒條為程式模態合成
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/metal-run-2.loop.json
-    tangcheng/audio/sfx/steps/metal-run-2.m4a
-    tangcheng/audio/sfx/steps/metal-run-2.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-015）；金屬脈衝響應 Metal Impact Sounds（bong1.wav） by BMacZero, CC0, https://opengameart.org/content/metal-impact-sounds；階梯箱體空腔共鳴、鬆動踏板回彈、防滑齒條為程式模態合成
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/metal-run-3.loop.json
-    tangcheng/audio/sfx/steps/metal-run-3.m4a
-    tangcheng/audio/sfx/steps/metal-run-3.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-000）；金屬脈衝響應 Metal Impact Sounds（bong1.wav） by BMacZero, CC0, https://opengameart.org/content/metal-impact-sounds；階梯箱體空腔共鳴、鬆動踏板回彈、防滑齒條為程式模態合成
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/metal-run-4.loop.json
-    tangcheng/audio/sfx/steps/metal-run-4.m4a
-    tangcheng/audio/sfx/steps/metal-run-4.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-036）；金屬脈衝響應 Metal Impact Sounds（bong1.wav） by BMacZero, CC0, https://opengameart.org/content/metal-impact-sounds；階梯箱體空腔共鳴、鬆動踏板回彈、防滑齒條為程式模態合成
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/metal-walk-1.loop.json
-    tangcheng/audio/sfx/steps/metal-walk-1.m4a
-    tangcheng/audio/sfx/steps/metal-walk-1.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-031）；金屬脈衝響應 Metal Impact Sounds（bong1.wav） by BMacZero, CC0, https://opengameart.org/content/metal-impact-sounds；階梯箱體空腔共鳴、鬆動踏板回彈、防滑齒條為程式模態合成
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/metal-walk-2.loop.json
-    tangcheng/audio/sfx/steps/metal-walk-2.m4a
-    tangcheng/audio/sfx/steps/metal-walk-2.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-022）；金屬脈衝響應 Metal Impact Sounds（bong1.wav） by BMacZero, CC0, https://opengameart.org/content/metal-impact-sounds；階梯箱體空腔共鳴、鬆動踏板回彈、防滑齒條為程式模態合成
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/metal-walk-3.loop.json
-    tangcheng/audio/sfx/steps/metal-walk-3.m4a
-    tangcheng/audio/sfx/steps/metal-walk-3.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-025）；金屬脈衝響應 Metal Impact Sounds（bong1.wav） by BMacZero, CC0, https://opengameart.org/content/metal-impact-sounds；階梯箱體空腔共鳴、鬆動踏板回彈、防滑齒條為程式模態合成
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/metal-walk-4.loop.json
-    tangcheng/audio/sfx/steps/metal-walk-4.m4a
-    tangcheng/audio/sfx/steps/metal-walk-4.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-038）；金屬脈衝響應 Metal Impact Sounds（bong1.wav） by BMacZero, CC0, https://opengameart.org/content/metal-impact-sounds；階梯箱體空腔共鳴、鬆動踏板回彈、防滑齒條為程式模態合成
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/metal-walk-5.loop.json
-    tangcheng/audio/sfx/steps/metal-walk-5.m4a
-    tangcheng/audio/sfx/steps/metal-walk-5.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-051）；金屬脈衝響應 Metal Impact Sounds（bong1.wav） by BMacZero, CC0, https://opengameart.org/content/metal-impact-sounds；階梯箱體空腔共鳴、鬆動踏板回彈、防滑齒條為程式模態合成
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/metal-walk-6.loop.json
-    tangcheng/audio/sfx/steps/metal-walk-6.m4a
-    tangcheng/audio/sfx/steps/metal-walk-6.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-018）；金屬脈衝響應 Metal Impact Sounds（bong1.wav） by BMacZero, CC0, https://opengameart.org/content/metal-impact-sounds；階梯箱體空腔共鳴、鬆動踏板回彈、防滑齒條為程式模態合成
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/metal-walk-7.loop.json
-    tangcheng/audio/sfx/steps/metal-walk-7.m4a
-    tangcheng/audio/sfx/steps/metal-walk-7.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-066）；金屬脈衝響應 Metal Impact Sounds（bong1.wav） by BMacZero, CC0, https://opengameart.org/content/metal-impact-sounds；階梯箱體空腔共鳴、鬆動踏板回彈、防滑齒條為程式模態合成
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/metal-walk-8.loop.json
-    tangcheng/audio/sfx/steps/metal-walk-8.m4a
-    tangcheng/audio/sfx/steps/metal-walk-8.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-023）；線性處理（不限幅），早期反射 ×2、低於 1 kHz 全通相位
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/terrazzo-run-1.loop.json
-    tangcheng/audio/sfx/steps/terrazzo-run-1.m4a
-    tangcheng/audio/sfx/steps/terrazzo-run-1.ogg
-
-■ Footsteps, Shoe on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html（切出單步 snk-037）；線性處理（不限幅），早期反射 ×2、低於 1 kHz 全通相位
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/terrazzo-run-2.loop.json
-    tangcheng/audio/sfx/steps/terrazzo-run-2.m4a
-    tangcheng/audio/sfx/steps/terrazzo-run-2.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-008）；線性處理（不限幅），早期反射 ×2、低於 1 kHz 全通相位
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/terrazzo-run-3.loop.json
-    tangcheng/audio/sfx/steps/terrazzo-run-3.m4a
-    tangcheng/audio/sfx/steps/terrazzo-run-3.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-013）；線性處理（不限幅），早期反射 ×2、低於 1 kHz 全通相位
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/terrazzo-run-4.loop.json
-    tangcheng/audio/sfx/steps/terrazzo-run-4.m4a
-    tangcheng/audio/sfx/steps/terrazzo-run-4.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-002）；線性處理（不限幅），早期反射 ×2、低於 1 kHz 全通相位
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/terrazzo-walk-1.loop.json
-    tangcheng/audio/sfx/steps/terrazzo-walk-1.m4a
-    tangcheng/audio/sfx/steps/terrazzo-walk-1.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-003）；線性處理（不限幅），早期反射 ×2、低於 1 kHz 全通相位
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/terrazzo-walk-2.loop.json
-    tangcheng/audio/sfx/steps/terrazzo-walk-2.m4a
-    tangcheng/audio/sfx/steps/terrazzo-walk-2.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-007）；線性處理（不限幅），早期反射 ×2、低於 1 kHz 全通相位
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/terrazzo-walk-3.loop.json
-    tangcheng/audio/sfx/steps/terrazzo-walk-3.m4a
-    tangcheng/audio/sfx/steps/terrazzo-walk-3.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-011）；線性處理（不限幅），早期反射 ×2、低於 1 kHz 全通相位
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/terrazzo-walk-4.loop.json
-    tangcheng/audio/sfx/steps/terrazzo-walk-4.m4a
-    tangcheng/audio/sfx/steps/terrazzo-walk-4.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-014）；線性處理（不限幅），早期反射 ×2、低於 1 kHz 全通相位
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/terrazzo-walk-5.loop.json
-    tangcheng/audio/sfx/steps/terrazzo-walk-5.m4a
-    tangcheng/audio/sfx/steps/terrazzo-walk-5.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-019）；線性處理（不限幅），早期反射 ×2、低於 1 kHz 全通相位
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/terrazzo-walk-6.loop.json
-    tangcheng/audio/sfx/steps/terrazzo-walk-6.m4a
-    tangcheng/audio/sfx/steps/terrazzo-walk-6.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-044）；線性處理（不限幅），早期反射 ×2、低於 1 kHz 全通相位
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/terrazzo-walk-7.loop.json
-    tangcheng/audio/sfx/steps/terrazzo-walk-7.m4a
-    tangcheng/audio/sfx/steps/terrazzo-walk-7.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-073）；線性處理（不限幅），早期反射 ×2、低於 1 kHz 全通相位
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/terrazzo-walk-8.loop.json
-    tangcheng/audio/sfx/steps/terrazzo-walk-8.m4a
-    tangcheng/audio/sfx/steps/terrazzo-walk-8.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-009）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/wet-run-2.loop.json
-    tangcheng/audio/sfx/steps/wet-run-2.m4a
-    tangcheng/audio/sfx/steps/wet-run-2.ogg
-
-■ Fast Steps on Concrete（奔跑） by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1319.html（切出單步 run-023）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/wet-run-3.loop.json
-    tangcheng/audio/sfx/steps/wet-run-3.m4a
-    tangcheng/audio/sfx/steps/wet-run-3.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-064）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/wet-walk-1.loop.json
-    tangcheng/audio/sfx/steps/wet-walk-1.m4a
-    tangcheng/audio/sfx/steps/wet-walk-1.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-031）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/wet-walk-4.loop.json
-    tangcheng/audio/sfx/steps/wet-walk-4.m4a
-    tangcheng/audio/sfx/steps/wet-walk-4.ogg
-
-■ Fast Steps on Concrete by Joseph SARDIN（BigSoundBank）, CC0 1.0, https://bigsoundbank.com/fast-steps-on-concrete-s1318.html（切出單步 walk-037）
-  授權：取樣為 CC0（BigSoundBank／Joseph SARDIN 皮鞋水泥地錄音；金屬手扶梯另用 OpenGameArt／BMacZero 的 CC0 金屬撞擊當脈衝響應），其餘本專案程式處理（numpy／scipy／pedalboard 0.9.25；殘響 Dragonfly Hall Reverb VST3，GPL-3，只處理音訊、輸出不受 GPL 約束）；無生成模型；可商用、免署名
-  模型：無生成模型；CC0 錄音＋程式處理（CLAP 只用來挑選）
-  檔案（3）：
-    tangcheng/audio/sfx/steps/wet-walk-7.loop.json
-    tangcheng/audio/sfx/steps/wet-walk-7.m4a
-    tangcheng/audio/sfx/steps/wet-walk-7.ogg
-
-■ 本機 Blender Cycles（Metal GPU）烘焙，本專案自產
-  授權：本專案自產，無外部素材、無參考照進貼圖；可商用、可公開
-  模型：無（Blender 5.2 Cycles 路徑追蹤，幾何由 tools/sandbox/tangcheng/bake/export-atrium.ts 從程式樣板匯出）
-  檔案（2）：
-    tangcheng/bake/index.json
-    tangcheng/bake/recipe.json
-
-■ 本專案原創文案（手寫），不含真實品牌名、logo、電話
-  授權：本專案自產
-  檔案（1）：
-    tangcheng/brands.json
-
-■ https://github.com/ButTaiwan/gensen-font/releases/download/v2.100/GenSenRounded2TW-otf.zip（GenSenRounded2TW-H.otf）（下載後用 pyftsubset 做 6770 字子集，輸出 woff2）
-  授權：SIL OFL 1.1（ButTaiwan，基於思源黑體；Reserved Font Name 'Source'）
-  模型：無（下載的字型，非生成）
-  檔案（1）：
-    tangcheng/fonts/GenSenRounded2TW-H.woff2
-
-■ https://github.com/notofonts/noto-cjk/raw/main/Sans/SubsetOTF/TC/NotoSansTC-Black.otf（下載後用 pyftsubset 做 6770 字子集，輸出 woff2）
-  授權：SIL OFL 1.1（Adobe/Google，Reserved Font Name 'Source'；子集檔名不含保留名）
-  模型：無（下載的字型，非生成）
-  檔案（1）：
-    tangcheng/fonts/NotoSansTC-Black.woff2
-
-■ https://github.com/notofonts/noto-cjk/raw/main/Serif/SubsetOTF/TC/NotoSerifTC-Black.otf（下載後用 pyftsubset 做 6770 字子集，輸出 woff2）
-  授權：SIL OFL 1.1（Adobe/Google，Reserved Font Name 'Source'）
-  模型：無（下載的字型，非生成）
-  檔案（2）：
-    tangcheng/fonts/NotoSerifTC-Black.woff2
-    tangcheng/fonts/recipe.json
-
-■ 取樣來自 Freesound 等 CC0 錄音，本專案剪接混音（逐檔來源見 ghost/recipe.json）
-  授權：CC0 1.0
-  檔案（34）：
-    tangcheng/ghost/audio/01_omen_a.ogg
-    tangcheng/ghost/audio/01_omen_b.ogg
-    tangcheng/ghost/audio/01_omen_c.ogg
-    tangcheng/ghost/audio/02_near_a.ogg
-    tangcheng/ghost/audio/02_near_b.ogg
-    tangcheng/ghost/audio/02_near_c.ogg
-    tangcheng/ghost/audio/03_up_drag_a.ogg
-    tangcheng/ghost/audio/03_up_run_a.ogg
-    tangcheng/ghost/audio/04_slam_1a.ogg
-    tangcheng/ghost/audio/04_slam_2a.ogg
-    tangcheng/ghost/audio/04_slam_3a.ogg
-    tangcheng/ghost/audio/04_slam_3b.ogg
-    tangcheng/ghost/audio/05_burst_a.ogg
-    tangcheng/ghost/audio/05_burst_b.ogg
-    tangcheng/ghost/audio/07_sniff_a.ogg
-    tangcheng/ghost/audio/07_sniff_b.ogg
-    tangcheng/ghost/audio/08_step_1.ogg
-    tangcheng/ghost/audio/08_step_2.ogg
-    tangcheng/ghost/audio/08_step_3.ogg
-    tangcheng/ghost/audio/08_step_4.ogg
-    tangcheng/ghost/audio/08_step_5.ogg
-    tangcheng/ghost/audio/08_step_6.ogg
-    tangcheng/ghost/audio/09_face_a.ogg
-    tangcheng/ghost/audio/09_face_b.ogg
-    tangcheng/ghost/audio/10_arm_a.ogg
-    tangcheng/ghost/audio/11_chase_a.ogg
-    tangcheng/ghost/audio/11_chase_b.ogg
-    tangcheng/ghost/audio/11_chase_c.ogg
-    tangcheng/ghost/audio/12_crawl_a.ogg
-    tangcheng/ghost/audio/13_iron_slam_a.ogg
-    tangcheng/ghost/audio/14_death_a.ogg
-    tangcheng/ghost/audio/14_death_b.ogg
-    tangcheng/ghost/audio/16_hum_a.ogg
-    tangcheng/ghost/audio/16_hum_b.ogg
-
-■ 本專案自產：FLUX.3 Klein 4B 概念圖 → TRELLIS.2 轉模型 → 綁骨；動作為 Kimodo 生成與自製（細節見 ghost/recipe.json）
-  授權：FLUX.3 Klein 4B（Community License）概念圖; TRELLIS.2（MIT）轉模型; SkinTokens（MIT）綁骨; 程式製作的髮片與口腔（自製）；動作：Kimodo 程式 Apache-2.0、權重 NVIDIA Open Model License
-  檔案（2）：
-    tangcheng/ghost/catcher.glb
-    tangcheng/ghost/recipe.json
-
-■ 地下街商品圖集（本作合成；102 件，每件的來源、授權、收錄理由見 tangcheng/goods/manifest.json items，逐件確認無人形）
-  授權：SDXL base 1.0／Illustrious-XL v1.1 本機生成（CreativeML Open RAIL++-M／sdxl-license，輸出可商用）；
-    Illustrious-XL v1.1 本機生成（sdxl-license，輸出可商用）；只取圖、不取卡框與字；
-    FLUX.1 [dev] 本機生成（Non-Commercial License：輸出可用；本專案為免費非營利遊戲）；
-    本專案程式生成（無生成模型、無參考照），可公開；
-    自產 ACE-Step（MIT）；封面為程式生成；
-    自產（DSP 後製）；封面為程式生成；
-    自產 musicctl／VSCO-2 CC0；封面為程式生成；
-    自產曲（VSCO-2 CC0／VPO3 可商用）；封面 Illustrious-XL v1.1 本機生成（sdxl-license，輸出可商用）；只取圖、不取卡框與字
-  檔案（2）：
-    tangcheng/goods/atlas-1k.webp
-    tangcheng/goods/atlas-2k.webp
-
-■ 地下街商品清單與圖集座標（本作）
+    apple-touch-icon.png
+
+■ 賣場、後場、地下的模型、貼圖與烘焙光照
+  來源：自製：Blender 程式建模、numpy 程式貼圖、Cycles 烘焙。貼圖底材 ambientCG（Cardboard004、Concrete034、Concrete036、PaintedMetal004、Plaster001、Plastic012A、Rubber004、Wood058，https://ambientcg.com/ ）；食品照 RealVisXL V5.0 本機生成；門板、紙箱、桌面、對街立面底圖 FLUX.1 Krea-dev 本機生成；標籤文字用 Noto Sans TC、GenSen Rounded 2 TW 排版。店名、品牌全部虛構，沒有 image→3D 產出
+  授權：本作；ambientCG 為 CC0 1.0；RealVisXL V5 為 CreativeML Open RAIL++-M（輸出可用）；FLUX.1 Krea-dev 的輸出可用（模型本身為非商用授權）；字型 SIL OFL 1.1（只留在圖裡）
+  檔案（96）：
+    assets/store/bake/b-m.webp
+    assets/store/bake/b.webp
+    assets/store/bake/f-m.webp
+    assets/store/bake/f.webp
+    assets/store/bake/g.webp
+    assets/store/bake/index.json
+    assets/store/bake/late.bin
+    assets/store/bake/late.json
+    assets/store/bake/props.bin
+    assets/store/bake/props.json
+    assets/store/bake/vb.webp
+    assets/store/bake/vf.webp
+    assets/store/hero.glb
+    assets/store/lantern.bin
+    assets/store/mall.bin
+    assets/store/street.glb
+    assets/store/tex/alu-col.webp
+    assets/store/tex/alu-nrm.webp
+    assets/store/tex/alu-orm.webp
+    assets/store/tex/belt-col.webp
+    assets/store/tex/belt-nrm.webp
+    assets/store/tex/belt-orm.webp
+    assets/store/tex/blue-paint-col.webp
+    assets/store/tex/blue-paint-nrm.webp
+    assets/store/tex/blue-paint-orm.webp
+    assets/store/tex/ceil-tile-col.webp
+    assets/store/tex/ceil-tile-nrm.webp
+    assets/store/tex/ceil-tile-orm.webp
+    assets/store/tex/conc-col.webp
+    assets/store/tex/conc-nrm.webp
+    assets/store/tex/conc-orm.webp
+    assets/store/tex/epoxy-col.webp
+    assets/store/tex/epoxy-nrm.webp
+    assets/store/tex/epoxy-orm.webp
+    assets/store/tex/floor-tile-col.webp
+    assets/store/tex/floor-tile-nrm.webp
+    assets/store/tex/floor-tile-orm.webp
+    assets/store/tex/goods-col.webp
+    assets/store/tex/goods-nrm.webp
+    assets/store/tex/goods-orm.webp
+    assets/store/tex/grey-paint-col.webp
+    assets/store/tex/grey-paint-nrm.webp
+    assets/store/tex/grey-paint-orm.webp
+    assets/store/tex/hero-c-m.webp
+    assets/store/tex/hero-c.webp
+    assets/store/tex/hero-n-m.webp
+    assets/store/tex/hero-n.webp
+    assets/store/tex/hero-r-m.webp
+    assets/store/tex/hero-r.webp
+    assets/store/tex/kraft-col.webp
+    assets/store/tex/kraft-nrm.webp
+    assets/store/tex/kraft-orm.webp
+    assets/store/tex/laminate-col.webp
+    assets/store/tex/laminate-nrm.webp
+    assets/store/tex/laminate-orm.webp
+    assets/store/tex/mall-m.webp
+    assets/store/tex/mall.webp
+    assets/store/tex/orange-paint-col.webp
+    assets/store/tex/orange-paint-nrm.webp
+    assets/store/tex/orange-paint-orm.webp
+    assets/store/tex/plastic-dark-col.webp
+    assets/store/tex/plastic-dark-nrm.webp
+    assets/store/tex/plastic-dark-orm.webp
+    assets/store/tex/plastic-red-col.webp
+    assets/store/tex/plastic-red-nrm.webp
+    assets/store/tex/plastic-red-orm.webp
+    assets/store/tex/print-col.webp
+    assets/store/tex/rack-perf-col.webp
+    assets/store/tex/rack-perf-nrm.webp
+    assets/store/tex/rack-perf-orm.webp
+    assets/store/tex/rubber-col.webp
+    assets/store/tex/rubber-nrm.webp
+    assets/store/tex/rubber-orm.webp
+    assets/store/tex/stainless-col.webp
+    assets/store/tex/stainless-nrm.webp
+    assets/store/tex/stainless-orm.webp
+    assets/store/tex/steel-dark-col.webp
+    assets/store/tex/steel-dark-nrm.webp
+    assets/store/tex/steel-dark-orm.webp
+    assets/store/tex/steel-perf-col.webp
+    assets/store/tex/steel-perf-nrm.webp
+    assets/store/tex/steel-perf-orm.webp
+    assets/store/tex/steel-white-col.webp
+    assets/store/tex/steel-white-nrm.webp
+    assets/store/tex/steel-white-orm.webp
+    assets/store/tex/street-m.webp
+    assets/store/tex/street.webp
+    assets/store/tex/wall-col.webp
+    assets/store/tex/wall-nrm.webp
+    assets/store/tex/wall-orm.webp
+    assets/store/tex/wood-col.webp
+    assets/store/tex/wood-nrm.webp
+    assets/store/tex/wood-orm.webp
+    assets/store/tex/yellow-paint-col.webp
+    assets/store/tex/yellow-paint-nrm.webp
+    assets/store/tex/yellow-paint-orm.webp
+
+■ 對街的地下街店面
+  來源：自製：程式建模的十間店面與一段走道，Blender 排成一條街、Cycles 烘焙。沒有 image→3D 產出
   授權：本作
-  檔案（2）：
-    tangcheng/goods/atlas.json
-    tangcheng/goods/manifest.json
-
-■ 本機生成：RealVisXL 產品照、抽象封面、藥丸照、布紋、雜誌照 → tools/art/goods2/build_pack.py 程式排版、加字；底片盒、卡帶、CD、藥盒版面、書背、電視畫面（雜訊、待機藍、彩條）、筆記本、油漆罐標、洞洞板全程式畫；家電外箱與文具／工具吊卡的產品照為 RealVisXL 生圖
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（輸出可商用）；字型 Noto Sans TC／Noto Serif TC／GenSen Rounded 2 TW：SIL OFL 1.1
-  模型：RealVisXL_V5.0_fp16（30 步 dpmpp_2m karras）
-  檔案（2）：
-    tangcheng/goods2/pack-1024.webp
-    tangcheng/goods2/pack-2048.webp
-
-■ 本機生成：RealVisXL 產品照（彩色底，玩具、零食、茶、手錶）→ tools/art/goods2/build_pack2.py 程式排版、加字；鐘面、布花、罐標、紙盒版面全程式畫
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（輸出可商用）；字型 Noto Sans TC／Noto Serif TC／GenSen Rounded 2 TW：SIL OFL 1.1
-  模型：RealVisXL_V5.0_fp16（30 步 dpmpp_2m karras）
   檔案（3）：
-    tangcheng/goods2/pack2-1024.webp
-    tangcheng/goods2/pack2-2048.webp
-    tangcheng/goods2/recipe.json
+    assets/store/arcade.glb
+    assets/store/tex/arcade-m.webp
+    assets/store/tex/arcade.webp
 
-■ 本機生成：RealVisXL 白底產品照（純文字提示詞）裁切；配方 models/feature/recipe.json 的 tea-tin.jpg
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（輸出可商用）
-  模型：RealVisXL_V5.0_fp16
+■ 貨架商品圖集
+  來源：本機生成：RealVisXL 產品照（彩色底，玩具、零食、茶、手錶）→ 程式排版、加字；鐘面、布花、罐標、紙盒版面全程式畫。品牌全部虛構、無人形
+  授權：RealVisXL V5：CreativeML Open RAIL++-M（輸出可商用）；字型 Noto Sans TC／Noto Serif TC／GenSen Rounded 2 TW：SIL OFL 1.1
+  模型：RealVisXL_V5.0_fp16（30 步 dpmpp_2m karras）
+  檔案（2）：
+    assets/store/goods-atlas-1024.webp
+    assets/store/goods-atlas-2048.webp
+
+■ 捲門、鐵門、牆面的 PBR 貼圖：烤漆鐵
+  來源：ambientCG PaintedMetal004（https://ambientcg.com/a/PaintedMetal004 ），去色加工
+  授權：CC0 1.0
+  檔案（5）：
+    assets/tex/pbr/painted-steel/1k/albedo.webp
+    assets/tex/pbr/painted-steel/1k/ao.webp
+    assets/tex/pbr/painted-steel/1k/normal.webp
+    assets/tex/pbr/painted-steel/1k/roughness.webp
+    assets/tex/pbr/painted-steel/2k/albedo.webp
+
+■ 捲門、鐵門、牆面的 PBR 貼圖：鍍鋅捲門、油漆牆
+  來源：自製：numpy 程式生成，無生成模型、無照片
+  授權：本作
+  檔案（11）：
+    assets/tex/pbr/shutter-galv/1k/albedo.webp
+    assets/tex/pbr/shutter-galv/1k/ao.webp
+    assets/tex/pbr/shutter-galv/1k/metalness.webp
+    assets/tex/pbr/shutter-galv/1k/normal.webp
+    assets/tex/pbr/shutter-galv/1k/roughness.webp
+    assets/tex/pbr/shutter-galv/2k/albedo.webp
+    assets/tex/pbr/wall-paint/1k/albedo.webp
+    assets/tex/pbr/wall-paint/1k/ao.webp
+    assets/tex/pbr/wall-paint/1k/normal.webp
+    assets/tex/pbr/wall-paint/1k/roughness.webp
+    assets/tex/pbr/wall-paint/2k/albedo.webp
+
+■ 補貨的貨架、商品、玩家的手臂
+  來源：手的底模與膚色 MakeHuman（MPFB 匯出，CC0）；貨架、價格條、紙箱、手套、外套自製（Blender＋numpy）；商品圖面沿用本作圖集；價格數字用 Aileron（CC0）；動作自製
+  授權：本作；MakeHuman 與 Aileron 為 CC0 1.0；商品圖面 RealVisXL V5：CreativeML Open RAIL++-M
+  檔案（3）：
+    assets/scare/restock/player-arm.glb
+    assets/scare/restock/restock-goods.glb
+    assets/scare/restock/restock-shelf.glb
+
+■ 女客人
+  來源：人體、皮膚、眉睫、眼、牙：MakeHuman／MPFB 系統素材（CC0）；上衣 joepal_crude_t-shirt_female（Joel Palmius，CC0）；褲 toigo_wool_pants（MRT，CC0）；鞋 toigo_mj_cloth_shoes（MRT，CC0）；開襟衫 "Lusekofta" by Mindfront (Sweden)，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/ ），已改形並重新上色。貼圖用 Qwen-Image-Edit-2511（Apache-2.0）加工，沒有用真人照片
+  授權：CC0 1.0；開襟衫 CC BY 4.0（必須署名）
   檔案（1）：
-    tangcheng/models/feature/tea-tin.webp
+    assets/scare/shelf/customer.glb
 
-■ 本機生成：local-gen-work/tangcheng-terrain/gen_fix9.py facade（numpy 程式化，CPU）
-  授權：純程式生成（numpy，無模型、無參考照）；可商用、可公開
-  模型：無（程式生成）
+■ 老太太
+  來源：人體、眼球、頭髮 short01、眉毛 eyebrow010、睫毛 eyelashes02、皮膚 old_asian_female、長褲 toigo_wool_pants：MakeHuman／MPFB 與其社群素材（CC0）；毛衣 "Lusekofta" by Mindfront (Sweden)，CC BY 4.0；鞋 "Comfortable Sneakers" by punkduck，CC BY 3.0；兩件都已改形並重新上色；走路 Adobe Mixamo；貼圖用 Qwen-Image-Edit-2511（Apache-2.0）加工。虛構人物，沒有用真人照片
+  授權：CC0 1.0；毛衣 CC BY 4.0、鞋 CC BY 3.0（必須署名）；動作依 Mixamo 使用條款，隨角色合併發行
+  檔案（1）：
+    assets/scare/trash/granny.glb
+
+■ 那個女人
+  來源：人體、膚色、牙齒：MakeHuman／MPFB（CC0），頭髮與髮際程式自製；站姿與走路：Adobe Mixamo（StandPose、Female Locomotion Pack - walking）。沒有用生圖模型、真人照片
+  授權：CC0 1.0；動作依 Mixamo 使用條款，隨角色合併發行，不單獨散布
   檔案（2）：
-    tangcheng/tex/far/facade-atlas/albedo.webp
-    tangcheng/tex/far/facade-atlas/recipe.json
+    assets/scare/decoy/woman-stand.glb
+    assets/scare/till/woman.glb
 
-■ 本機 ComfyUI Flux 文生圖＋4x-UltraSharp 放大＋程式褪色（fade w=0.3），本專案自產；參考照只目視取色
-  授權：FLUX.1 [dev] Non-Commercial License：輸出可用（禁拿輸出訓練競品模型）；本專案為免費非營利遊戲，若改收費／掛廣告須重審。放大用 4x-UltraSharp（CC BY-NC-SA 4.0，非營利可用）
-  模型：flux1-dev-Q4_K_S.gguf（t5xxl_fp8＋clip_l＋ae）＋4x-UltraSharp.pth
-  檔案（16）：
-    tangcheng/tex/lightbox/2k/appliance-a.webp
-    tangcheng/tex/lightbox/2k/bakery-a.webp
-    tangcheng/tex/lightbox/2k/coffee-a.webp
-    tangcheng/tex/lightbox/2k/ff-combo.webp
-    tangcheng/tex/lightbox/2k/ff-fries.webp
-    tangcheng/tex/lightbox/2k/ff-soda.webp
-    tangcheng/tex/lightbox/2k/music-a.webp
-    tangcheng/tex/lightbox/2k/music-b.webp
-    tangcheng/tex/lightbox/2k/optical-a.webp
-    tangcheng/tex/lightbox/2k/phone-a.webp
-    tangcheng/tex/lightbox/2k/phone-b.webp
-    tangcheng/tex/lightbox/2k/tea-a.webp
-    tangcheng/tex/lightbox/2k/toys-a.webp
-    tangcheng/tex/lightbox/2k/toys-b.webp
-    tangcheng/tex/lightbox/2k/watch-a.webp
-    tangcheng/tex/lightbox/recipe.json
+■ 門外的男人
+  來源：MakeHuman／MPFB 2 人體、眼球、牙齒、頭髮 short04、眉毛 eyebrow010、西裝 male_elegantsuit01、皮膚 middleage_asian_male（系統素材，CC0）；Blender 變形、貼圖重算；動作由程式擺
+  授權：CC0 1.0
+  檔案（1）：
+    assets/scare/out/caller.glb
 
-■ 中庭燈箱商品圖、店內深景、百鳥壁畫（部分平面美術以 Midjourney 生成後於本地加工：Qwen-Image-Edit-2511 去假字、裁切、縮圖；步驟見 tangcheng/tex/mj/recipe.json；逐張確認無人形、無可讀品牌字）
-  授權：本作（Midjourney 生成圖，依 Midjourney 服務條款由付費訂閱者擁有；本地加工用的 Qwen-Image-Edit-2511、Lightning LoRA、Qwen2.5-VL 編碼器與 VAE 為 Apache-2.0）
-  檔案（19）：
-    tangcheng/tex/mj/c1.webp
-    tangcheng/tex/mj/c2.webp
-    tangcheng/tex/mj/c3.webp
-    tangcheng/tex/mj/c4.webp
-    tangcheng/tex/mj/far3/f1-glow.webp
-    tangcheng/tex/mj/far3/f1.webp
-    tangcheng/tex/mj/far3/f3-glow.webp
-    tangcheng/tex/mj/far3/f3.webp
-    tangcheng/tex/mj/far3/f6-glow.webp
-    tangcheng/tex/mj/far3/f6.webp
-    tangcheng/tex/mj/far3/recipe.json
-    tangcheng/tex/mj/far3/s10.webp
-    tangcheng/tex/mj/far3/s11.webp
-    tangcheng/tex/mj/far3/s5.webp
-    tangcheng/tex/mj/m1.webp
-    tangcheng/tex/mj/recipe.json
-    tangcheng/tex/mj/s2.webp
-    tangcheng/tex/mj/s3.webp
-    tangcheng/tex/mj/s4.webp
+■ 後巷與手推車
+  來源：Poly Haven trashbag、exterior_aircon_unit、cardboard_box_01、aerial_asphalt_01、concrete_wall_008（https://polyhaven.com/ ）；ambientCG Cardboard004；其餘自製；光用 Cycles 烘進貼圖
+  授權：CC0 1.0；其餘本作
+  檔案（1）：
+    assets/scare/trash/trash.glb
 
-■ 本機生成：PIL 粗略構圖色塊→RealVisXL img2img（高 denoise、照片感、無 ControlNet）→拼 2×4 圖集
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（產出不受授權方主張權利）；無參考照進貼圖；可商用、可公開
-  模型：RealVisXL_V5.0_fp16
+■ 飲料標籤
+  來源：程式排版，牌子與品名全部虛構；字型 Noto Sans TC、GenSen Rounded 2 TW
+  授權：本作；字型 SIL OFL 1.1（只留在圖裡）
+  檔案（1）：
+    assets/scare/chill/labels.webp
+
+■ 撞擊聲
+  來源：Freesound 268126 vate「hard door banging」、441665 ethanchase7744「Breaking through a wooden door」、518791 Sonicquinn「Foley_Elements_Wood_Breaking-Ply」、873248 harrisonlace「WOODBrk_Layered Cracking Thin Plywood Board」剪接混音
+  授權：CC0 1.0
+  檔案（2）：
+    assets/scare/audio/bang.ogg
+    assets/scare/audio/slam.ogg
+
+■ 補貨、飲料、超載的音效
+  來源：自製：numpy 合成
+  授權：本作
+  檔案（11）：
+    assets/scare/chill/land.ogg
+    assets/scare/chill/pick.ogg
+    assets/scare/chill/roll.ogg
+    assets/scare/over/o-buzz.ogg
+    assets/scare/over/o-swing.ogg
+    assets/scare/restock/audio/beep.ogg
+    assets/scare/restock/audio/cloth.ogg
+    assets/scare/restock/audio/glove.ogg
+    assets/scare/restock/audio/set.ogg
+    assets/scare/restock/audio/slide.ogg
+    assets/scare/restock/audio/take.ogg
+
+■ 地磚腳步（她）
+  來源：Freesound 707248 Sadiquecat「Footsteps on tiles - 3m away」（https://freesound.org/s/707248/ ）剪出四步
+  授權：CC0 1.0
+  檔案（4）：
+    assets/scare/decoy/audio/tile-1.ogg
+    assets/scare/decoy/audio/tile-2.ogg
+    assets/scare/decoy/audio/tile-3.ogg
+    assets/scare/decoy/audio/tile-4.ogg
+
+■ 她的台詞
+  來源：本機 Qwen3-TTS-12Hz-1.7B-Base（Apache-2.0）；參考音是本作自己合成的聲音，不是任何真人
+  授權：本作（Apache-2.0 模型的輸出）
+  檔案（1）：
+    assets/scare/decoy/audio/out-m.ogg
+
+■ 門外的男人的聲音
+  來源：Freesound 516766 GentlemanWalrus「Death Rattle.wav」、193260 urupin「Grunt, croaking, scratch.」、401333 ckvoiceover「Man gasp of breath」、677888 ranman22「Man Gasping」剪接；低頻與噪音 numpy 合成
+  授權：CC0 1.0
+  檔案（4）：
+    assets/scare/out/audio/drop.ogg
+    assets/scare/out/audio/gasp.ogg
+    assets/scare/out/audio/grab.ogg
+    assets/scare/out/audio/hit.ogg
+
+■ 推車與鈴聲
+  來源：Freesound 434885 Sonicorchestra「shopping-cart」（推車、小輪子）、476800 jamie7001「elevator-door-ding」（到站鈴）
+  授權：CC0 1.0
+  檔案（4）：
+    assets/scare/shift/audio/ding.ogg
+    assets/scare/shift/audio/nest.ogg
+    assets/scare/shift/audio/roll.ogg
+    assets/scare/trash/t-wheel.ogg
+
+■ 人聲：客人與廣播
+  來源：本機 Qwen3-TTS-12Hz-1.7B-VoiceDesign（Apache-2.0），只用文字描述，沒有參考音檔，不是任何真人
+  授權：本作（Apache-2.0 模型的輸出）
   檔案（3）：
-    tangcheng/tex/pbr/accessory-wall-atlas/recipe.json
-    tangcheng/tex/pbr/bridal-backdrop-atlas/recipe.json
-    tangcheng/tex/pbr/consign-window-atlas/recipe.json
+    assets/scare/shift/audio/pa.ogg
+    assets/scare/shift/audio/thanks.ogg
+    assets/scare/shift/audio/wait.ogg
 
-■ 本機程式生成（CPU numpy），本專案自產
-  授權：本專案程式生成，CPU numpy，無生成模型、無參考照進貼圖；可商用、可公開
-  模型：無（程式生成）
+■ 貨梯、打卡鐘、捲門、打烊音樂
+  來源：程式合成（門、馬達、打卡鐘、抽屜、捲門）；撞擊的低頻取自「撞擊聲」一段（CC0）；按鍵 Freesound 465696 ZapertyHD「Breaker Switch」、404049 Deathscyp「Breaker-1.wav」（CC0）；打烊音樂 ACE-Step 1.5（MIT）本機生成，無取樣、無參考音檔
+  授權：本作；取樣部分 CC0 1.0
+  檔案（10）：
+    assets/scare/shift/audio/clang.ogg
+    assets/scare/shift/audio/closing.ogg
+    assets/scare/shift/audio/door.ogg
+    assets/scare/shift/audio/drawer.ogg
+    assets/scare/shift/audio/floor.ogg
+    assets/scare/shift/audio/key.ogg
+    assets/scare/shift/audio/pull.ogg
+    assets/scare/shift/audio/punch.ogg
+    assets/scare/shift/audio/ride.ogg
+    assets/scare/shift/audio/shut.ogg
+
+■ 倒垃圾：她倒抽一口氣
+  來源：Freesound 535243 marythewitch
+  授權：CC0 1.0
+  檔案（1）：
+    assets/scare/trash/t-gasp.ogg
+
+■ 倒垃圾：袋子與紙箱
+  來源：自製：numpy 合成
+  授權：本作
+  檔案（3）：
+    assets/scare/trash/t-bag.ogg
+    assets/scare/trash/t-rub.ogg
+    assets/scare/trash/t-swing.ogg
+
+■ 環境聲：賣場底噪、日光燈、遠處水管
+  來源：自製：numpy／scipy 合成，無取樣
+  授權：本作
+  檔案（5）：
+    assets/audio/amb/amb-corridor.loop.json
+    assets/audio/amb/amb-corridor.m4a
+    assets/audio/amb/amb-corridor.ogg
+    assets/audio/amb/vast/far-pipe.ogg
+    assets/audio/sfx/lamp-hum-b.ogg
+
+■ 環境聲：遠處機器、啟動器、捲門
+  來源：BigSoundBank（Joseph SARDIN，https://bigsoundbank.com/ ）錄音剪接＋程式合成
+  授權：CC0 1.0；其餘本作
+  檔案（3）：
+    assets/audio/amb/trace-far-machines.ogg
+    assets/audio/amb/trace-starter.ogg
+    assets/audio/amb/vast/far-shutter.ogg
+
+■ 玩家腳步聲
+  來源：Fast Steps on Concrete by Joseph SARDIN（BigSoundBank，https://bigsoundbank.com/fast-steps-on-concrete-s1318.html 、s1319）切出單步；殘響處理用 Dragonfly Hall Reverb（GPL-3，只處理音訊、輸出不受約束）
+  授權：CC0 1.0；加工本作
   檔案（36）：
-    tangcheng/tex/pbr/acrylic-frost/recipe.json
-    tangcheng/tex/pbr/alu-frame-old/2k/albedo.webp
-    tangcheng/tex/pbr/alu-frame-old/recipe.json
-    tangcheng/tex/pbr/alu-panel-white/2k/albedo.webp
-    tangcheng/tex/pbr/alu-panel-white/recipe.json
-    tangcheng/tex/pbr/b2-quarry-tile/2k/albedo.webp
-    tangcheng/tex/pbr/b2-quarry-tile/recipe.json
-    tangcheng/tex/pbr/ceiling-alu-strip/2k/albedo.webp
-    tangcheng/tex/pbr/ceiling-alu-strip/recipe.json
-    tangcheng/tex/pbr/ceiling-grille/recipe.json
-    tangcheng/tex/pbr/ceiling-mineral/2k/albedo.webp
-    tangcheng/tex/pbr/ceiling-mineral/recipe.json
-    tangcheng/tex/pbr/ceiling-paint/2k/albedo.webp
-    tangcheng/tex/pbr/ceiling-paint/recipe.json
-    tangcheng/tex/pbr/concrete-wet/2k/albedo.webp
-    tangcheng/tex/pbr/concrete-wet/recipe.json
-    tangcheng/tex/pbr/mosaic/recipe.json
-    tangcheng/tex/pbr/rubber-handrail/2k/albedo.webp
-    tangcheng/tex/pbr/rubber-handrail/recipe.json
-    tangcheng/tex/pbr/shutter-galv/2k/albedo.webp
-    tangcheng/tex/pbr/shutter-galv/recipe.json
-    tangcheng/tex/pbr/stainless-hairline/2k/albedo.webp
-    tangcheng/tex/pbr/stainless-hairline/recipe.json
-    tangcheng/tex/pbr/stair-tread-antislip/recipe.json
-    tangcheng/tex/pbr/subway-brick/2k/albedo.webp
-    tangcheng/tex/pbr/subway-brick/recipe.json
-    tangcheng/tex/pbr/tactile-guide/2k/albedo.webp
-    tangcheng/tex/pbr/tactile-guide/recipe.json
-    tangcheng/tex/pbr/terrazzo-blue/recipe.json
-    tangcheng/tex/pbr/terrazzo-bw/recipe.json
-    tangcheng/tex/pbr/terrazzo-mint/2k/albedo.webp
-    tangcheng/tex/pbr/terrazzo-mint/recipe.json
-    tangcheng/tex/pbr/terrazzo-tile-worn/2k/albedo.webp
-    tangcheng/tex/pbr/terrazzo-tile-worn/recipe.json
-    tangcheng/tex/pbr/wall-paint/2k/albedo.webp
-    tangcheng/tex/pbr/wall-paint/recipe.json
+    assets/audio/sfx/steps/terrazzo-run-1.loop.json
+    assets/audio/sfx/steps/terrazzo-run-1.m4a
+    assets/audio/sfx/steps/terrazzo-run-1.ogg
+    assets/audio/sfx/steps/terrazzo-run-2.loop.json
+    assets/audio/sfx/steps/terrazzo-run-2.m4a
+    assets/audio/sfx/steps/terrazzo-run-2.ogg
+    assets/audio/sfx/steps/terrazzo-run-3.loop.json
+    assets/audio/sfx/steps/terrazzo-run-3.m4a
+    assets/audio/sfx/steps/terrazzo-run-3.ogg
+    assets/audio/sfx/steps/terrazzo-run-4.loop.json
+    assets/audio/sfx/steps/terrazzo-run-4.m4a
+    assets/audio/sfx/steps/terrazzo-run-4.ogg
+    assets/audio/sfx/steps/terrazzo-walk-1.loop.json
+    assets/audio/sfx/steps/terrazzo-walk-1.m4a
+    assets/audio/sfx/steps/terrazzo-walk-1.ogg
+    assets/audio/sfx/steps/terrazzo-walk-2.loop.json
+    assets/audio/sfx/steps/terrazzo-walk-2.m4a
+    assets/audio/sfx/steps/terrazzo-walk-2.ogg
+    assets/audio/sfx/steps/terrazzo-walk-3.loop.json
+    assets/audio/sfx/steps/terrazzo-walk-3.m4a
+    assets/audio/sfx/steps/terrazzo-walk-3.ogg
+    assets/audio/sfx/steps/terrazzo-walk-4.loop.json
+    assets/audio/sfx/steps/terrazzo-walk-4.m4a
+    assets/audio/sfx/steps/terrazzo-walk-4.ogg
+    assets/audio/sfx/steps/terrazzo-walk-5.loop.json
+    assets/audio/sfx/steps/terrazzo-walk-5.m4a
+    assets/audio/sfx/steps/terrazzo-walk-5.ogg
+    assets/audio/sfx/steps/terrazzo-walk-6.loop.json
+    assets/audio/sfx/steps/terrazzo-walk-6.m4a
+    assets/audio/sfx/steps/terrazzo-walk-6.ogg
+    assets/audio/sfx/steps/terrazzo-walk-7.loop.json
+    assets/audio/sfx/steps/terrazzo-walk-7.m4a
+    assets/audio/sfx/steps/terrazzo-walk-7.ogg
+    assets/audio/sfx/steps/terrazzo-walk-8.loop.json
+    assets/audio/sfx/steps/terrazzo-walk-8.m4a
+    assets/audio/sfx/steps/terrazzo-walk-8.ogg
 
-■ 本機生成：PIL 程式原稿→RealVisXL img2img（tile ControlNet）→程式加燈管光帶、黃化、蟲影、鋁框
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（產出不受授權方主張權利）；xinsir controlnet-union-sdxl：Apache-2.0；無參考照進貼圖；可商用、可公開
-  模型：RealVisXL_V5.0_fp16＋xinsir controlnet-union-sdxl（tile）
+■ 道具介面圖集
+  來源：自製：本作的道具模型用 Blender Cycles 離線算圖（docs/item-ui/icons/render.py），口袋的布 numpy 程式繪製（pocket.py）。煤油燈 Poly Haven「Lantern 01」、垃圾袋 Poly Haven trashbag（https://polyhaven.com/ ）；包裝圖面 RealVisXL（OpenRAIL++-M）加自排版面，虛構品牌；價格數字 Aileron
+  授權：煤油燈、垃圾袋、Aileron CC0 1.0；其餘本作
   檔案（1）：
-    tangcheng/tex/pbr/acrylic-sign-blank/recipe.json
+    assets/ui/items.webp
 
-■ 本機生成：CPU numpy 四方連續底稿＋RealVisXL img2img（tile ControlNet）加細節
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（產出不受授權方主張權利）；xinsir controlnet-union-sdxl：Apache-2.0；無參考照進貼圖；可商用、可公開
-  模型：RealVisXL_V5.0_fp16＋xinsir controlnet-union-sdxl（tile）
-  檔案（61）：
-    tangcheng/tex/pbr/arcade-mat/recipe.json
-    tangcheng/tex/pbr/banquet-carpet/recipe.json
-    tangcheng/tex/pbr/billiard-felt/recipe.json
-    tangcheng/tex/pbr/boardwalk-wood/recipe.json
-    tangcheng/tex/pbr/booth-panel/recipe.json
-    tangcheng/tex/pbr/bowling-carpet/recipe.json
-    tangcheng/tex/pbr/bridge-checker/recipe.json
-    tangcheng/tex/pbr/car-cover-fabric/recipe.json
-    tangcheng/tex/pbr/carpet-tile/recipe.json
-    tangcheng/tex/pbr/duckweed/recipe.json
-    tangcheng/tex/pbr/fiberglass-faded/recipe.json
-    tangcheng/tex/pbr/fountain-dry/2k/albedo.webp
-    tangcheng/tex/pbr/fountain-dry/recipe.json
-    tangcheng/tex/pbr/granite-slab/recipe.json
-    tangcheng/tex/pbr/grass-short/recipe.json
-    tangcheng/tex/pbr/greenhouse-tile/recipe.json
-    tangcheng/tex/pbr/gutter-cover-wet/recipe.json
-    tangcheng/tex/pbr/hazard-stripe/2k/albedo.webp
-    tangcheng/tex/pbr/hazard-stripe/recipe.json
-    tangcheng/tex/pbr/herbal-wood/2k/albedo.webp
-    tangcheng/tex/pbr/herbal-wood/recipe.json
-    tangcheng/tex/pbr/lane-maple/recipe.json
-    tangcheng/tex/pbr/lantern-panel/recipe.json
-    tangcheng/tex/pbr/leaf-litter/recipe.json
-    tangcheng/tex/pbr/lightwell-wall/recipe.json
-    tangcheng/tex/pbr/mahjong-felt/recipe.json
-    tangcheng/tex/pbr/mall-carpet-green/recipe.json
-    tangcheng/tex/pbr/mall-carpet-wine/recipe.json
-    tangcheng/tex/pbr/market-cement-wet/recipe.json
-    tangcheng/tex/pbr/market-steel/recipe.json
-    tangcheng/tex/pbr/moss-drip-decal/recipe.json
-    tangcheng/tex/pbr/netcafe-carpet/recipe.json
-    tangcheng/tex/pbr/nichoukake-grime/recipe.json
-    tangcheng/tex/pbr/onsen-tile/recipe.json
-    tangcheng/tex/pbr/parquet-teak/recipe.json
-    tangcheng/tex/pbr/partition-fabric/recipe.json
-    tangcheng/tex/pbr/pavilion-wood/2k/albedo.webp
-    tangcheng/tex/pbr/pavilion-wood/recipe.json
-    tangcheng/tex/pbr/pool-dry/recipe.json
-    tangcheng/tex/pbr/queue-belt/2k/albedo.webp
-    tangcheng/tex/pbr/queue-belt/recipe.json
-    tangcheng/tex/pbr/ramp-concrete/recipe.json
-    tangcheng/tex/pbr/red-clay-tile/recipe.json
-    tangcheng/tex/pbr/red-runner/recipe.json
-    tangcheng/tex/pbr/rink-ice/recipe.json
-    tangcheng/tex/pbr/roof-corrugated-rust/recipe.json
-    tangcheng/tex/pbr/roof-underside/recipe.json
-    tangcheng/tex/pbr/roof-waterproof-green/recipe.json
-    tangcheng/tex/pbr/sand-ripple/recipe.json
-    tangcheng/tex/pbr/sauna-wood/recipe.json
-    tangcheng/tex/pbr/soil-edge/recipe.json
-    tangcheng/tex/pbr/table-linen/recipe.json
-    tangcheng/tex/pbr/tank-stainless/recipe.json
-    tangcheng/tex/pbr/tarp-blue/recipe.json
-    tangcheng/tex/pbr/tc-handsigns/recipe.json
-    tangcheng/tex/pbr/threshold-brass/recipe.json
-    tangcheng/tex/pbr/turf-artificial/recipe.json
-    tangcheng/tex/pbr/turf-minigolf/recipe.json
-    tangcheng/tex/pbr/vct-tile/recipe.json
-    tangcheng/tex/pbr/vermilion-wood/recipe.json
-    tangcheng/tex/pbr/vinyl-quilted/recipe.json
-
-■ 本機生成：PIL 程式幾何原稿→RealVisXL img2img（tile ControlNet）印刷貼紙質感→拼 4×2 圖集
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（產出不受授權方主張權利）；xinsir controlnet-union-sdxl：Apache-2.0；無參考照進貼圖；可商用、可公開
-  模型：RealVisXL_V5.0_fp16＋xinsir controlnet-union-sdxl（tile）
-  檔案（1）：
-    tangcheng/tex/pbr/arcade-side-atlas/recipe.json
-
-■ 本機生成：numpy 週期程式原稿→RealVisXL img2img（tile ControlNet，3×3 週期拼接）→低頻鎖回原稿
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（產出不受授權方主張權利）；xinsir controlnet-union-sdxl：Apache-2.0；無參考照進貼圖；可商用、可公開
-  模型：RealVisXL_V5.0_fp16＋xinsir controlnet-union-sdxl（tile）
-  檔案（16）：
-    tangcheng/tex/pbr/cable-bin-grid/recipe.json
-    tangcheng/tex/pbr/checker-tile-30/2k/albedo.webp
-    tangcheng/tex/pbr/checker-tile-30/recipe.json
-    tangcheng/tex/pbr/latex-paint-fresh/recipe.json
-    tangcheng/tex/pbr/paint-peel-green/recipe.json
-    tangcheng/tex/pbr/protect-board-floor/recipe.json
-    tangcheng/tex/pbr/shutter-slat/2k/albedo.webp
-    tangcheng/tex/pbr/shutter-slat/recipe.json
-    tangcheng/tex/pbr/silk-flower-wall/recipe.json
-    tangcheng/tex/pbr/stall-counter-acrylic/recipe.json
-    tangcheng/tex/pbr/steel-film-new/recipe.json
-    tangcheng/tex/pbr/terrazzo-yellowed/2k/albedo.webp
-    tangcheng/tex/pbr/terrazzo-yellowed/recipe.json
-    tangcheng/tex/pbr/tile-cracked-old/recipe.json
-    tangcheng/tex/pbr/tile-film-new/recipe.json
-    tangcheng/tex/pbr/velvet-drape/recipe.json
-
-■ 本機生成：local-gen-work/tangcheng-terrain/gen_fix9.py（numpy 程式化，CPU）
-  授權：純程式生成（numpy，無模型、無參考照）；可商用、可公開
-  模型：無（程式生成）
+■ 字型 Noto Sans TC Black
+  來源：https://github.com/notofonts/noto-cjk （子集）
+  授權：SIL OFL 1.1（Adobe/Google，Reserved Font Name 'Source'；授權全文 fonts/NotoSansTC-OFL.txt）
   檔案（3）：
-    tangcheng/tex/pbr/cardboard-box/2k/albedo.webp
-    tangcheng/tex/pbr/cardboard-box/recipe.json
-    tangcheng/tex/pbr/rubber-mat-ribbed/recipe.json
+    assets/fonts/NotoSansTC-Black.woff2
+    assets/fonts/NotoSansTC-OFL.txt
+    assets/mart/fonts/NotoSansTC-Black.woff2
 
-■ 本機生成：numpy 週期程式（無 SDXL），alpha 直接寫入 albedo.png
-  授權：純程式生成（numpy／PIL），無模型、無參考照；可商用、可公開
-  模型：無（純程式）
+■ 大賣場的空間：模型、圖集、地面紋理、烘焙光照
+  來源：自製：pipeline/props/m_space.py 程式建模（零件函式沿用 pipeline 的 lib／build）、PIL 程式排版（字型 Noto Sans TC、GenSen Rounded 2 TW）、自寫光線追蹤烘焙。底材 ambientCG：Carpet012、WoodFloor051、Tiles107、Terrazzo005、Fabric030（https://ambientcg.com/a/Carpet012 等，皆 PBR 攝影／程式材質，非 AI），以及專案已有的 assets/store/tex（來源見該段）。圖集沿用專案既有的商品包裝圖與食品照（RealVisXL V5.0，之前已在 assets/credits.json 登記）。店名、品牌、車牌全為虛構。AI 生成的部分（本機執行，經人工挑選與後製，提示詞與參數見 pipeline/gen/recipe.json）：海報插畫、電視畫面、布料、肉魚等圖格 FLUX.3 Image Klein（https://huggingface.co/black-forest-labs/flux-3-image-klein），圖上的字全由程式排；吉祥物、人台、汽車、機車的模型 TRELLIS.2-4B（https://huggingface.co/microsoft/TRELLIS.2-4B），參考圖為前述 FLUX.3 生成。
+  授權：本作；ambientCG 為 CC0 1.0；沿用的包裝圖 RealVisXL V5：CreativeML Open RAIL++-M（輸出可用）；字型 SIL OFL 1.1（只留在圖裡）；FLUX.3 Klein：FLUX Kommunity License v1.0（不主張輸出權利，需標示 AI 生成）；TRELLIS.2：MIT
+  檔案（31）：
+    assets/mart/space/at0-m.webp
+    assets/mart/space/at0.webp
+    assets/mart/space/at1-m.webp
+    assets/mart/space/at1.webp
+    assets/mart/space/at2-m.webp
+    assets/mart/space/at2.webp
+    assets/mart/space/at3-m.webp
+    assets/mart/space/at3.webp
+    assets/mart/space/at4-m.webp
+    assets/mart/space/at4.webp
+    assets/mart/space/at5-m.webp
+    assets/mart/space/at5.webp
+    assets/mart/space/at6-m.webp
+    assets/mart/space/at6.webp
+    assets/mart/space/at7-m.webp
+    assets/mart/space/at7.webp
+    assets/mart/space/at8-m.webp
+    assets/mart/space/at8.webp
+    assets/mart/space/floor.webp
+    assets/mart/space/geo.bin
+    assets/mart/space/geo2.bin
+    assets/mart/space/light.json
+    assets/mart/space/space.json
+    assets/mart/space/surf-c-m.webp
+    assets/mart/space/surf-c.webp
+    assets/mart/space/surf-n-m.webp
+    assets/mart/space/surf-n.webp
+    assets/mart/space/vol0-c.webp
+    assets/mart/space/vol0-d.webp
+    assets/mart/space/vol1-c.webp
+    assets/mart/space/vol1-d.webp
+
+■ 大賣場的道具：模型與貼圖
+  來源：自製：pipeline/props/m_items.py 用 Blender 程式建模，標籤、螢幕、紙張用 PIL 程式排版（字型 Noto Sans TC Black、GenSen Rounded 2 TW），磨損與髒污用程式噪聲烘進圖集。品牌、店名全為虛構。
+  授權：本作；字型 SIL OFL 1.1（只留在圖裡）
+  檔案（5）：
+    assets/mart/items/items-col-m.webp
+    assets/mart/items/items-col.webp
+    assets/mart/items/items-orm-m.webp
+    assets/mart/items/items-orm.webp
+    assets/mart/items/items.glb
+
+■ 大賣場的道具：學說話的鸚鵡
+  來源：AI 生成的模型（本機執行，經人工挑選，Blender 收面與烘色）：參考圖 FLUX.3 Image Klein（https://huggingface.co/black-forest-labs/flux-3-image-klein），模型 TRELLIS.2-4B（https://huggingface.co/microsoft/TRELLIS.2-4B）
+  授權：FLUX.3 Klein：FLUX Kommunity License v1.0（不主張輸出權利，需標示 AI 生成）；TRELLIS.2：MIT
   檔案（1）：
-    tangcheng/tex/pbr/dust-layer-decal/recipe.json
+    assets/mart/items/parrot.glb
 
-■ ambientCG Plastic010（https://ambientcg.com/a/Plastic010）
-  授權：ambientCG CC0 1.0（公有領域，可商用、可再散布；不需署名）；本專案去色／加工
-  模型：無（ambientCG 照片掃描材質，numpy 去色加工）
-  檔案（1）：
-    tangcheng/tex/pbr/faded-plastic/recipe.json
-
-■ ambientCG Fingerprints001（https://ambientcg.com/a/Fingerprints001）
-  授權：ambientCG CC0 1.0（公有領域，可商用、可再散布；不需署名）；本專案去色／加工
-  模型：無（ambientCG 照片掃描材質，numpy 去色加工）
-  檔案（1）：
-    tangcheng/tex/pbr/glass-smudge/recipe.json
-
-■ ambientCG Granite002A（https://ambientcg.com/a/Granite002A）
-  授權：ambientCG CC0 1.0（公有領域，可商用、可再散布；不需署名）；本專案去色／加工
-  模型：無（ambientCG 照片掃描材質，numpy 去色加工）
-  檔案（1）：
-    tangcheng/tex/pbr/granite-polished/recipe.json
-
-■ 本機生成：RealVisXL txt2img 白底逐格→去背拼圖集
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（產出不受授權方主張權利）；無參考照進貼圖；可商用、可公開
-  模型：RealVisXL_V5.0_fp16
-  檔案（1）：
-    tangcheng/tex/pbr/jiannian-atlas/recipe.json
-
-■ ambientCG Wood058（https://ambientcg.com/a/Wood058）
-  授權：ambientCG CC0 1.0（公有領域，可商用、可再散布；不需署名）；本專案去色／加工
-  模型：無（ambientCG 照片掃描材質，numpy 去色加工）
-  檔案（1）：
-    tangcheng/tex/pbr/laminate-wood/recipe.json
-
-■ ambientCG PaintedMetal004（https://ambientcg.com/a/PaintedMetal004）
-  授權：ambientCG CC0 1.0（公有領域，可商用、可再散布；不需署名）；本專案去色／加工
-  模型：無（ambientCG 照片掃描材質，numpy 去色加工）
+■ 大賣場：玩家的手臂
+  來源：本作 scare/restock/player-arm.glb 減面：手的底模與膚色 MakeHuman（MPFB 匯出，CC0），外套自製（Blender＋numpy）。
+  授權：本作；MakeHuman 為 CC0 1.0
   檔案（2）：
-    tangcheng/tex/pbr/painted-steel/2k/albedo.webp
-    tangcheng/tex/pbr/painted-steel/recipe.json
+    assets/mart/items/arm-m.glb
+    assets/mart/items/arm.glb
 
-■ 本機生成：純程式（numpy／PIL）
-  授權：純程式生成（numpy／PIL），無模型、無參考照；可商用、可公開
-  模型：無（純程式）
+■ 大賣場的道具圖示
+  來源：自製：上面的道具模型用 Blender Cycles 離線算圖（docs/item-ui/icons/mart_render.py、mart_pack.py）。
+  授權：本作
   檔案（1）：
-    tangcheng/tex/pbr/tv-screen-atlas/recipe.json
+    assets/ui/mart-items.webp
 
-■ 本機生成：PIL 程式原稿（色塊＋偽字形）→RealVisXL img2img（tile ControlNet）印刷質感
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（產出不受授權方主張權利）；xinsir controlnet-union-sdxl：Apache-2.0；無參考照進貼圖；可商用、可公開
-  模型：RealVisXL_V5.0_fp16＋xinsir controlnet-union-sdxl（tile）
-  檔案（1）：
-    tangcheng/tex/pbr/vhs-spine-atlas/recipe.json
+■ 大賣場的人聲：打烊廣播、過年廣播、鸚鵡、對講機與電話
+  來源：AI 生成（Qwen3-TTS 1.7B VoiceDesign／Base，本機執行），音色由文字描述設計，沒有使用任何真人的聲音；台詞為本作自寫，經人工挑選與後製（assets-gen/README.md）。https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign
+  授權：本作；模型 Apache-2.0
+  檔案（22）：
+    assets/mart/audio/pa-close.m4a
+    assets/mart/audio/pa-close.ogg
+    assets/mart/audio/pa-ny.m4a
+    assets/mart/audio/pa-ny.ogg
+    assets/mart/audio/parrot-hi-1.m4a
+    assets/mart/audio/parrot-hi-1.ogg
+    assets/mart/audio/parrot-hi-2.m4a
+    assets/mart/audio/parrot-hi-2.ogg
+    assets/mart/audio/parrot-hi-3.m4a
+    assets/mart/audio/parrot-hi-3.ogg
+    assets/mart/audio/voice-2f.m4a
+    assets/mart/audio/voice-2f.ogg
+    assets/mart/audio/voice-again.m4a
+    assets/mart/audio/voice-again.ogg
+    assets/mart/audio/voice-b1.m4a
+    assets/mart/audio/voice-b1.ogg
+    assets/mart/audio/voice-close.m4a
+    assets/mart/audio/voice-close.ogg
+    assets/mart/audio/voice-hello.m4a
+    assets/mart/audio/voice-hello.ogg
+    assets/mart/audio/voice-who.m4a
+    assets/mart/audio/voice-who.ogg
 
-■ 本機生成：RealVisXL txt2img（純文字提示詞）＋程式做舊；未用參考照
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（產出不受授權方主張權利）；xinsir controlnet-union-sdxl：Apache-2.0；無參考照進貼圖；可商用、可公開
-  模型：RealVisXL_V5.0_fp16（30 步 dpmpp_2m karras cfg 5，832×1152）
-  檔案（2）：
-    tangcheng/tex/poster/1k/atlas.webp
-    tangcheng/tex/poster/2k/atlas.webp
+■ 大賣場的過年音樂
+  來源：AI 生成（ACE-Step 1.5，本機執行），無人聲，經人工挑選、剪接成無縫循環（assets-gen/README.md）。https://huggingface.co/ACE-Step/Ace-Step1.5
+  授權：本作；模型 MIT，模型卡寫明輸出可商用
+  檔案（3）：
+    assets/mart/audio/ny-loop.loop.json
+    assets/mart/audio/ny-loop.m4a
+    assets/mart/audio/ny-loop.ogg
 
-■ 本機生成：RealVisXL txt2img＋程式做舊
-  授權：RealVisXL V5：CreativeML Open RAIL++-M（產出不受授權方主張權利）；xinsir controlnet-union-sdxl：Apache-2.0；無參考照進貼圖；可商用、可公開
-  模型：RealVisXL_V5.0_fp16
-  檔案（2）：
-    tangcheng/tex/poster/notice.webp
-    tangcheng/tex/poster/recipe.json
-
-■ 未分類（公開前要查來源與授權；補進 apps/game/public/tangcheng/manifest.json）
-    tangcheng/bake/atrium-144593ea-ao.webp
-    tangcheng/bake/atrium-144593ea.uv.json
-    tangcheng/bake/atrium-144593ea.webp
-    tangcheng/bake/atrium-c32aef25-ao.webp
-    tangcheng/bake/atrium-c32aef25.uv.json
-    tangcheng/bake/atrium-c32aef25.webp
-    tangcheng/bake/corner-u2b-54x32-ao.webp
-    tangcheng/bake/corner-u2b-54x32.uv.json
-    tangcheng/bake/corner-u2b-54x32.webp
-    tangcheng/bake/corner-u2b-54x40-ao.webp
-    tangcheng/bake/corner-u2b-54x40.uv.json
-    tangcheng/bake/corner-u2b-54x40.webp
-    tangcheng/bake/corner-u2b-70x32-ao.webp
-    tangcheng/bake/corner-u2b-70x32.uv.json
-    tangcheng/bake/corner-u2b-70x32.webp
-    tangcheng/bake/corner-u2b-70x40-ao.webp
-    tangcheng/bake/corner-u2b-70x40.uv.json
-    tangcheng/bake/corner-u2b-70x40.webp
-    tangcheng/bake/corner-u2b-86x32-ao.webp
-    tangcheng/bake/corner-u2b-86x32.uv.json
-    tangcheng/bake/corner-u2b-86x32.webp
-    tangcheng/bake/corner-u2b-86x40-ao.webp
-    tangcheng/bake/corner-u2b-86x40.uv.json
-    tangcheng/bake/corner-u2b-86x40.webp
-    tangcheng/bake/corridor-u2b-54x32-ao.webp
-    tangcheng/bake/corridor-u2b-54x32.uv.json
-    tangcheng/bake/corridor-u2b-54x32.webp
-    tangcheng/bake/corridor-u2b-54x40-ao.webp
-    tangcheng/bake/corridor-u2b-54x40.uv.json
-    tangcheng/bake/corridor-u2b-54x40.webp
-    tangcheng/bake/corridor-u2b-70x32-ao.webp
-    tangcheng/bake/corridor-u2b-70x32.uv.json
-    tangcheng/bake/corridor-u2b-70x32.webp
-    tangcheng/bake/corridor-u2b-70x40-ao.webp
-    tangcheng/bake/corridor-u2b-70x40.uv.json
-    tangcheng/bake/corridor-u2b-70x40.webp
-    tangcheng/bake/corridor-u2b-86x32-ao.webp
-    tangcheng/bake/corridor-u2b-86x32.uv.json
-    tangcheng/bake/corridor-u2b-86x32.webp
-    tangcheng/bake/corridor-u2b-86x40-ao.webp
-    tangcheng/bake/corridor-u2b-86x40.uv.json
-    tangcheng/bake/corridor-u2b-86x40.webp
-    tangcheng/bake/cross-u2b-60x32-ao.webp
-    tangcheng/bake/cross-u2b-60x32.uv.json
-    tangcheng/bake/cross-u2b-60x32.webp
-    tangcheng/bake/cross-u2b-60x40-ao.webp
-    tangcheng/bake/cross-u2b-60x40.uv.json
-    tangcheng/bake/cross-u2b-60x40.webp
-    tangcheng/bake/cross-u2b-76x32-ao.webp
-    tangcheng/bake/cross-u2b-76x32.uv.json
-    tangcheng/bake/cross-u2b-76x32.webp
-    tangcheng/bake/cross-u2b-76x40-ao.webp
-    tangcheng/bake/cross-u2b-76x40.uv.json
-    tangcheng/bake/cross-u2b-76x40.webp
-    tangcheng/bake/cross-u2b-92x32-ao.webp
-    tangcheng/bake/cross-u2b-92x32.uv.json
-    tangcheng/bake/cross-u2b-92x32.webp
-    tangcheng/bake/cross-u2b-92x40-ao.webp
-    tangcheng/bake/cross-u2b-92x40.uv.json
-    tangcheng/bake/cross-u2b-92x40.webp
-    tangcheng/bake/shoprow-u2b-106x32-ao.webp
-    tangcheng/bake/shoprow-u2b-106x32.uv.json
-    tangcheng/bake/shoprow-u2b-106x32.webp
-    tangcheng/bake/shoprow-u2b-106x40-ao.webp
-    tangcheng/bake/shoprow-u2b-106x40.uv.json
-    tangcheng/bake/shoprow-u2b-106x40.webp
-    tangcheng/bake/shoprow-u2b-74x32-ao.webp
-    tangcheng/bake/shoprow-u2b-74x32.uv.json
-    tangcheng/bake/shoprow-u2b-74x32.webp
-    tangcheng/bake/shoprow-u2b-74x40-ao.webp
-    tangcheng/bake/shoprow-u2b-74x40.uv.json
-    tangcheng/bake/shoprow-u2b-74x40.webp
-    tangcheng/bake/shoprow-u2b-90x32-ao.webp
-    tangcheng/bake/shoprow-u2b-90x32.uv.json
-    tangcheng/bake/shoprow-u2b-90x32.webp
-    tangcheng/bake/shoprow-u2b-90x40-ao.webp
-    tangcheng/bake/shoprow-u2b-90x40.uv.json
-    tangcheng/bake/shoprow-u2b-90x40.webp
-    tangcheng/fonts/GenSenRounded-OFL.txt
-    tangcheng/fonts/NotoSansTC-OFL.txt
-    tangcheng/fonts/NotoSerifTC-OFL.txt
-    tangcheng/fonts/subset-chars.txt
-    tangcheng/scare/audio/bang.ogg
-    tangcheng/scare/audio/close.ogg
-    tangcheng/scare/audio/heel_1.ogg
-    tangcheng/scare/audio/heel_2.ogg
-    tangcheng/scare/audio/heel_3.ogg
-    tangcheng/scare/audio/heel_4.ogg
-    tangcheng/scare/audio/heel_5.ogg
-    tangcheng/scare/audio/heel_6.ogg
-    tangcheng/scare/audio/locked.ogg
-    tangcheng/scare/audio/open.ogg
-    tangcheng/scare/audio/puff.ogg
-    tangcheng/scare/audio/switch.ogg
-    tangcheng/scare/audio/unlock.ogg
-    tangcheng/scare/chill/close.ogg
-    tangcheng/scare/chill/labels.webp
-    tangcheng/scare/chill/land.ogg
-    tangcheng/scare/chill/man.glb
-    tangcheng/scare/chill/pick.ogg
-    tangcheng/scare/chill/recipe.json
-    tangcheng/scare/chill/roll.ogg
-    tangcheng/scare/chill/row.ogg
-    tangcheng/scare/chill/seal.ogg
-    tangcheng/scare/chill/tap.ogg
-    tangcheng/scare/decoy/audio/hit.ogg
-    tangcheng/scare/decoy/audio/look-m.ogg
-    tangcheng/scare/decoy/audio/look.ogg
-    tangcheng/scare/decoy/audio/out-m.ogg
-    tangcheng/scare/decoy/audio/rustle.ogg
-    tangcheng/scare/decoy/audio/tile-1.ogg
-    tangcheng/scare/decoy/audio/tile-2.ogg
-    tangcheng/scare/decoy/audio/tile-3.ogg
-    tangcheng/scare/decoy/audio/tile-4.ogg
-    tangcheng/scare/decoy/recipe.json
-    tangcheng/scare/decoy/woman-stand.glb
-    tangcheng/scare/out/audio/drop.ogg
-    tangcheng/scare/out/audio/gasp.ogg
-    tangcheng/scare/out/audio/grab.ogg
-    tangcheng/scare/out/audio/hit.ogg
-    tangcheng/scare/out/caller.glb
-    tangcheng/scare/out/recipe.json
-    tangcheng/scare/over/o-buzz.ogg
-    tangcheng/scare/over/o-swing.ogg
-    tangcheng/scare/over/recipe.json
-    tangcheng/scare/recipe.json
-    tangcheng/scare/resident.glb
-    tangcheng/scare/restock/audio/basket.ogg
-    tangcheng/scare/restock/audio/beep.ogg
-    tangcheng/scare/restock/audio/cloth.ogg
-    tangcheng/scare/restock/audio/glove.ogg
-    tangcheng/scare/restock/audio/nudge.ogg
-    tangcheng/scare/restock/audio/scrape_1.ogg
-    tangcheng/scare/restock/audio/scrape_2.ogg
-    tangcheng/scare/restock/audio/scrape_3.ogg
-    tangcheng/scare/restock/audio/set.ogg
-    tangcheng/scare/restock/audio/slide.ogg
-    tangcheng/scare/restock/audio/take.ogg
-    tangcheng/scare/restock/player-arm.glb
-    tangcheng/scare/restock/recipe.json
-    tangcheng/scare/restock/restock-arm.glb
-    tangcheng/scare/restock/restock-face.glb
-    tangcheng/scare/restock/restock-goods.glb
-    tangcheng/scare/restock/restock-shelf.glb
-    tangcheng/scare/shelf/audio/ask.ogg
-    tangcheng/scare/shelf/customer.glb
-    tangcheng/scare/shelf/recipe.json
-    tangcheng/scare/shift/audio/clang.ogg
-    tangcheng/scare/shift/audio/closing.ogg
-    tangcheng/scare/shift/audio/ding.ogg
-    tangcheng/scare/shift/audio/door.ogg
-    tangcheng/scare/shift/audio/drawer.ogg
-    tangcheng/scare/shift/audio/floor.ogg
-    tangcheng/scare/shift/audio/key.ogg
-    tangcheng/scare/shift/audio/nest.ogg
-    tangcheng/scare/shift/audio/pa.ogg
-    tangcheng/scare/shift/audio/pull.ogg
-    tangcheng/scare/shift/audio/punch.ogg
-    tangcheng/scare/shift/audio/ride.ogg
-    tangcheng/scare/shift/audio/roll.ogg
-    tangcheng/scare/shift/audio/shut.ogg
-    tangcheng/scare/shift/audio/thanks.ogg
-    tangcheng/scare/shift/audio/wait.ogg
-    tangcheng/scare/shift/recipe.json
-    tangcheng/scare/till/audio/neighbour.ogg
-    tangcheng/scare/till/recipe.json
-    tangcheng/scare/till/woman.glb
-    tangcheng/scare/trash/granny.glb
-    tangcheng/scare/trash/recipe.json
-    tangcheng/scare/trash/t-bag.ogg
-    tangcheng/scare/trash/t-gasp.ogg
-    tangcheng/scare/trash/t-rub.ogg
-    tangcheng/scare/trash/t-swing.ogg
-    tangcheng/scare/trash/t-wheel.ogg
-    tangcheng/scare/trash/trash.glb
-    tangcheng/store/arcade.glb
-    tangcheng/store/bake/b-m.webp
-    tangcheng/store/bake/b.webp
-    tangcheng/store/bake/f-m.webp
-    tangcheng/store/bake/f.webp
-    tangcheng/store/bake/g.webp
-    tangcheng/store/bake/index.json
-    tangcheng/store/bake/late.bin
-    tangcheng/store/bake/late.json
-    tangcheng/store/bake/props.bin
-    tangcheng/store/bake/props.json
-    tangcheng/store/bake/recipe.json
-    tangcheng/store/bake/vb.webp
-    tangcheng/store/bake/vf.webp
-    tangcheng/store/hero.glb
-    tangcheng/store/lantern.bin
-    tangcheng/store/mall.bin
-    tangcheng/store/mesh/aircon.glb
-    tangcheng/store/mesh/arcade-col.glb
-    tangcheng/store/mesh/bale.glb
-    tangcheng/store/mesh/baler.glb
-    tangcheng/store/mesh/basket-return.glb
-    tangcheng/store/mesh/baskets.glb
-    tangcheng/store/mesh/bin.glb
-    tangcheng/store/mesh/bollard.glb
-    tangcheng/store/mesh/cabinet-mw.glb
-    tangcheng/store/mesh/cage.glb
-    tangcheng/store/mesh/cigcase-2.glb
-    tangcheng/store/mesh/cigcase.glb
-    tangcheng/store/mesh/clock-duct.glb
-    tangcheng/store/mesh/clock-wall.glb
-    tangcheng/store/mesh/coinlocker.glb
-    tangcheng/store/mesh/coldroom-frame.glb
-    tangcheng/store/mesh/column-1f.glb
-    tangcheng/store/mesh/column-b1.glb
-    tangcheng/store/mesh/column-poster.glb
-    tangcheng/store/mesh/conduit-2.glb
-    tangcheng/store/mesh/conduit-2c.glb
-    tangcheng/store/mesh/cooler-door-88.glb
-    tangcheng/store/mesh/cooler-end.glb
-    tangcheng/store/mesh/corner-guard.glb
-    tangcheng/store/mesh/ctn-a.glb
-    tangcheng/store/mesh/ctn-b.glb
-    tangcheng/store/mesh/ctn-c.glb
-    tangcheng/store/mesh/ctn-d.glb
-    tangcheng/store/mesh/dado-1120.glb
-    tangcheng/store/mesh/dado-140.glb
-    tangcheng/store/mesh/dado-270.glb
-    tangcheng/store/mesh/dado-300.glb
-    tangcheng/store/mesh/dado-3000.glb
-    tangcheng/store/mesh/dado-420.glb
-    tangcheng/store/mesh/dado-480.glb
-    tangcheng/store/mesh/dept-sign-0.glb
-    tangcheng/store/mesh/dept-sign-1.glb
-    tangcheng/store/mesh/dept-sign-2.glb
-    tangcheng/store/mesh/desk-high-2.glb
-    tangcheng/store/mesh/desk-high.glb
-    tangcheng/store/mesh/desk-low-2.glb
-    tangcheng/store/mesh/desk-low.glb
-    tangcheng/store/mesh/desk-sign.glb
-    tangcheng/store/mesh/desk-stuff.glb
-    tangcheng/store/mesh/dispenser.glb
-    tangcheng/store/mesh/dock-ctl.glb
-    tangcheng/store/mesh/dock-jamb-l.glb
-    tangcheng/store/mesh/dock-jamb.glb
-    tangcheng/store/mesh/dock-sign.glb
-    tangcheng/store/mesh/door-head-120.glb
-    tangcheng/store/mesh/door-head-260.glb
-    tangcheng/store/mesh/door-lever.glb
-    tangcheng/store/mesh/door-wc.glb
-    tangcheng/store/mesh/duct.glb
-    tangcheng/store/mesh/elecbox.glb
-    tangcheng/store/mesh/exit-sign-hang.glb
-    tangcheng/store/mesh/exit-sign.glb
-    tangcheng/store/mesh/extinguisher.glb
-    tangcheng/store/mesh/fire-door.glb
-    tangcheng/store/mesh/firstaid.glb
-    tangcheng/store/mesh/flats.glb
-    tangcheng/store/mesh/frame-staff.glb
-    tangcheng/store/mesh/frame-swing-s.glb
-    tangcheng/store/mesh/frame-swing.glb
-    tangcheng/store/mesh/freezer-door-70.glb
-    tangcheng/store/mesh/freezer-door-77.glb
-    tangcheng/store/mesh/freezer-end.glb
-    tangcheng/store/mesh/fridge-end.glb
-    tangcheng/store/mesh/fridge-open-a.glb
-    tangcheng/store/mesh/fridge-open-b.glb
-    tangcheng/store/mesh/fridge-produce-end.glb
-    tangcheng/store/mesh/fridge-produce.glb
-    tangcheng/store/mesh/g-bag.glb
-    tangcheng/store/mesh/g-bottlel.glb
-    tangcheng/store/mesh/g-bottles.glb
-    tangcheng/store/mesh/g-bowl.glb
-    tangcheng/store/mesh/g-boxm.glb
-    tangcheng/store/mesh/g-boxs.glb
-    tangcheng/store/mesh/g-boxw.glb
-    tangcheng/store/mesh/g-can.glb
-    tangcheng/store/mesh/g-carton.glb
-    tangcheng/store/mesh/g-ctn.glb
-    tangcheng/store/mesh/g-cup.glb
-    tangcheng/store/mesh/g-fruit-l.glb
-    tangcheng/store/mesh/g-fruit.glb
-    tangcheng/store/mesh/g-gift.glb
-    tangcheng/store/mesh/g-heap.glb
-    tangcheng/store/mesh/g-pack.glb
-    tangcheng/store/mesh/g-rice.glb
-    tangcheng/store/mesh/g-tin.glb
-    tangcheng/store/mesh/g-tissue.glb
-    tangcheng/store/mesh/g-toy.glb
-    tangcheng/store/mesh/gift-stack.glb
-    tangcheng/store/mesh/gondola-bay-145-a.glb
-    tangcheng/store/mesh/gondola-bay-145-b.glb
-    tangcheng/store/mesh/gondola-bay-180-a.glb
-    tangcheng/store/mesh/gondola-bay-180-b.glb
-    tangcheng/store/mesh/gondola-end-145-30.glb
-    tangcheng/store/mesh/gondola-end-145-50.glb
-    tangcheng/store/mesh/gondola-end-180-30.glb
-    tangcheng/store/mesh/gondola-end-180-50.glb
-    tangcheng/store/mesh/gum-rack.glb
-    tangcheng/store/mesh/hand-truck.glb
-    tangcheng/store/mesh/hook-sign.glb
-    tangcheng/store/mesh/hydrant-box.glb
-    tangcheng/store/mesh/lamp-110.glb
-    tangcheng/store/mesh/lamp-115.glb
-    tangcheng/store/mesh/lamp-120.glb
-    tangcheng/store/mesh/lamp-b1.glb
-    tangcheng/store/mesh/lamp-wall.glb
-    tangcheng/store/mesh/lane-sign-1.glb
-    tangcheng/store/mesh/lane-sign-2.glb
-    tangcheng/store/mesh/lane-sign-3.glb
-    tangcheng/store/mesh/lift-car.glb
-    tangcheng/store/mesh/lift-frame.glb
-    tangcheng/store/mesh/lift-leaf.glb
-    tangcheng/store/mesh/lift-sill.glb
-    tangcheng/store/mesh/locker-top.glb
-    tangcheng/store/mesh/mop.glb
-    tangcheng/store/mesh/mullion.glb
-    tangcheng/store/mesh/notice-dock.glb
-    tangcheng/store/mesh/notice-staff.glb
-    tangcheng/store/mesh/notice.glb
-    tangcheng/store/mesh/outlet.glb
-    tangcheng/store/mesh/pack-table.glb
-    tangcheng/store/mesh/pallet-up.glb
-    tangcheng/store/mesh/pallet.glb
-    tangcheng/store/mesh/pipe-drain.glb
-    tangcheng/store/mesh/pipe-fire.glb
-    tangcheng/store/mesh/pipe-v.glb
-    tangcheng/store/mesh/prep-table-160.glb
-    tangcheng/store/mesh/prep-table-360.glb
-    tangcheng/store/mesh/produce-120.glb
-    tangcheng/store/mesh/produce-125.glb
-    tangcheng/store/mesh/produce-end.glb
-    tangcheng/store/mesh/produce-trim-120.glb
-    tangcheng/store/mesh/produce-trim-125.glb
-    tangcheng/store/mesh/produce-trim-end.glb
-    tangcheng/store/mesh/rack-102.glb
-    tangcheng/store/mesh/rack-115.glb
-    tangcheng/store/mesh/rack-31.glb
-    tangcheng/store/mesh/rack-36.glb
-    tangcheng/store/mesh/rack-54.glb
-    tangcheng/store/mesh/rack-55-11.glb
-    tangcheng/store/mesh/rack-55-12.glb
-    tangcheng/store/mesh/rack-69-11.glb
-    tangcheng/store/mesh/rack-69-12.glb
-    tangcheng/store/mesh/rail-ads-b.glb
-    tangcheng/store/mesh/rail-ads.glb
-    tangcheng/store/mesh/sheet-b1.glb
-    tangcheng/store/mesh/sheet-cal.glb
-    tangcheng/store/mesh/sheet-check.glb
-    tangcheng/store/mesh/sheet-nosmoke.glb
-    tangcheng/store/mesh/sheet-rule.glb
-    tangcheng/store/mesh/sheet-tel.glb
-    tangcheng/store/mesh/shutter.glb
-    tangcheng/store/mesh/skirt-05.glb
-    tangcheng/store/mesh/skirt-1.glb
-    tangcheng/store/mesh/smoke.glb
-    tangcheng/store/mesh/sprinkler.glb
-    tangcheng/store/mesh/staff-table.glb
-    tangcheng/store/mesh/stafflocker-105.glb
-    tangcheng/store/mesh/stool.glb
-    tangcheng/store/mesh/switch-2.glb
-    tangcheng/store/mesh/switch-panel.glb
-    tangcheng/store/mesh/table-stuff.glb
-    tangcheng/store/mesh/till-2.glb
-    tangcheng/store/mesh/till-bags.glb
-    tangcheng/store/mesh/till-idle.glb
-    tangcheng/store/mesh/till-rail-6.glb
-    tangcheng/store/mesh/till-rail-8.glb
-    tangcheng/store/mesh/till.glb
-    tangcheng/store/mesh/trolley.glb
-    tangcheng/store/mesh/vent-return.glb
-    tangcheng/store/mesh/vent-supply.glb
-    tangcheng/store/mesh/wains-160.glb
-    tangcheng/store/mesh/wains-288.glb
-    tangcheng/store/mesh/wains-290.glb
-    tangcheng/store/mesh/wains-340.glb
-    tangcheng/store/mesh/wains-420.glb
-    tangcheng/store/mesh/wains-50.glb
-    tangcheng/store/mesh/wains-928.glb
-    tangcheng/store/mesh/wains-98.glb
-    tangcheng/store/mesh/wall-guard-05.glb
-    tangcheng/store/mesh/wall-guard-05c.glb
-    tangcheng/store/mesh/wall-guard-1.glb
-    tangcheng/store/mesh/wall-guard-1c.glb
-    tangcheng/store/mesh/wall-guard-end.glb
-    tangcheng/store/mesh/window-180.glb
-    tangcheng/store/mesh/window-209.glb
-    tangcheng/store/mesh/window-214.glb
-    tangcheng/store/mesh/window-220.glb
-    tangcheng/store/mesh/window-60.glb
-    tangcheng/store/mesh/window-counter.glb
-    tangcheng/store/recipe.json
-    tangcheng/store/street.glb
-    tangcheng/store/tex/alu-col.webp
-    tangcheng/store/tex/alu-nrm.webp
-    tangcheng/store/tex/alu-orm.webp
-    tangcheng/store/tex/arcade-m.webp
-    tangcheng/store/tex/arcade.webp
-    tangcheng/store/tex/belt-col.webp
-    tangcheng/store/tex/belt-nrm.webp
-    tangcheng/store/tex/belt-orm.webp
-    tangcheng/store/tex/blue-paint-col.webp
-    tangcheng/store/tex/blue-paint-nrm.webp
-    tangcheng/store/tex/blue-paint-orm.webp
-    tangcheng/store/tex/ceil-tile-col.webp
-    tangcheng/store/tex/ceil-tile-nrm.webp
-    tangcheng/store/tex/ceil-tile-orm.webp
-    tangcheng/store/tex/conc-col.webp
-    tangcheng/store/tex/conc-nrm.webp
-    tangcheng/store/tex/conc-orm.webp
-    tangcheng/store/tex/epoxy-col.webp
-    tangcheng/store/tex/epoxy-nrm.webp
-    tangcheng/store/tex/epoxy-orm.webp
-    tangcheng/store/tex/floor-tile-col.webp
-    tangcheng/store/tex/floor-tile-nrm.webp
-    tangcheng/store/tex/floor-tile-orm.webp
-    tangcheng/store/tex/goods-col.webp
-    tangcheng/store/tex/goods-nrm.webp
-    tangcheng/store/tex/goods-orm.webp
-    tangcheng/store/tex/grey-paint-col.webp
-    tangcheng/store/tex/grey-paint-nrm.webp
-    tangcheng/store/tex/grey-paint-orm.webp
-    tangcheng/store/tex/hero-c-m.webp
-    tangcheng/store/tex/hero-c.webp
-    tangcheng/store/tex/hero-n-m.webp
-    tangcheng/store/tex/hero-n.webp
-    tangcheng/store/tex/hero-r-m.webp
-    tangcheng/store/tex/hero-r.webp
-    tangcheng/store/tex/kraft-col.webp
-    tangcheng/store/tex/kraft-nrm.webp
-    tangcheng/store/tex/kraft-orm.webp
-    tangcheng/store/tex/laminate-col.webp
-    tangcheng/store/tex/laminate-nrm.webp
-    tangcheng/store/tex/laminate-orm.webp
-    tangcheng/store/tex/mall-m.webp
-    tangcheng/store/tex/mall.webp
-    tangcheng/store/tex/orange-paint-col.webp
-    tangcheng/store/tex/orange-paint-nrm.webp
-    tangcheng/store/tex/orange-paint-orm.webp
-    tangcheng/store/tex/plastic-dark-col.webp
-    tangcheng/store/tex/plastic-dark-nrm.webp
-    tangcheng/store/tex/plastic-dark-orm.webp
-    tangcheng/store/tex/plastic-red-col.webp
-    tangcheng/store/tex/plastic-red-nrm.webp
-    tangcheng/store/tex/plastic-red-orm.webp
-    tangcheng/store/tex/print-col.webp
-    tangcheng/store/tex/print-nrm.webp
-    tangcheng/store/tex/print-orm.webp
-    tangcheng/store/tex/rack-perf-col.webp
-    tangcheng/store/tex/rack-perf-nrm.webp
-    tangcheng/store/tex/rack-perf-orm.webp
-    tangcheng/store/tex/rubber-col.webp
-    tangcheng/store/tex/rubber-nrm.webp
-    tangcheng/store/tex/rubber-orm.webp
-    tangcheng/store/tex/stainless-col.webp
-    tangcheng/store/tex/stainless-nrm.webp
-    tangcheng/store/tex/stainless-orm.webp
-    tangcheng/store/tex/steel-dark-col.webp
-    tangcheng/store/tex/steel-dark-nrm.webp
-    tangcheng/store/tex/steel-dark-orm.webp
-    tangcheng/store/tex/steel-perf-col.webp
-    tangcheng/store/tex/steel-perf-nrm.webp
-    tangcheng/store/tex/steel-perf-orm.webp
-    tangcheng/store/tex/steel-white-col.webp
-    tangcheng/store/tex/steel-white-nrm.webp
-    tangcheng/store/tex/steel-white-orm.webp
-    tangcheng/store/tex/street-m.webp
-    tangcheng/store/tex/street.webp
-    tangcheng/store/tex/wall-col.webp
-    tangcheng/store/tex/wall-nrm.webp
-    tangcheng/store/tex/wall-orm.webp
-    tangcheng/store/tex/wood-col.webp
-    tangcheng/store/tex/wood-nrm.webp
-    tangcheng/store/tex/wood-orm.webp
-    tangcheng/store/tex/yellow-paint-col.webp
-    tangcheng/store/tex/yellow-paint-nrm.webp
-    tangcheng/store/tex/yellow-paint-orm.webp
-    tangcheng/tex/decals/1k/atlas.webp
-    tangcheng/tex/decals/2k/atlas.webp
-    tangcheng/tex/decals/recipe.json
-    tangcheng/tex/far/facade-atlas/window.webp
-    tangcheng/tex/graffiti/1k/g0.webp
-    tangcheng/tex/graffiti/1k/g1.webp
-    tangcheng/tex/graffiti/1k/g2.webp
-    tangcheng/tex/graffiti/1k/g3.webp
-    tangcheng/tex/graffiti/1k/g4.webp
-    tangcheng/tex/graffiti/1k/g5.webp
-    tangcheng/tex/graffiti/2k/g0.webp
-    tangcheng/tex/graffiti/2k/g1.webp
-    tangcheng/tex/graffiti/2k/g2.webp
-    tangcheng/tex/graffiti/2k/g3.webp
-    tangcheng/tex/graffiti/2k/g4.webp
-    tangcheng/tex/graffiti/2k/g5.webp
-    tangcheng/tex/graffiti/recipe.json
-    tangcheng/tex/lightbox/1k/appliance-a.webp
-    tangcheng/tex/lightbox/1k/bakery-a.webp
-    tangcheng/tex/lightbox/1k/coffee-a.webp
-    tangcheng/tex/lightbox/1k/ff-combo.webp
-    tangcheng/tex/lightbox/1k/ff-fries.webp
-    tangcheng/tex/lightbox/1k/ff-soda.webp
-    tangcheng/tex/lightbox/1k/music-a.webp
-    tangcheng/tex/lightbox/1k/music-b.webp
-    tangcheng/tex/lightbox/1k/optical-a.webp
-    tangcheng/tex/lightbox/1k/phone-a.webp
-    tangcheng/tex/lightbox/1k/phone-b.webp
-    tangcheng/tex/lightbox/1k/tea-a.webp
-    tangcheng/tex/lightbox/1k/toys-a.webp
-    tangcheng/tex/lightbox/1k/toys-b.webp
-    tangcheng/tex/lightbox/1k/watch-a.webp
-    tangcheng/tex/pbr/accessory-wall-atlas/1k/albedo.webp
-    tangcheng/tex/pbr/accessory-wall-atlas/1k/ao.webp
-    tangcheng/tex/pbr/accessory-wall-atlas/1k/normal.webp
-    tangcheng/tex/pbr/accessory-wall-atlas/1k/roughness.webp
-    tangcheng/tex/pbr/acrylic-frost/1k/albedo.webp
-    tangcheng/tex/pbr/acrylic-frost/1k/ao.webp
-    tangcheng/tex/pbr/acrylic-frost/1k/normal.webp
-    tangcheng/tex/pbr/acrylic-frost/1k/roughness.webp
-    tangcheng/tex/pbr/acrylic-sign-blank/1k/albedo.webp
-    tangcheng/tex/pbr/acrylic-sign-blank/1k/ao.webp
-    tangcheng/tex/pbr/acrylic-sign-blank/1k/normal.webp
-    tangcheng/tex/pbr/acrylic-sign-blank/1k/roughness.webp
-    tangcheng/tex/pbr/alu-frame-old/1k/albedo.webp
-    tangcheng/tex/pbr/alu-frame-old/1k/ao.webp
-    tangcheng/tex/pbr/alu-frame-old/1k/mask.webp
-    tangcheng/tex/pbr/alu-frame-old/1k/metalness.webp
-    tangcheng/tex/pbr/alu-frame-old/1k/normal.webp
-    tangcheng/tex/pbr/alu-frame-old/1k/roughness.webp
-    tangcheng/tex/pbr/alu-panel-white/1k/albedo.webp
-    tangcheng/tex/pbr/alu-panel-white/1k/ao.webp
-    tangcheng/tex/pbr/alu-panel-white/1k/mask.webp
-    tangcheng/tex/pbr/alu-panel-white/1k/normal.webp
-    tangcheng/tex/pbr/alu-panel-white/1k/roughness.webp
-    tangcheng/tex/pbr/arcade-mat/1k/albedo.webp
-    tangcheng/tex/pbr/arcade-mat/1k/ao.webp
-    tangcheng/tex/pbr/arcade-mat/1k/normal.webp
-    tangcheng/tex/pbr/arcade-mat/1k/roughness.webp
-    tangcheng/tex/pbr/arcade-side-atlas/1k/albedo.webp
-    tangcheng/tex/pbr/arcade-side-atlas/1k/ao.webp
-    tangcheng/tex/pbr/arcade-side-atlas/1k/normal.webp
-    tangcheng/tex/pbr/arcade-side-atlas/1k/roughness.webp
-    tangcheng/tex/pbr/b2-quarry-tile/1k/albedo.webp
-    tangcheng/tex/pbr/b2-quarry-tile/1k/ao.webp
-    tangcheng/tex/pbr/b2-quarry-tile/1k/mask.webp
-    tangcheng/tex/pbr/b2-quarry-tile/1k/normal.webp
-    tangcheng/tex/pbr/b2-quarry-tile/1k/roughness.webp
-    tangcheng/tex/pbr/banquet-carpet/1k/albedo.webp
-    tangcheng/tex/pbr/banquet-carpet/1k/ao.webp
-    tangcheng/tex/pbr/banquet-carpet/1k/normal.webp
-    tangcheng/tex/pbr/banquet-carpet/1k/roughness.webp
-    tangcheng/tex/pbr/billiard-felt/1k/albedo.webp
-    tangcheng/tex/pbr/billiard-felt/1k/ao.webp
-    tangcheng/tex/pbr/billiard-felt/1k/normal.webp
-    tangcheng/tex/pbr/billiard-felt/1k/roughness.webp
-    tangcheng/tex/pbr/boardwalk-wood/1k/albedo.webp
-    tangcheng/tex/pbr/boardwalk-wood/1k/ao.webp
-    tangcheng/tex/pbr/boardwalk-wood/1k/normal.webp
-    tangcheng/tex/pbr/boardwalk-wood/1k/roughness.webp
-    tangcheng/tex/pbr/booth-panel/1k/albedo.webp
-    tangcheng/tex/pbr/booth-panel/1k/ao.webp
-    tangcheng/tex/pbr/booth-panel/1k/normal.webp
-    tangcheng/tex/pbr/booth-panel/1k/roughness.webp
-    tangcheng/tex/pbr/bowling-carpet/1k/albedo.webp
-    tangcheng/tex/pbr/bowling-carpet/1k/ao.webp
-    tangcheng/tex/pbr/bowling-carpet/1k/normal.webp
-    tangcheng/tex/pbr/bowling-carpet/1k/roughness.webp
-    tangcheng/tex/pbr/bridal-backdrop-atlas/1k/albedo.webp
-    tangcheng/tex/pbr/bridal-backdrop-atlas/1k/ao.webp
-    tangcheng/tex/pbr/bridal-backdrop-atlas/1k/normal.webp
-    tangcheng/tex/pbr/bridal-backdrop-atlas/1k/roughness.webp
-    tangcheng/tex/pbr/bridge-checker/1k/albedo.webp
-    tangcheng/tex/pbr/bridge-checker/1k/ao.webp
-    tangcheng/tex/pbr/bridge-checker/1k/metalness.webp
-    tangcheng/tex/pbr/bridge-checker/1k/normal.webp
-    tangcheng/tex/pbr/bridge-checker/1k/roughness.webp
-    tangcheng/tex/pbr/cable-bin-grid/1k/albedo.webp
-    tangcheng/tex/pbr/cable-bin-grid/1k/ao.webp
-    tangcheng/tex/pbr/cable-bin-grid/1k/normal.webp
-    tangcheng/tex/pbr/cable-bin-grid/1k/roughness.webp
-    tangcheng/tex/pbr/car-cover-fabric/1k/albedo.webp
-    tangcheng/tex/pbr/car-cover-fabric/1k/ao.webp
-    tangcheng/tex/pbr/car-cover-fabric/1k/normal.webp
-    tangcheng/tex/pbr/car-cover-fabric/1k/roughness.webp
-    tangcheng/tex/pbr/cardboard-box/1k/albedo.webp
-    tangcheng/tex/pbr/cardboard-box/1k/ao.webp
-    tangcheng/tex/pbr/cardboard-box/1k/normal.webp
-    tangcheng/tex/pbr/cardboard-box/1k/roughness.webp
-    tangcheng/tex/pbr/carpet-tile/1k/albedo.webp
-    tangcheng/tex/pbr/carpet-tile/1k/ao.webp
-    tangcheng/tex/pbr/carpet-tile/1k/normal.webp
-    tangcheng/tex/pbr/carpet-tile/1k/roughness.webp
-    tangcheng/tex/pbr/ceiling-alu-strip/1k/albedo.webp
-    tangcheng/tex/pbr/ceiling-alu-strip/1k/ao.webp
-    tangcheng/tex/pbr/ceiling-alu-strip/1k/mask.webp
-    tangcheng/tex/pbr/ceiling-alu-strip/1k/normal.webp
-    tangcheng/tex/pbr/ceiling-alu-strip/1k/roughness.webp
-    tangcheng/tex/pbr/ceiling-grille/1k/albedo.webp
-    tangcheng/tex/pbr/ceiling-grille/1k/ao.webp
-    tangcheng/tex/pbr/ceiling-grille/1k/mask.webp
-    tangcheng/tex/pbr/ceiling-grille/1k/normal.webp
-    tangcheng/tex/pbr/ceiling-grille/1k/roughness.webp
-    tangcheng/tex/pbr/ceiling-mineral/1k/albedo.webp
-    tangcheng/tex/pbr/ceiling-mineral/1k/ao.webp
-    tangcheng/tex/pbr/ceiling-mineral/1k/mask.webp
-    tangcheng/tex/pbr/ceiling-mineral/1k/normal.webp
-    tangcheng/tex/pbr/ceiling-mineral/1k/roughness.webp
-    tangcheng/tex/pbr/ceiling-paint/1k/albedo.webp
-    tangcheng/tex/pbr/ceiling-paint/1k/ao.webp
-    tangcheng/tex/pbr/ceiling-paint/1k/mask.webp
-    tangcheng/tex/pbr/ceiling-paint/1k/normal.webp
-    tangcheng/tex/pbr/ceiling-paint/1k/roughness.webp
-    tangcheng/tex/pbr/ceiling-wood-slat/1k/albedo.webp
-    tangcheng/tex/pbr/ceiling-wood-slat/1k/ao.webp
-    tangcheng/tex/pbr/ceiling-wood-slat/1k/normal.webp
-    tangcheng/tex/pbr/ceiling-wood-slat/1k/roughness.webp
-    tangcheng/tex/pbr/ceiling-wood-slat/recipe.json
-    tangcheng/tex/pbr/cement-screed/1k/albedo.webp
-    tangcheng/tex/pbr/cement-screed/1k/ao.webp
-    tangcheng/tex/pbr/cement-screed/1k/normal.webp
-    tangcheng/tex/pbr/cement-screed/1k/roughness.webp
-    tangcheng/tex/pbr/cement-screed/2k/albedo.webp
-    tangcheng/tex/pbr/cement-screed/recipe.json
-    tangcheng/tex/pbr/ceramic-tile-10/1k/albedo.webp
-    tangcheng/tex/pbr/ceramic-tile-10/1k/ao.webp
-    tangcheng/tex/pbr/ceramic-tile-10/1k/height.webp
-    tangcheng/tex/pbr/ceramic-tile-10/1k/normal.webp
-    tangcheng/tex/pbr/ceramic-tile-10/1k/roughness.webp
-    tangcheng/tex/pbr/ceramic-tile-10/2k/albedo.webp
-    tangcheng/tex/pbr/ceramic-tile-10/recipe.json
-    tangcheng/tex/pbr/checker-tile-30/1k/albedo.webp
-    tangcheng/tex/pbr/checker-tile-30/1k/ao.webp
-    tangcheng/tex/pbr/checker-tile-30/1k/height.webp
-    tangcheng/tex/pbr/checker-tile-30/1k/normal.webp
-    tangcheng/tex/pbr/checker-tile-30/1k/roughness.webp
-    tangcheng/tex/pbr/concrete-formed/1k/albedo.webp
-    tangcheng/tex/pbr/concrete-formed/1k/ao.webp
-    tangcheng/tex/pbr/concrete-formed/1k/normal.webp
-    tangcheng/tex/pbr/concrete-formed/1k/roughness.webp
-    tangcheng/tex/pbr/concrete-formed/2k/albedo.webp
-    tangcheng/tex/pbr/concrete-formed/recipe.json
-    tangcheng/tex/pbr/concrete-wet/1k/albedo.webp
-    tangcheng/tex/pbr/concrete-wet/1k/ao.webp
-    tangcheng/tex/pbr/concrete-wet/1k/mask.webp
-    tangcheng/tex/pbr/concrete-wet/1k/normal.webp
-    tangcheng/tex/pbr/concrete-wet/1k/roughness.webp
-    tangcheng/tex/pbr/consign-window-atlas/1k/albedo.webp
-    tangcheng/tex/pbr/consign-window-atlas/1k/ao.webp
-    tangcheng/tex/pbr/consign-window-atlas/1k/normal.webp
-    tangcheng/tex/pbr/consign-window-atlas/1k/roughness.webp
-    tangcheng/tex/pbr/duckweed/1k/albedo.webp
-    tangcheng/tex/pbr/duckweed/1k/ao.webp
-    tangcheng/tex/pbr/duckweed/1k/normal.webp
-    tangcheng/tex/pbr/duckweed/1k/roughness.webp
-    tangcheng/tex/pbr/dust-layer-decal/1k/albedo.webp
-    tangcheng/tex/pbr/dust-layer-decal/1k/ao.webp
-    tangcheng/tex/pbr/dust-layer-decal/1k/normal.webp
-    tangcheng/tex/pbr/dust-layer-decal/1k/roughness.webp
-    tangcheng/tex/pbr/epoxy-parking/1k/albedo.webp
-    tangcheng/tex/pbr/epoxy-parking/1k/ao.webp
-    tangcheng/tex/pbr/epoxy-parking/1k/normal.webp
-    tangcheng/tex/pbr/epoxy-parking/1k/roughness.webp
-    tangcheng/tex/pbr/epoxy-parking/2k/albedo.webp
-    tangcheng/tex/pbr/epoxy-parking/recipe.json
-    tangcheng/tex/pbr/faded-plastic/1k/albedo.webp
-    tangcheng/tex/pbr/faded-plastic/1k/ao.webp
-    tangcheng/tex/pbr/faded-plastic/1k/normal.webp
-    tangcheng/tex/pbr/faded-plastic/1k/roughness.webp
-    tangcheng/tex/pbr/fiberglass-faded/1k/albedo.webp
-    tangcheng/tex/pbr/fiberglass-faded/1k/ao.webp
-    tangcheng/tex/pbr/fiberglass-faded/1k/normal.webp
-    tangcheng/tex/pbr/fiberglass-faded/1k/roughness.webp
-    tangcheng/tex/pbr/fountain-dry/1k/albedo.webp
-    tangcheng/tex/pbr/fountain-dry/1k/ao.webp
-    tangcheng/tex/pbr/fountain-dry/1k/normal.webp
-    tangcheng/tex/pbr/fountain-dry/1k/roughness.webp
-    tangcheng/tex/pbr/glass-smudge/1k/albedo.webp
-    tangcheng/tex/pbr/glass-smudge/1k/ao.webp
-    tangcheng/tex/pbr/glass-smudge/1k/mask.webp
-    tangcheng/tex/pbr/glass-smudge/1k/normal.webp
-    tangcheng/tex/pbr/glass-smudge/1k/roughness.webp
-    tangcheng/tex/pbr/granite-fine-plain/1k/albedo.webp
-    tangcheng/tex/pbr/granite-fine-plain/1k/ao.webp
-    tangcheng/tex/pbr/granite-fine-plain/1k/normal.webp
-    tangcheng/tex/pbr/granite-fine-plain/1k/roughness.webp
-    tangcheng/tex/pbr/granite-fine-plain/recipe.json
-    tangcheng/tex/pbr/granite-fine/1k/albedo.webp
-    tangcheng/tex/pbr/granite-fine/1k/ao.webp
-    tangcheng/tex/pbr/granite-fine/1k/normal.webp
-    tangcheng/tex/pbr/granite-fine/1k/roughness.webp
-    tangcheng/tex/pbr/granite-fine/2k/albedo.webp
-    tangcheng/tex/pbr/granite-fine/recipe.json
-    tangcheng/tex/pbr/granite-polished/1k/albedo.webp
-    tangcheng/tex/pbr/granite-polished/1k/ao.webp
-    tangcheng/tex/pbr/granite-polished/1k/normal.webp
-    tangcheng/tex/pbr/granite-polished/1k/roughness.webp
-    tangcheng/tex/pbr/granite-slab/1k/albedo.webp
-    tangcheng/tex/pbr/granite-slab/1k/ao.webp
-    tangcheng/tex/pbr/granite-slab/1k/normal.webp
-    tangcheng/tex/pbr/granite-slab/1k/roughness.webp
-    tangcheng/tex/pbr/grass-short/1k/albedo.webp
-    tangcheng/tex/pbr/grass-short/1k/ao.webp
-    tangcheng/tex/pbr/grass-short/1k/normal.webp
-    tangcheng/tex/pbr/grass-short/1k/roughness.webp
-    tangcheng/tex/pbr/greenhouse-tile/1k/albedo.webp
-    tangcheng/tex/pbr/greenhouse-tile/1k/ao.webp
-    tangcheng/tex/pbr/greenhouse-tile/1k/normal.webp
-    tangcheng/tex/pbr/greenhouse-tile/1k/roughness.webp
-    tangcheng/tex/pbr/gutter-cover-wet/1k/albedo.webp
-    tangcheng/tex/pbr/gutter-cover-wet/1k/ao.webp
-    tangcheng/tex/pbr/gutter-cover-wet/1k/height.webp
-    tangcheng/tex/pbr/gutter-cover-wet/1k/normal.webp
-    tangcheng/tex/pbr/gutter-cover-wet/1k/roughness.webp
-    tangcheng/tex/pbr/hazard-stripe/1k/albedo.webp
-    tangcheng/tex/pbr/hazard-stripe/1k/ao.webp
-    tangcheng/tex/pbr/hazard-stripe/1k/metalness.webp
-    tangcheng/tex/pbr/hazard-stripe/1k/normal.webp
-    tangcheng/tex/pbr/hazard-stripe/1k/roughness.webp
-    tangcheng/tex/pbr/herbal-wood/1k/albedo.webp
-    tangcheng/tex/pbr/herbal-wood/1k/ao.webp
-    tangcheng/tex/pbr/herbal-wood/1k/normal.webp
-    tangcheng/tex/pbr/herbal-wood/1k/roughness.webp
-    tangcheng/tex/pbr/hotel-carpet-red/1k/albedo.webp
-    tangcheng/tex/pbr/hotel-carpet-red/1k/ao.webp
-    tangcheng/tex/pbr/hotel-carpet-red/1k/normal.webp
-    tangcheng/tex/pbr/hotel-carpet-red/1k/roughness.webp
-    tangcheng/tex/pbr/hotel-carpet-red/recipe.json
-    tangcheng/tex/pbr/hotel-carpet-teal/1k/albedo.webp
-    tangcheng/tex/pbr/hotel-carpet-teal/1k/ao.webp
-    tangcheng/tex/pbr/hotel-carpet-teal/1k/normal.webp
-    tangcheng/tex/pbr/hotel-carpet-teal/1k/roughness.webp
-    tangcheng/tex/pbr/hotel-carpet-teal/recipe.json
-    tangcheng/tex/pbr/hotel-ceiling-coffer/1k/albedo.webp
-    tangcheng/tex/pbr/hotel-ceiling-coffer/1k/ao.webp
-    tangcheng/tex/pbr/hotel-ceiling-coffer/1k/normal.webp
-    tangcheng/tex/pbr/hotel-ceiling-coffer/1k/roughness.webp
-    tangcheng/tex/pbr/hotel-ceiling-coffer/recipe.json
-    tangcheng/tex/pbr/jiannian-atlas/1k/albedo.webp
-    tangcheng/tex/pbr/jiannian-atlas/1k/ao.webp
-    tangcheng/tex/pbr/jiannian-atlas/1k/normal.webp
-    tangcheng/tex/pbr/jiannian-atlas/1k/roughness.webp
-    tangcheng/tex/pbr/laminate-wood/1k/albedo.webp
-    tangcheng/tex/pbr/laminate-wood/1k/ao.webp
-    tangcheng/tex/pbr/laminate-wood/1k/normal.webp
-    tangcheng/tex/pbr/laminate-wood/1k/roughness.webp
-    tangcheng/tex/pbr/lane-maple/1k/albedo.webp
-    tangcheng/tex/pbr/lane-maple/1k/ao.webp
-    tangcheng/tex/pbr/lane-maple/1k/normal.webp
-    tangcheng/tex/pbr/lane-maple/1k/roughness.webp
-    tangcheng/tex/pbr/lantern-cloth/1k/albedo.webp
-    tangcheng/tex/pbr/lantern-cloth/1k/ao.webp
-    tangcheng/tex/pbr/lantern-cloth/1k/emissive.webp
-    tangcheng/tex/pbr/lantern-cloth/1k/normal.webp
-    tangcheng/tex/pbr/lantern-cloth/1k/roughness.webp
-    tangcheng/tex/pbr/lantern-cloth/2k/albedo.webp
-    tangcheng/tex/pbr/lantern-cloth/recipe.json
-    tangcheng/tex/pbr/lantern-panel/1k/albedo.webp
-    tangcheng/tex/pbr/lantern-panel/1k/ao.webp
-    tangcheng/tex/pbr/lantern-panel/1k/normal.webp
-    tangcheng/tex/pbr/lantern-panel/1k/roughness.webp
-    tangcheng/tex/pbr/lantern-silk/1k/albedo.webp
-    tangcheng/tex/pbr/lantern-silk/1k/ao.webp
-    tangcheng/tex/pbr/lantern-silk/1k/normal.webp
-    tangcheng/tex/pbr/lantern-silk/1k/roughness.webp
-    tangcheng/tex/pbr/lantern-silk/recipe.json
-    tangcheng/tex/pbr/latex-paint-fresh/1k/albedo.webp
-    tangcheng/tex/pbr/latex-paint-fresh/1k/ao.webp
-    tangcheng/tex/pbr/latex-paint-fresh/1k/normal.webp
-    tangcheng/tex/pbr/latex-paint-fresh/1k/roughness.webp
-    tangcheng/tex/pbr/leaf-litter/1k/albedo.webp
-    tangcheng/tex/pbr/leaf-litter/1k/ao.webp
-    tangcheng/tex/pbr/leaf-litter/1k/normal.webp
-    tangcheng/tex/pbr/leaf-litter/1k/roughness.webp
-    tangcheng/tex/pbr/leaf-potted/1k/albedo.webp
-    tangcheng/tex/pbr/leaf-potted/1k/ao.webp
-    tangcheng/tex/pbr/leaf-potted/1k/normal.webp
-    tangcheng/tex/pbr/leaf-potted/1k/roughness.webp
-    tangcheng/tex/pbr/leaf-potted/2k/albedo.webp
-    tangcheng/tex/pbr/leaf-potted/recipe.json
-    tangcheng/tex/pbr/leaf-schefflera/1k/albedo.webp
-    tangcheng/tex/pbr/leaf-schefflera/1k/ao.webp
-    tangcheng/tex/pbr/leaf-schefflera/1k/normal.webp
-    tangcheng/tex/pbr/leaf-schefflera/1k/roughness.webp
-    tangcheng/tex/pbr/leaf-schefflera/2k/albedo.webp
-    tangcheng/tex/pbr/leaf-schefflera/recipe.json
-    tangcheng/tex/pbr/lightwell-wall/1k/albedo.webp
-    tangcheng/tex/pbr/lightwell-wall/1k/ao.webp
-    tangcheng/tex/pbr/lightwell-wall/1k/metalness.webp
-    tangcheng/tex/pbr/lightwell-wall/1k/normal.webp
-    tangcheng/tex/pbr/lightwell-wall/1k/roughness.webp
-    tangcheng/tex/pbr/mahjong-felt/1k/albedo.webp
-    tangcheng/tex/pbr/mahjong-felt/1k/ao.webp
-    tangcheng/tex/pbr/mahjong-felt/1k/normal.webp
-    tangcheng/tex/pbr/mahjong-felt/1k/roughness.webp
-    tangcheng/tex/pbr/mall-carpet-green/1k/albedo.webp
-    tangcheng/tex/pbr/mall-carpet-green/1k/ao.webp
-    tangcheng/tex/pbr/mall-carpet-green/1k/normal.webp
-    tangcheng/tex/pbr/mall-carpet-green/1k/roughness.webp
-    tangcheng/tex/pbr/mall-carpet-wine/1k/albedo.webp
-    tangcheng/tex/pbr/mall-carpet-wine/1k/ao.webp
-    tangcheng/tex/pbr/mall-carpet-wine/1k/normal.webp
-    tangcheng/tex/pbr/mall-carpet-wine/1k/roughness.webp
-    tangcheng/tex/pbr/market-cement-wet/1k/albedo.webp
-    tangcheng/tex/pbr/market-cement-wet/1k/ao.webp
-    tangcheng/tex/pbr/market-cement-wet/1k/normal.webp
-    tangcheng/tex/pbr/market-cement-wet/1k/roughness.webp
-    tangcheng/tex/pbr/market-steel/1k/albedo.webp
-    tangcheng/tex/pbr/market-steel/1k/ao.webp
-    tangcheng/tex/pbr/market-steel/1k/metalness.webp
-    tangcheng/tex/pbr/market-steel/1k/normal.webp
-    tangcheng/tex/pbr/market-steel/1k/roughness.webp
-    tangcheng/tex/pbr/mosaic-blue-worn/1k/albedo.webp
-    tangcheng/tex/pbr/mosaic-blue-worn/1k/ao.webp
-    tangcheng/tex/pbr/mosaic-blue-worn/1k/mask.webp
-    tangcheng/tex/pbr/mosaic-blue-worn/1k/normal.webp
-    tangcheng/tex/pbr/mosaic-blue-worn/1k/roughness.webp
-    tangcheng/tex/pbr/mosaic-blue-worn/recipe.json
-    tangcheng/tex/pbr/mosaic/1k/albedo.webp
-    tangcheng/tex/pbr/mosaic/1k/ao.webp
-    tangcheng/tex/pbr/mosaic/1k/mask.webp
-    tangcheng/tex/pbr/mosaic/1k/normal.webp
-    tangcheng/tex/pbr/mosaic/1k/roughness.webp
-    tangcheng/tex/pbr/moss-drip-decal/1k/albedo.webp
-    tangcheng/tex/pbr/moss-drip-decal/1k/ao.webp
-    tangcheng/tex/pbr/moss-drip-decal/1k/normal.webp
-    tangcheng/tex/pbr/moss-drip-decal/1k/roughness.webp
-    tangcheng/tex/pbr/netcafe-carpet/1k/albedo.webp
-    tangcheng/tex/pbr/netcafe-carpet/1k/ao.webp
-    tangcheng/tex/pbr/netcafe-carpet/1k/normal.webp
-    tangcheng/tex/pbr/netcafe-carpet/1k/roughness.webp
-    tangcheng/tex/pbr/nichoukake-grime/1k/albedo.webp
-    tangcheng/tex/pbr/nichoukake-grime/1k/ao.webp
-    tangcheng/tex/pbr/nichoukake-grime/1k/normal.webp
-    tangcheng/tex/pbr/nichoukake-grime/1k/roughness.webp
-    tangcheng/tex/pbr/nichoukake/1k/albedo.webp
-    tangcheng/tex/pbr/nichoukake/1k/ao.webp
-    tangcheng/tex/pbr/nichoukake/1k/height.webp
-    tangcheng/tex/pbr/nichoukake/1k/normal.webp
-    tangcheng/tex/pbr/nichoukake/1k/roughness.webp
-    tangcheng/tex/pbr/nichoukake/2k/albedo.webp
-    tangcheng/tex/pbr/nichoukake/recipe.json
-    tangcheng/tex/pbr/onsen-tile/1k/albedo.webp
-    tangcheng/tex/pbr/onsen-tile/1k/ao.webp
-    tangcheng/tex/pbr/onsen-tile/1k/normal.webp
-    tangcheng/tex/pbr/onsen-tile/1k/roughness.webp
-    tangcheng/tex/pbr/paint-peel-green/1k/albedo.webp
-    tangcheng/tex/pbr/paint-peel-green/1k/ao.webp
-    tangcheng/tex/pbr/paint-peel-green/1k/normal.webp
-    tangcheng/tex/pbr/paint-peel-green/1k/roughness.webp
-    tangcheng/tex/pbr/painted-steel/1k/albedo.webp
-    tangcheng/tex/pbr/painted-steel/1k/ao.webp
-    tangcheng/tex/pbr/painted-steel/1k/normal.webp
-    tangcheng/tex/pbr/painted-steel/1k/roughness.webp
-    tangcheng/tex/pbr/painted-wood-old/1k/albedo.webp
-    tangcheng/tex/pbr/painted-wood-old/1k/ao.webp
-    tangcheng/tex/pbr/painted-wood-old/1k/normal.webp
-    tangcheng/tex/pbr/painted-wood-old/1k/roughness.webp
-    tangcheng/tex/pbr/painted-wood-old/2k/albedo.webp
-    tangcheng/tex/pbr/painted-wood-old/recipe.json
-    tangcheng/tex/pbr/parquet-teak/1k/albedo.webp
-    tangcheng/tex/pbr/parquet-teak/1k/ao.webp
-    tangcheng/tex/pbr/parquet-teak/1k/normal.webp
-    tangcheng/tex/pbr/parquet-teak/1k/roughness.webp
-    tangcheng/tex/pbr/partition-fabric/1k/albedo.webp
-    tangcheng/tex/pbr/partition-fabric/1k/ao.webp
-    tangcheng/tex/pbr/partition-fabric/1k/normal.webp
-    tangcheng/tex/pbr/partition-fabric/1k/roughness.webp
-    tangcheng/tex/pbr/pavilion-wood/1k/albedo.webp
-    tangcheng/tex/pbr/pavilion-wood/1k/ao.webp
-    tangcheng/tex/pbr/pavilion-wood/1k/normal.webp
-    tangcheng/tex/pbr/pavilion-wood/1k/roughness.webp
-    tangcheng/tex/pbr/pc-corrugated/1k/albedo.webp
-    tangcheng/tex/pbr/pc-corrugated/1k/ao.webp
-    tangcheng/tex/pbr/pc-corrugated/1k/normal.webp
-    tangcheng/tex/pbr/pc-corrugated/1k/roughness.webp
-    tangcheng/tex/pbr/pc-corrugated/recipe.json
-    tangcheng/tex/pbr/plaster-peeling/1k/albedo.webp
-    tangcheng/tex/pbr/plaster-peeling/1k/ao.webp
-    tangcheng/tex/pbr/plaster-peeling/1k/normal.webp
-    tangcheng/tex/pbr/plaster-peeling/1k/roughness.webp
-    tangcheng/tex/pbr/plaster-peeling/2k/albedo.webp
-    tangcheng/tex/pbr/plaster-peeling/recipe.json
-    tangcheng/tex/pbr/pool-dry/1k/albedo.webp
-    tangcheng/tex/pbr/pool-dry/1k/ao.webp
-    tangcheng/tex/pbr/pool-dry/1k/normal.webp
-    tangcheng/tex/pbr/pool-dry/1k/roughness.webp
-    tangcheng/tex/pbr/porcelain-tile-60/1k/albedo.webp
-    tangcheng/tex/pbr/porcelain-tile-60/1k/ao.webp
-    tangcheng/tex/pbr/porcelain-tile-60/1k/height.webp
-    tangcheng/tex/pbr/porcelain-tile-60/1k/normal.webp
-    tangcheng/tex/pbr/porcelain-tile-60/1k/roughness.webp
-    tangcheng/tex/pbr/porcelain-tile-60/2k/albedo.webp
-    tangcheng/tex/pbr/porcelain-tile-60/recipe.json
-    tangcheng/tex/pbr/protect-board-floor/1k/albedo.webp
-    tangcheng/tex/pbr/protect-board-floor/1k/ao.webp
-    tangcheng/tex/pbr/protect-board-floor/1k/normal.webp
-    tangcheng/tex/pbr/protect-board-floor/1k/roughness.webp
-    tangcheng/tex/pbr/queue-belt/1k/albedo.webp
-    tangcheng/tex/pbr/queue-belt/1k/ao.webp
-    tangcheng/tex/pbr/queue-belt/1k/normal.webp
-    tangcheng/tex/pbr/queue-belt/1k/roughness.webp
-    tangcheng/tex/pbr/ramp-concrete/1k/albedo.webp
-    tangcheng/tex/pbr/ramp-concrete/1k/ao.webp
-    tangcheng/tex/pbr/ramp-concrete/1k/normal.webp
-    tangcheng/tex/pbr/ramp-concrete/1k/roughness.webp
-    tangcheng/tex/pbr/red-clay-tile/1k/albedo.webp
-    tangcheng/tex/pbr/red-clay-tile/1k/ao.webp
-    tangcheng/tex/pbr/red-clay-tile/1k/normal.webp
-    tangcheng/tex/pbr/red-clay-tile/1k/roughness.webp
-    tangcheng/tex/pbr/red-runner/1k/albedo.webp
-    tangcheng/tex/pbr/red-runner/1k/ao.webp
-    tangcheng/tex/pbr/red-runner/1k/normal.webp
-    tangcheng/tex/pbr/red-runner/1k/roughness.webp
-    tangcheng/tex/pbr/rink-ice/1k/albedo.webp
-    tangcheng/tex/pbr/rink-ice/1k/ao.webp
-    tangcheng/tex/pbr/rink-ice/1k/normal.webp
-    tangcheng/tex/pbr/rink-ice/1k/roughness.webp
-    tangcheng/tex/pbr/roof-corrugated-rust/1k/albedo.webp
-    tangcheng/tex/pbr/roof-corrugated-rust/1k/ao.webp
-    tangcheng/tex/pbr/roof-corrugated-rust/1k/metalness.webp
-    tangcheng/tex/pbr/roof-corrugated-rust/1k/normal.webp
-    tangcheng/tex/pbr/roof-corrugated-rust/1k/roughness.webp
-    tangcheng/tex/pbr/roof-underside/1k/albedo.webp
-    tangcheng/tex/pbr/roof-underside/1k/ao.webp
-    tangcheng/tex/pbr/roof-underside/1k/metalness.webp
-    tangcheng/tex/pbr/roof-underside/1k/normal.webp
-    tangcheng/tex/pbr/roof-underside/1k/roughness.webp
-    tangcheng/tex/pbr/roof-waterproof-green/1k/albedo.webp
-    tangcheng/tex/pbr/roof-waterproof-green/1k/ao.webp
-    tangcheng/tex/pbr/roof-waterproof-green/1k/normal.webp
-    tangcheng/tex/pbr/roof-waterproof-green/1k/roughness.webp
-    tangcheng/tex/pbr/rubber-handrail/1k/albedo.webp
-    tangcheng/tex/pbr/rubber-handrail/1k/ao.webp
-    tangcheng/tex/pbr/rubber-handrail/1k/mask.webp
-    tangcheng/tex/pbr/rubber-handrail/1k/normal.webp
-    tangcheng/tex/pbr/rubber-handrail/1k/roughness.webp
-    tangcheng/tex/pbr/rubber-mat-ribbed/1k/albedo.webp
-    tangcheng/tex/pbr/rubber-mat-ribbed/1k/ao.webp
-    tangcheng/tex/pbr/rubber-mat-ribbed/1k/normal.webp
-    tangcheng/tex/pbr/rubber-mat-ribbed/1k/roughness.webp
-    tangcheng/tex/pbr/sand-ripple/1k/albedo.webp
-    tangcheng/tex/pbr/sand-ripple/1k/ao.webp
-    tangcheng/tex/pbr/sand-ripple/1k/normal.webp
-    tangcheng/tex/pbr/sand-ripple/1k/roughness.webp
-    tangcheng/tex/pbr/sauna-wood/1k/albedo.webp
-    tangcheng/tex/pbr/sauna-wood/1k/ao.webp
-    tangcheng/tex/pbr/sauna-wood/1k/normal.webp
-    tangcheng/tex/pbr/sauna-wood/1k/roughness.webp
-    tangcheng/tex/pbr/shutter-galv/1k/albedo.webp
-    tangcheng/tex/pbr/shutter-galv/1k/ao.webp
-    tangcheng/tex/pbr/shutter-galv/1k/mask.webp
-    tangcheng/tex/pbr/shutter-galv/1k/metalness.webp
-    tangcheng/tex/pbr/shutter-galv/1k/normal.webp
-    tangcheng/tex/pbr/shutter-galv/1k/roughness.webp
-    tangcheng/tex/pbr/shutter-mj-k1/1k/albedo.webp
-    tangcheng/tex/pbr/shutter-mj-k1/2k/albedo.webp
-    tangcheng/tex/pbr/shutter-mj-k1/recipe.json
-    tangcheng/tex/pbr/shutter-mj-k2/1k/albedo.webp
-    tangcheng/tex/pbr/shutter-mj-k2/2k/albedo.webp
-    tangcheng/tex/pbr/shutter-mj-k2/recipe.json
-    tangcheng/tex/pbr/shutter-slat/1k/albedo.webp
-    tangcheng/tex/pbr/shutter-slat/1k/ao.webp
-    tangcheng/tex/pbr/shutter-slat/1k/height.webp
-    tangcheng/tex/pbr/shutter-slat/1k/metalness.webp
-    tangcheng/tex/pbr/shutter-slat/1k/normal.webp
-    tangcheng/tex/pbr/shutter-slat/1k/roughness.webp
-    tangcheng/tex/pbr/silk-flower-wall/1k/albedo.webp
-    tangcheng/tex/pbr/silk-flower-wall/1k/ao.webp
-    tangcheng/tex/pbr/silk-flower-wall/1k/normal.webp
-    tangcheng/tex/pbr/silk-flower-wall/1k/roughness.webp
-    tangcheng/tex/pbr/soil-edge/1k/albedo.webp
-    tangcheng/tex/pbr/soil-edge/1k/ao.webp
-    tangcheng/tex/pbr/soil-edge/1k/normal.webp
-    tangcheng/tex/pbr/soil-edge/1k/roughness.webp
-    tangcheng/tex/pbr/stainless-hairline/1k/albedo.webp
-    tangcheng/tex/pbr/stainless-hairline/1k/ao.webp
-    tangcheng/tex/pbr/stainless-hairline/1k/normal.webp
-    tangcheng/tex/pbr/stainless-hairline/1k/roughness.webp
-    tangcheng/tex/pbr/stair-tread-antislip/1k/albedo.webp
-    tangcheng/tex/pbr/stair-tread-antislip/1k/ao.webp
-    tangcheng/tex/pbr/stair-tread-antislip/1k/mask.webp
-    tangcheng/tex/pbr/stair-tread-antislip/1k/normal.webp
-    tangcheng/tex/pbr/stair-tread-antislip/1k/roughness.webp
-    tangcheng/tex/pbr/stall-counter-acrylic/1k/albedo.webp
-    tangcheng/tex/pbr/stall-counter-acrylic/1k/ao.webp
-    tangcheng/tex/pbr/stall-counter-acrylic/1k/metalness.webp
-    tangcheng/tex/pbr/stall-counter-acrylic/1k/normal.webp
-    tangcheng/tex/pbr/stall-counter-acrylic/1k/roughness.webp
-    tangcheng/tex/pbr/steel-film-new/1k/albedo.webp
-    tangcheng/tex/pbr/steel-film-new/1k/ao.webp
-    tangcheng/tex/pbr/steel-film-new/1k/metalness.webp
-    tangcheng/tex/pbr/steel-film-new/1k/normal.webp
-    tangcheng/tex/pbr/steel-film-new/1k/roughness.webp
-    tangcheng/tex/pbr/steel-rust-paint/1k/albedo.webp
-    tangcheng/tex/pbr/steel-rust-paint/1k/ao.webp
-    tangcheng/tex/pbr/steel-rust-paint/1k/metalness.webp
-    tangcheng/tex/pbr/steel-rust-paint/1k/normal.webp
-    tangcheng/tex/pbr/steel-rust-paint/1k/roughness.webp
-    tangcheng/tex/pbr/steel-rust-paint/2k/albedo.webp
-    tangcheng/tex/pbr/steel-rust-paint/recipe.json
-    tangcheng/tex/pbr/stone-clad-fine/1k/albedo.webp
-    tangcheng/tex/pbr/stone-clad-fine/1k/ao.webp
-    tangcheng/tex/pbr/stone-clad-fine/1k/normal.webp
-    tangcheng/tex/pbr/stone-clad-fine/1k/roughness.webp
-    tangcheng/tex/pbr/stone-clad-fine/recipe.json
-    tangcheng/tex/pbr/stone-medallion/1k/albedo.webp
-    tangcheng/tex/pbr/stone-medallion/1k/ao.webp
-    tangcheng/tex/pbr/stone-medallion/1k/normal.webp
-    tangcheng/tex/pbr/stone-medallion/1k/roughness.webp
-    tangcheng/tex/pbr/stone-medallion/recipe.json
-    tangcheng/tex/pbr/subway-brick/1k/albedo.webp
-    tangcheng/tex/pbr/subway-brick/1k/ao.webp
-    tangcheng/tex/pbr/subway-brick/1k/height.webp
-    tangcheng/tex/pbr/subway-brick/1k/mask.webp
-    tangcheng/tex/pbr/subway-brick/1k/normal.webp
-    tangcheng/tex/pbr/subway-brick/1k/roughness.webp
-    tangcheng/tex/pbr/table-linen/1k/albedo.webp
-    tangcheng/tex/pbr/table-linen/1k/ao.webp
-    tangcheng/tex/pbr/table-linen/1k/normal.webp
-    tangcheng/tex/pbr/table-linen/1k/roughness.webp
-    tangcheng/tex/pbr/tactile-guide/1k/albedo.webp
-    tangcheng/tex/pbr/tactile-guide/1k/ao.webp
-    tangcheng/tex/pbr/tactile-guide/1k/mask.webp
-    tangcheng/tex/pbr/tactile-guide/1k/normal.webp
-    tangcheng/tex/pbr/tactile-guide/1k/roughness.webp
-    tangcheng/tex/pbr/tank-stainless/1k/albedo.webp
-    tangcheng/tex/pbr/tank-stainless/1k/ao.webp
-    tangcheng/tex/pbr/tank-stainless/1k/metalness.webp
-    tangcheng/tex/pbr/tank-stainless/1k/normal.webp
-    tangcheng/tex/pbr/tank-stainless/1k/roughness.webp
-    tangcheng/tex/pbr/tarp-blue/1k/albedo.webp
-    tangcheng/tex/pbr/tarp-blue/1k/ao.webp
-    tangcheng/tex/pbr/tarp-blue/1k/normal.webp
-    tangcheng/tex/pbr/tarp-blue/1k/roughness.webp
-    tangcheng/tex/pbr/tc-handsigns/1k/albedo.webp
-    tangcheng/tex/pbr/tc-handsigns/1k/ao.webp
-    tangcheng/tex/pbr/tc-handsigns/1k/normal.webp
-    tangcheng/tex/pbr/tc-handsigns/1k/roughness.webp
-    tangcheng/tex/pbr/terrazzo-blue-worn/1k/albedo.webp
-    tangcheng/tex/pbr/terrazzo-blue-worn/1k/ao.webp
-    tangcheng/tex/pbr/terrazzo-blue-worn/1k/height.webp
-    tangcheng/tex/pbr/terrazzo-blue-worn/1k/mask.webp
-    tangcheng/tex/pbr/terrazzo-blue-worn/1k/normal.webp
-    tangcheng/tex/pbr/terrazzo-blue-worn/1k/roughness.webp
-    tangcheng/tex/pbr/terrazzo-blue-worn/recipe.json
-    tangcheng/tex/pbr/terrazzo-blue/1k/albedo.webp
-    tangcheng/tex/pbr/terrazzo-blue/1k/ao.webp
-    tangcheng/tex/pbr/terrazzo-blue/1k/mask.webp
-    tangcheng/tex/pbr/terrazzo-blue/1k/normal.webp
-    tangcheng/tex/pbr/terrazzo-blue/1k/roughness.webp
-    tangcheng/tex/pbr/terrazzo-blue/1k/shade.webp
-    tangcheng/tex/pbr/terrazzo-bw/1k/albedo.webp
-    tangcheng/tex/pbr/terrazzo-bw/1k/ao.webp
-    tangcheng/tex/pbr/terrazzo-bw/1k/mask.webp
-    tangcheng/tex/pbr/terrazzo-bw/1k/normal.webp
-    tangcheng/tex/pbr/terrazzo-bw/1k/roughness.webp
-    tangcheng/tex/pbr/terrazzo-bw/1k/shade.webp
-    tangcheng/tex/pbr/terrazzo-gloss/1k/albedo.webp
-    tangcheng/tex/pbr/terrazzo-gloss/1k/ao.webp
-    tangcheng/tex/pbr/terrazzo-gloss/1k/normal.webp
-    tangcheng/tex/pbr/terrazzo-gloss/1k/roughness.webp
-    tangcheng/tex/pbr/terrazzo-gloss/recipe.json
-    tangcheng/tex/pbr/terrazzo-mint/1k/albedo.webp
-    tangcheng/tex/pbr/terrazzo-mint/1k/ao.webp
-    tangcheng/tex/pbr/terrazzo-mint/1k/mask.webp
-    tangcheng/tex/pbr/terrazzo-mint/1k/normal.webp
-    tangcheng/tex/pbr/terrazzo-mint/1k/roughness.webp
-    tangcheng/tex/pbr/terrazzo-mint/1k/shade.webp
-    tangcheng/tex/pbr/terrazzo-speckle-grey/1k/albedo.webp
-    tangcheng/tex/pbr/terrazzo-speckle-grey/1k/ao.webp
-    tangcheng/tex/pbr/terrazzo-speckle-grey/1k/normal.webp
-    tangcheng/tex/pbr/terrazzo-speckle-grey/1k/roughness.webp
-    tangcheng/tex/pbr/terrazzo-speckle-grey/2k/albedo.webp
-    tangcheng/tex/pbr/terrazzo-speckle-grey/recipe.json
-    tangcheng/tex/pbr/terrazzo-tile-worn/1k/albedo.webp
-    tangcheng/tex/pbr/terrazzo-tile-worn/1k/ao.webp
-    tangcheng/tex/pbr/terrazzo-tile-worn/1k/mask.webp
-    tangcheng/tex/pbr/terrazzo-tile-worn/1k/normal.webp
-    tangcheng/tex/pbr/terrazzo-tile-worn/1k/roughness.webp
-    tangcheng/tex/pbr/terrazzo-yellowed/1k/albedo.webp
-    tangcheng/tex/pbr/terrazzo-yellowed/1k/ao.webp
-    tangcheng/tex/pbr/terrazzo-yellowed/1k/normal.webp
-    tangcheng/tex/pbr/terrazzo-yellowed/1k/roughness.webp
-    tangcheng/tex/pbr/threshold-brass/1k/albedo.webp
-    tangcheng/tex/pbr/threshold-brass/1k/ao.webp
-    tangcheng/tex/pbr/threshold-brass/1k/metalness.webp
-    tangcheng/tex/pbr/threshold-brass/1k/normal.webp
-    tangcheng/tex/pbr/threshold-brass/1k/roughness.webp
-    tangcheng/tex/pbr/tile-10-mix/1k/albedo.webp
-    tangcheng/tex/pbr/tile-10-mix/1k/ao.webp
-    tangcheng/tex/pbr/tile-10-mix/1k/normal.webp
-    tangcheng/tex/pbr/tile-10-mix/1k/roughness.webp
-    tangcheng/tex/pbr/tile-10-mix/recipe.json
-    tangcheng/tex/pbr/tile-cracked-old/1k/albedo.webp
-    tangcheng/tex/pbr/tile-cracked-old/1k/ao.webp
-    tangcheng/tex/pbr/tile-cracked-old/1k/normal.webp
-    tangcheng/tex/pbr/tile-cracked-old/1k/roughness.webp
-    tangcheng/tex/pbr/tile-film-new/1k/albedo.webp
-    tangcheng/tex/pbr/tile-film-new/1k/ao.webp
-    tangcheng/tex/pbr/tile-film-new/1k/normal.webp
-    tangcheng/tex/pbr/tile-film-new/1k/roughness.webp
-    tangcheng/tex/pbr/turf-artificial/1k/albedo.webp
-    tangcheng/tex/pbr/turf-artificial/1k/ao.webp
-    tangcheng/tex/pbr/turf-artificial/1k/normal.webp
-    tangcheng/tex/pbr/turf-artificial/1k/roughness.webp
-    tangcheng/tex/pbr/turf-minigolf/1k/albedo.webp
-    tangcheng/tex/pbr/turf-minigolf/1k/ao.webp
-    tangcheng/tex/pbr/turf-minigolf/1k/normal.webp
-    tangcheng/tex/pbr/turf-minigolf/1k/roughness.webp
-    tangcheng/tex/pbr/tv-screen-atlas/1k/albedo.webp
-    tangcheng/tex/pbr/tv-screen-atlas/1k/ao.webp
-    tangcheng/tex/pbr/tv-screen-atlas/1k/normal.webp
-    tangcheng/tex/pbr/tv-screen-atlas/1k/roughness.webp
-    tangcheng/tex/pbr/vct-tile/1k/albedo.webp
-    tangcheng/tex/pbr/vct-tile/1k/ao.webp
-    tangcheng/tex/pbr/vct-tile/1k/normal.webp
-    tangcheng/tex/pbr/vct-tile/1k/roughness.webp
-    tangcheng/tex/pbr/velvet-drape/1k/albedo.webp
-    tangcheng/tex/pbr/velvet-drape/1k/ao.webp
-    tangcheng/tex/pbr/velvet-drape/1k/normal.webp
-    tangcheng/tex/pbr/velvet-drape/1k/roughness.webp
-    tangcheng/tex/pbr/vermilion-wood/1k/albedo.webp
-    tangcheng/tex/pbr/vermilion-wood/1k/ao.webp
-    tangcheng/tex/pbr/vermilion-wood/1k/normal.webp
-    tangcheng/tex/pbr/vermilion-wood/1k/roughness.webp
-    tangcheng/tex/pbr/vhs-spine-atlas/1k/albedo.webp
-    tangcheng/tex/pbr/vhs-spine-atlas/1k/ao.webp
-    tangcheng/tex/pbr/vhs-spine-atlas/1k/normal.webp
-    tangcheng/tex/pbr/vhs-spine-atlas/1k/roughness.webp
-    tangcheng/tex/pbr/vinyl-quilted/1k/albedo.webp
-    tangcheng/tex/pbr/vinyl-quilted/1k/ao.webp
-    tangcheng/tex/pbr/vinyl-quilted/1k/normal.webp
-    tangcheng/tex/pbr/vinyl-quilted/1k/roughness.webp
-    tangcheng/tex/pbr/vinyl-sheet/1k/albedo.webp
-    tangcheng/tex/pbr/vinyl-sheet/1k/ao.webp
-    tangcheng/tex/pbr/vinyl-sheet/1k/normal.webp
-    tangcheng/tex/pbr/vinyl-sheet/1k/roughness.webp
-    tangcheng/tex/pbr/vinyl-sheet/recipe.json
-    tangcheng/tex/pbr/wall-paint/1k/albedo.webp
-    tangcheng/tex/pbr/wall-paint/1k/ao.webp
-    tangcheng/tex/pbr/wall-paint/1k/mask.webp
-    tangcheng/tex/pbr/wall-paint/1k/normal.webp
-    tangcheng/tex/pbr/wall-paint/1k/roughness.webp
-    tangcheng/tex/signfx/1k/lightbox.webp
-    tangcheng/tex/signfx/2k/lightbox.webp
-    tangcheng/tex/signfx/recipe.json
-    tangcheng/tex/wallart/ad-banjia/recipe.json
-    tangcheng/tex/wallart/ad-kaisuo/recipe.json
-    tangcheng/tex/wallart/ad-shuidian/recipe.json
-    tangcheng/tex/wallart/ad-shuita/recipe.json
-    tangcheng/tex/wallart/ad-tongshui/recipe.json
-    tangcheng/tex/wallart/ad-zhualou/recipe.json
-    tangcheng/tex/wallart/atlas/atlas-1k.webp
-    tangcheng/tex/wallart/atlas/atlas.json
-    tangcheng/tex/wallart/atlas/atlas.webp
-    tangcheng/tex/wallart/atlas/recipe.json
-    tangcheng/tex/wallart/buff-cross/recipe.json
-    tangcheng/tex/wallart/buff-grey/recipe.json
-    tangcheng/tex/wallart/buff-offwhite/recipe.json
-    tangcheng/tex/wallart/drip-black/recipe.json
-    tangcheng/tex/wallart/drip-red/recipe.json
-    tangcheng/tex/wallart/faded-piece/recipe.json
-    tangcheng/tex/wallart/marker-blue/recipe.json
-    tangcheng/tex/wallart/marker-pencil/recipe.json
-    tangcheng/tex/wallart/marker-red/recipe.json
-    tangcheng/tex/wallart/marker-scrawl/recipe.json
-    tangcheng/tex/wallart/stamp-check/recipe.json
-    tangcheng/tex/wallart/stamp-lou/recipe.json
-    tangcheng/tex/wallart/stamp-tong/recipe.json
-    tangcheng/tex/wallart/stencil-17/recipe.json
-    tangcheng/tex/wallart/stencil-arrow/recipe.json
-    tangcheng/tex/wallart/stencil-b3/recipe.json
-    tangcheng/tex/wallart/stencil-dir/recipe.json
-    tangcheng/tex/wallart/stencil-x/recipe.json
-    tangcheng/tex/wallart/tag-black/recipe.json
-    tangcheng/tex/wallart/tag-blue/recipe.json
-    tangcheng/tex/wallart/tag-multi/recipe.json
-    tangcheng/tex/wallart/tag-red/recipe.json
-    tangcheng/tex/wallart/throw-pink/recipe.json
-    tangcheng/tex/wallart/throw-redwhite/recipe.json
-    tangcheng/tex/wallart/throw-silver/recipe.json
-
-■ bundle.js 內的授權註解（去重）
+■ bundle.js、mart.js 內的授權註解（去重）
     @license
     Copyright 2010-2026 Three.js Authors
+
+■ three.js 授權全文
+    The MIT License
+
+    Copyright © 2010-2026 three.js authors
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in
+    all copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+    THE SOFTWARE.
+
+■ meshoptimizer 授權全文
+    MIT License
+
+    Copyright (c) 2016-2026 Arseny Kapoulkine
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.

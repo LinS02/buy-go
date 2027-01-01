@@ -12,6 +12,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="theme-color" content="#000000">
+<!-- 貼連結時的預覽：爬蟲不跑 JS，只讀這幾行（網址在 web/site.json） -->
 <meta name="description" content="第一人稱恐怖遊戲。你是超市的晚班店員，把最後幾件事做完，就可以下班了。建議戴耳機。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="下班">
@@ -24,71 +25,28 @@
 <meta name="twitter:title" content="下班">
 <meta name="twitter:description" content="第一人稱恐怖遊戲。你是超市的晚班店員，把最後幾件事做完，就可以下班了。建議戴耳機。">
 <meta name="twitter:image" content="https://lins02.github.io/buy-go/og.jpg">
-<style>html,body{touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-text-size-adjust:100%}</style>
+<link rel="preload" as="font" type="font/woff2" crossorigin fetchpriority="low" href="assets/fonts/NotoSansTC-Black.woff2">
 <style>
-  html, body { margin: 0; background: #16161e; color: #f0e6c8; font: 13px "Microsoft JhengHei", sans-serif; }
-  #stage canvas { display: block; image-rendering: pixelated; }
-  #hud { padding: 4px 8px; }
+  html, body { margin: 0; background: #000; touch-action: none; overscroll-behavior: none; -webkit-user-select: none; user-select: none; -webkit-text-size-adjust: 100%; }
+  canvas { display: block; }
 </style>
-<!-- 前置：固定種子的亂數、虛擬時鐘。必須在任何遊戲程式之前跑（doc/sandbox.md「時間控制」） -->
 <script>
-if (!new URLSearchParams(location.search).get('scene')) history.replaceState(null, '', '?scene=tc-tangcheng&play=1' + location.search.replace(/^\?/, '&').replace(/^&$/, '') + location.hash);
-// 預設＝超市夜班整局（_tc-store-boot.ts）；?ghost=7＝舊的鬼商場；?calm＝沒有鬼的商場
-if (!/[?&](ghost|mood|calm|layout|scare|store)\b/.test(location.search)) history.replaceState(null, '', location.search + '&store=1&scare=shift' + location.hash);
-</script>
-<script>
+// 網址帶 &seed=N 才固定亂數（測試用；平常每次都不一樣）。要在遊戲程式之前跑
 (function () {
-  var q = new URLSearchParams(location.search);
-  var s = (Number(q.get('seed')) || 1) >>> 0;
-  // 打包版：只有網址帶 ?seed= 才固定亂數（publish-tangcheng.js）
-  if (q.get('seed')) Math.random = function () {
+  var q = new URLSearchParams(location.search).get('seed');
+  if (!q) return;
+  var s = (Number(q) || 1) >>> 0;
+  Math.random = function () {
     s = (s + 0x6d2b79f5) | 0;
     var t = Math.imul(s ^ (s >>> 15), 1 | s);
     t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
-  // 每頁從乾淨的偏好開始（紙娃娃 v2、光影開關都存在 localStorage；不清的話上一個情境開的光影會漏到下一個）
-  // 例外：keep. 開頭的是可玩情境的存檔（Scrollwright 起始村），要留著
-  try { Object.keys(localStorage).forEach(function (k) { if (k.indexOf('keep.') !== 0) localStorage.removeItem(k); }); } catch (e) {}
-
-  var clock = { now: 1000 };
-  window.__clock = clock;
-  Date.now = function () { return clock.now; };
-  performance.now = function () { return clock.now; };
-
-  // 還在載的圖與 fetch（紙娃娃 v2 的動作圖是非同步載的）：runtime 等它歸零才開始 play
-  var pending = 0;
-  window.__pending = function () { return pending; };
-  // fetch 回來之後還要解碼的（GLB 的 meshopt／KTX2 轉碼在 worker 裡）：情境把那個 promise 交給 __hold，完成前一樣算在載
-  window.__hold = function (p) { pending++; Promise.resolve(p).finally(function () { pending--; }); return p; };
-  var origFetch = window.fetch;
-  window.fetch = function () {
-    pending++;
-    return origFetch.apply(this, arguments).then(
-      function (r) { return r.clone().arrayBuffer().then(function () { pending--; return r; }, function () { pending--; return r; }); },
-      function (e) { pending--; throw e; }
-    );
-  };
-  var src = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src');
-  Object.defineProperty(HTMLImageElement.prototype, 'src', {
-    configurable: true,
-    get: src.get,
-    set: function (v) {
-      var img = this;
-      pending++;
-      var done = function () { pending--; img.removeEventListener('load', done); img.removeEventListener('error', done); };
-      img.addEventListener('load', done);
-      img.addEventListener('error', done);
-      src.set.call(img, v);
-    },
-  });
 })();
 </script>
-<link rel="preload" as="font" type="font/woff2" crossorigin fetchpriority="low" href="tangcheng/fonts/NotoSansTC-Black.woff2">
-<link rel="preload" as="font" type="font/woff2" crossorigin fetchpriority="low" href="tangcheng/fonts/NotoSerifTC-Black.woff2">
 </head>
 <body>
-<!-- 《下班》載入畫面：錄放影機的藍畫面。發布版由 publish-tangcheng.js 插在 <body> 後面；進度由 scenes/_tc-load.ts 報（window.__tcBoot） -->
+<!-- 載入畫面：錄放影機的藍畫面。index.html 的 <body> 一開頭就放；進度由 src/core/load.ts 報（window.__tcBoot） -->
 <style>
   #tc-load { position: fixed; inset: 0; z-index: 2147483000; overflow: hidden; background: #1a1f9c; color: #f3f3ea; font: 700 clamp(15px, 2.6vmin, 24px)/1.5 ui-monospace, Menlo, Consolas, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", monospace; letter-spacing: .08em; text-shadow: .12em .08em 0 #0008; opacity: 1; transition: opacity .7s ease-in; cursor: default; }
   #tc-load.off { opacity: 0; pointer-events: none; }
@@ -164,67 +122,6 @@ if (!/[?&](ghost|mood|calm|layout|scare|store)\b/.test(location.search)) history
 })();
 </script>
 
-<div id="stage"></div>
-<div id="hud"></div>
-<script>
-/**
- * 《走失》發布版的網址對照（U4，2026-10-31；publish-tangcheng.js 把這支連同 CFG 內嵌進 index.html，只在發布版生效）。
- * 程式裡的素材網址一個字都不改（另有代理在改場景程式）；發布時素材轉檔後，在瀏覽器最底層把網址換掉：
- *   - tangcheng/ 底下的 .jpg／.png 一律換成同名 .webp（發布時全部轉了）
- *   - .wav（殘響）換成同名 .flac（無損）
- *   - tex/pbr/<組>/2k/<圖>：只有 CFG.k2 裡的組收了 2k albedo，其他（法線、粗糙度、AO、高度、遮罩…，以及沒收 2k 的組）換到 1k
- *   - 掛在 HTMLImageElement.src／setAttribute('src')、fetch、XMLHttpRequest.open：three 的 TextureLoader／ImageLoader、
- *     ImageBitmapLoader、FileLoader、自己 new Image() 的都會經過其中之一。
- * 檔名比對（_tc-pom 的 normal\.jpg、_tc-lite 的 \.png）看的是程式裡的原網址，不受影響。
- */
-(function () {
-  var C = {"k2":["alu-frame-old","alu-panel-white","b2-quarry-tile","cardboard-box","ceiling-alu-strip","ceiling-mineral","ceiling-paint","cement-screed","ceramic-tile-10","checker-tile-30","concrete-formed","concrete-wet","epoxy-parking","fountain-dry","granite-fine","hazard-stripe","herbal-wood","lantern-cloth","leaf-potted","leaf-schefflera","nichoukake","painted-steel","painted-wood-old","pavilion-wood","plaster-peeling","porcelain-tile-60","queue-belt","rubber-handrail","shutter-galv","shutter-mj-k1","shutter-mj-k2","shutter-slat","stainless-hairline","steel-rust-paint","subway-brick","tactile-guide","terrazzo-mint","terrazzo-speckle-grey","terrazzo-tile-worn","terrazzo-yellowed","wall-paint"]};
-  var K2 = {};
-  for (var i = 0; i < C.k2.length; i++) K2[C.k2[i]] = 1;
-  var map = function (u) {
-    if (typeof u !== 'string' || /^(data|blob):/.test(u)) return u;
-    var a = u.lastIndexOf('tangcheng/');
-    if (a < 0) return u;
-    var b = u.slice(a).search(/[?#]/);
-    b = b < 0 ? u.length : a + b;
-    var p = u.slice(a + 10, b);
-    if (/\.wav$/i.test(p)) return u.slice(0, b - 4) + '.flac' + u.slice(b);
-    if (!/\.(jpe?g|png)$/i.test(p)) return u;
-    var m = /^tex\/pbr\/([^/]+)\/2k\/([^/.]+)\./.exec(p);
-    if (m && !(m[2] === 'albedo' && K2[m[1]])) p = p.replace('/2k/', '/1k/');
-    return u.slice(0, a + 10) + p.replace(/\.(jpe?g|png)$/i, '.webp') + u.slice(b);
-  };
-  window.__tcRemap = map;
-  var d = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src');
-  if (d && d.set)
-    Object.defineProperty(HTMLImageElement.prototype, 'src', {
-      configurable: true,
-      enumerable: d.enumerable,
-      get: d.get,
-      set: function (v) {
-        d.set.call(this, map(String(v)));
-      },
-    });
-  var sa = Element.prototype.setAttribute;
-  Element.prototype.setAttribute = function (k, v) {
-    return sa.call(this, k, this instanceof HTMLImageElement && String(k).toLowerCase() === 'src' ? map(String(v)) : v);
-  };
-  var f = window.fetch;
-  if (f)
-    window.fetch = function (r, o) {
-      if (typeof r === 'string' || r instanceof URL) r = map(String(r));
-      else if (r && r.url && map(r.url) !== r.url) r = new Request(map(r.url), r);
-      return f.call(this, r, o);
-    };
-  var op = XMLHttpRequest.prototype.open;
-  XMLHttpRequest.prototype.open = function (m, u) {
-    var a = Array.prototype.slice.call(arguments);
-    a[1] = map(String(u));
-    return op.apply(this, a);
-  };
-})();
-</script>
-<script>window.__tcNoHunyuan=1</script>
-<script src="bundle.js?v=e84ebb4671"></script>
+<script src="bundle.js?v=cba40b76ca"></script>
 </body>
 </html>
